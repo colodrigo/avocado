@@ -1,0 +1,263 @@
+# id|name|equipment|primary muscle|secondary|data|movement|level|technique;technique;...
+# equipment: B barbell, D dumbbell, M machine, C cable, K kettlebell, P plate, N bodyweight, R band, S suspension, O other
+# data: W weight and reps, R reps, + weighted, - assisted, T duration, WT weight and duration, DT distance and duration, WD weight and distance
+# movement: SQ squat, HI hinge, LU lunge, HP horizontal push, VP vertical push, HL horizontal pull, VL vertical pull, IS isolation, CO core, CA cardio, OT other
+# --- Chest
+bench|Barbell Bench Press|B|ch|sh,tri|W|HP|1|Lie down with your eyes under the bar, feet planted, and shoulder blades pinched against the bench.;Lower the bar to mid-chest with your elbows about 60 degrees from your torso.;Press up until your arms are straight without lifting your shoulders or hips.
+bench-db|Dumbbell Bench Press|D|ch|sh,tri|W|HP|1|Start with the dumbbells over your chest and arms straight.;Lower until you feel a stretch, keeping your forearms vertical.;Press up, bringing the dumbbells closer without clanking them.
+bench-incline|Incline Barbell Bench Press|B|ch|sh,tri|W|HP|1|Set the bench between 30 and 45 degrees.;Lower the bar to your upper chest.;Press up and slightly back until it's over your shoulders.
+bench-incline-db|Incline Dumbbell Bench Press|D|ch|sh,tri|W|HP|1|Set the bench to 30 degrees and pinch your shoulder blades together.;Lower the dumbbells to the sides of your upper chest.;Press up without arching your back.
+bench-decline|Decline Barbell Bench Press|B|ch|tri,sh|W|HP|2|Lock your feet in before unracking the bar.;Lower to your lower chest.;Press straight up and control the way down.
+bench-decline-db|Decline Dumbbell Bench Press|D|ch|tri,sh|W|HP|3|Lock your feet in and bring the dumbbells up one at a time.;Lower to the sides of your lower chest.;Press until your elbows are almost straight.
+bench-close|Close-Grip Barbell Bench Press|B|tri|ch,sh|W|HP|2|Grip the bar at shoulder width.;Lower with your elbows tucked close to your body.;Press up focusing on straightening your elbows.
+bench-smith|Smith Machine Bench Press|M|ch|sh,tri|W|HP|2|Position the bench so the bar lowers to mid-chest.;Rotate your wrists to unhook the safeties.;Lower with control and press without snapping your elbows locked.
+bench-incline-smith|Smith Machine Incline Bench Press|M|ch|sh,tri|W|HP|2|Bench at 30 degrees, bar over your upper chest.;Lower until it lightly touches your chest.;Press while keeping your shoulder blades pinched.
+chest-press|Machine Chest Press|M|ch|sh,tri|W|HP|1|Adjust the seat so the handles sit at mid-chest height.;Press forward without lifting your back off the pad.;Return slowly until you feel a stretch.
+chest-press-incline|Incline Machine Chest Press|M|ch|sh,tri|W|HP|2|Handles at upper-chest height.;Press up without shrugging your shoulders.;Return with control.
+floor-press|Dumbbell Floor Press|D|ch|tri,sh|W|HP|3|Lie on the floor with your knees bent.;Lower until the backs of your arms touch the floor.;Pause briefly and press back up.
+fly-db|Dumbbell Chest Fly|D|ch|sh|W|IS|2|Arms almost straight above your chest.;Open out in an arc down to chest level.;Close like you're hugging a tree, without bending your elbows more.
+fly-incline-db|Incline Dumbbell Fly|D|ch|sh|W|IS|3|Bench at 30 degrees with a slight bend in your elbows.;Open until you feel a stretch.;Close at the top, squeezing your chest.
+fly-cable|Cable Crossover|C|ch|sh|W|IS|1|Pulleys set high, take a step forward.;Bring your hands together in front of your hips.;Return slowly without letting the weight stack touch.
+fly-cable-low|Low-to-High Cable Fly|C|ch|sh|W|IS|2|Pulleys set low, palms facing forward.;Raise your hands up to eye level.;Squeeze your upper chest and lower slowly.
+pec-deck|Pec Deck Fly|M|ch|sh|W|IS|1|Elbows at chest height and back against the pad.;Bring your arms together in front and squeeze for a second.;Open until you feel a stretch, without overextending.
+pushup|Push-Up|N|ch|tri,sh,ab|R|HP|1|Hands slightly wider than shoulders and body in a straight line.;Lower until your chest nearly touches the floor.;Push up without letting your hips sag.
+pushup-incline|Incline Push-Up|N|ch|tri,sh|R|HP|1|Place your hands on a sturdy bench or table.;Lower your chest to the edge.;Push up with a straight body. The higher the surface, the easier it is.
+pushup-knees|Knee Push-Up|N|ch|tri,sh|R|HP|2|Rest on your knees and align shoulders, hips, and knees.;Lower your chest to the floor.;Push up without bending at the hips.
+pushup-decline|Decline Push-Up|N|ch|sh,tri|R|HP|2|Place your feet on a bench.;Lower your chest while keeping your core tight.;Push up until your arms are straight.
+pushup-diamond|Diamond Push-Up|N|tri|ch,sh|R|HP|2|Bring your hands together under your chest to form a diamond.;Lower with your elbows tucked close to your sides.;Push up until your elbows are straight.
+pushup-weighted|Weighted Push-Up|P|ch|tri,sh,ab|+|HP|3|Have someone place a weight plate on your upper back.;Lower with your body in a straight line.;Push up with control.
+dips-chest|Chest Dip|N|ch|tri,sh|+|HP|1|Support yourself on parallel bars and lean your torso forward.;Lower until your shoulders are level with your elbows.;Press back up without swinging.
+dips-assisted|Assisted Dip|M|ch|tri,sh|-|HP|2|Kneel on the pad: more weight means more assistance.;Lower until your elbows bend to 90 degrees.;Press to the top without shrugging your shoulders.
+pullover-db|Dumbbell Pullover|D|ch|la,tri|W|IS|3|Rest your back on the bench and hold the dumbbell over your chest.;Lower it behind your head with elbows almost straight.;Bring it back over your chest.
+svend-press|Svend Press|P|ch|sh|W|IS|3|Press a weight plate between your palms at chest height.;Straighten your arms while keeping inward pressure.;Return slowly.
+# --- Shoulders
+ohp|Barbell Overhead Press|B|sh|tri,tr,ab|W|VP|1|Bar on your collarbone, glutes and core braced.;Press straight up, moving your head slightly out of the way.;Finish with the bar over the back of your head and lower with control.
+ohp-seated|Seated Barbell Overhead Press|B|sh|tri|W|VP|2|Backrest nearly upright and feet planted firmly.;Lower the bar to chin level.;Press until your arms are straight.
+ohp-db|Dumbbell Shoulder Press|D|sh|tri|W|VP|1|Dumbbells at ear level and forearms vertical.;Press straight up without arching your back.;Lower slowly back to the start.
+ohp-db-standing|Standing Dumbbell Shoulder Press|D|sh|tri,ab|W|VP|2|Stand tall with your core and glutes braced.;Press the dumbbells overhead.;Lower with control back to your shoulders.
+arnold|Arnold Press|D|sh|tri|W|VP|2|Start with palms facing you in front of your face.;Rotate your hands outward as you press up.;Lower while reversing the rotation.
+ohp-machine|Machine Shoulder Press|M|sh|tri|W|VP|1|Adjust the seat so the handles sit at shoulder height.;Press up without lifting your back off the pad.;Lower until you feel a stretch.
+ohp-smith|Smith Machine Shoulder Press|M|sh|tri|W|VP|2|Bench nearly upright, bar right in front of your face.;Lower to chin height.;Press up without snapping your elbows locked.
+push-press|Push Press|B|sh|tri,qu,gl|W|VP|2|Dip your knees slightly.;Drive up with your legs and use the momentum to press the bar overhead.;Catch the bar back on your shoulders with soft knees.
+landmine-press|Landmine Press|B|sh|ch,tri|W|VP|3|Hold the end of the barbell in front of your shoulder.;Press up and forward.;Return without twisting your torso.
+pike-pushup|Pike Push-Up|N|sh|tri|R|VP|2|Hips high, forming an inverted V.;Lower your head toward the floor between your hands.;Push back up until your arms are straight.
+handstand-pushup|Handstand Push-Up|N|sh|tri,tr|R|VP|3|Kick into a handstand with your heels against a wall.;Lower until your head lightly touches the floor.;Press up with your core braced.
+lateral-db|Dumbbell Lateral Raise|D|sh||W|IS|1|Slight bend in your elbows, shoulders down away from your ears.;Raise your arms out to the sides until horizontal.;Lower over two to three seconds.
+lateral-cable|Cable Lateral Raise|C|sh||W|IS|1|Pulley set low, grab the handle with your far hand.;Raise your arm out to shoulder height.;Lower slowly without losing tension.
+lateral-machine|Machine Lateral Raise|M|sh||W|IS|2|Align your shoulders with the machine's pivot point.;Raise your elbows to horizontal.;Lower slowly.
+front-raise-db|Dumbbell Front Raise|D|sh||W|IS|2|Arms almost straight in front of your thighs.;Raise to eye level without swinging.;Lower with control.
+front-raise-plate|Plate Front Raise|P|sh||W|IS|3|Hold the weight plate by its sides.;Raise it to face height.;Lower slowly.
+front-raise-cable|Cable Front Raise|C|sh||W|IS|3|Face away from the low pulley, cable between your legs.;Raise your hands to shoulder height.;Lower slowly.
+rear-fly-db|Dumbbell Rear Delt Fly|D|sh|ub|W|IS|1|Hinge forward with a flat back.;Open your arms out to the sides with soft elbows.;Squeeze the back of your shoulders and lower slowly.
+rear-fly-machine|Reverse Pec Deck|M|sh|ub|W|IS|1|Sit facing the pad, handles at shoulder height.;Sweep your arms back.;Return without letting the weight plates touch.
+rear-fly-cable|Cable Rear Delt Fly|C|sh|ub|W|IS|2|Cross the cables and grab each with the opposite hand.;Open your arms out at shoulder height.;Return slowly.
+face-pull|Face Pull|C|sh|ub,tr|W|IS|1|Rope set at face height.;Pull toward your eyes while spreading your hands apart.;Finish with your knuckles pointing back.
+upright-row|Barbell Upright Row|B|sh|tr,bi|W|IS|3|Grip slightly wider than shoulder width.;Pull your elbows up to shoulder height, no higher.;Lower with the bar close to your body.
+upright-row-cable|Cable Upright Row|C|sh|tr,bi|W|IS|3|Low pulley with a straight short bar.;Lead with your elbows above your hands.;Lower slowly.
+external-rotation|Cable External Rotation|C|sh||W|IS|3|Elbow pinned to your side and bent 90 degrees.;Rotate your forearm outward.;Return slowly. Use light weight.
+band-pull-apart|Band Pull-Apart|R|sh|ub|R|IS|2|Arms straight in front, band at chest height.;Pull your hands apart until the band touches your chest.;Return slowly.
+# --- Back
+deadlift|Barbell Deadlift|B|gl|ha,lb,tr,fo,qu|W|HI|1|Bar over midfoot, flat back, and chest up.;Push the floor away with your legs, keeping the bar close to your body.;Stand tall squeezing your glutes, then lower by pushing your hips back.
+pullup|Pull-Up|N|la|bi,ub,fo|+|VL|1|Hang with a grip slightly wider than shoulder width.;Drive your elbows down until your chin clears the bar.;Lower until your arms are almost straight.
+pullup-assisted|Assisted Pull-Up|M|la|bi,ub|-|VL|1|Kneel on the pad: more weight means more assistance.;Pull your chest toward the bar.;Lower slowly until your arms are straight.
+pullup-band|Band-Assisted Pull-Up|R|la|bi,ub|R|VL|2|Loop the band over the bar and place a foot or knee inside.;Pull up until your chin clears the bar.;Lower with control.
+chinup|Chin-Up|N|la|bi,ub|+|VL|1|Palms facing you, hands shoulder-width apart.;Pull up with your chest high.;Lower until your arms are straight.
+pullup-neutral|Neutral-Grip Pull-Up|N|la|bi,ub|+|VL|2|Palms facing each other.;Drive your elbows toward your ribs.;Lower slowly.
+lat-pulldown|Lat Pulldown|C|la|bi,ub|W|VL|1|Lock your thighs under the pad and keep your chest up.;Pull the bar to your collarbone, dropping your shoulders first.;Return slowly until your arms are straight.
+lat-pulldown-close|Close-Grip Lat Pulldown|C|la|bi,ub|W|VL|1|V-bar or narrow grip, torso leaning slightly back.;Pull toward your upper chest.;Return until you feel a stretch.
+lat-pulldown-supine|Underhand Lat Pulldown|C|la|bi|W|VL|2|Palms facing you, hands shoulder-width apart.;Drive your elbows toward your ribs.;Return with control.
+lat-pulldown-machine|Machine Lat Pulldown|M|la|bi,ub|W|VL|2|Adjust the seat so you reach the handles with straight arms.;Drive your elbows down.;Return slowly.
+lat-pulldown-one|Single-Arm Lat Pulldown|C|la|bi|W|VL|3|Kneel or sit facing the high pulley.;Drive your elbow down toward your hip.;Stretch all the way up at the top.
+pullover-cable|Straight-Arm Cable Pulldown|C|la|tri|W|IS|2|High pulley, arms almost straight, slight forward lean.;Sweep the bar down to your thighs in an arc.;Return until you feel a lat stretch.
+row-barbell|Barbell Row|B|ub|la,bi,lb|W|HL|1|Hinge forward with a flat back and soft knees.;Pull the bar to your belly button.;Lower without rounding your back.
+row-pendlay|Pendlay Row|B|ub|la,bi,lb|W|HL|2|Torso parallel to the floor, bar resting on the ground.;Pull explosively until it touches your torso.;Set the bar back on the floor on every rep.
+row-db|Single-Arm Dumbbell Row|D|la|ub,bi|W|HL|1|Rest one hand and knee on a bench.;Pull your elbow back toward your hip.;Lower until your arm is straight without twisting your torso.
+row-chest-db|Chest-Supported Dumbbell Row|D|ub|la,bi|W|HL|2|Lie face down on an incline bench.;Drive your elbows back.;Squeeze your shoulder blades and lower slowly.
+row-cable|Seated Cable Row|C|ub|la,bi|W|HL|1|Chest up and knees slightly bent.;Pull the handle to your belly button, squeezing your shoulder blades.;Return without slouching.
+row-cable-wide|Wide-Grip Seated Cable Row|C|ub|sh,bi|W|HL|2|Wide bar with elbows flared.;Pull toward your lower chest.;Return slowly.
+row-machine|Machine Row|M|ub|la,bi|W|HL|1|Chest on the pad and handles at belly-button height.;Pull while squeezing your shoulder blades together.;Return until your arms are straight.
+row-tbar|T-Bar Row|B|ub|la,bi,lb|W|HL|2|Flat back with the bar between your legs.;Pull the handle to your chest.;Lower with control.
+row-smith|Smith Machine Row|M|ub|la,bi|W|HL|3|Torso hinged forward with a flat back.;Pull the bar to your belly button.;Lower slowly.
+row-inverted|Inverted Row|N|ub|la,bi|R|HL|1|Hang under a bar with your body in a straight line.;Pull your chest to the bar.;Lower slowly. Bend your knees to make it easier.
+row-band|Band Row|R|ub|la,bi|R|HL|2|Anchor the band to a fixed point or around your feet.;Pull your elbows straight back.;Return slowly.
+row-trx|Suspension Row|S|ub|la,bi|R|HL|1|Lean back with your body in a straight line.;Pull until your hands reach your ribs.;Lower with control.
+row-kb|Kettlebell Row|K|la|ub,bi|W|HL|3|Hinge forward with your free hand supported.;Pull the kettlebell toward your hip.;Lower slowly.
+shrug-bb|Barbell Shrug|B|tr|fo|W|IS|2|Stand holding the bar in front of your thighs.;Shrug your shoulders straight up toward your ears.;Hold for a second and lower.
+shrug-db|Dumbbell Shrug|D|tr|fo|W|IS|1|Hold dumbbells at your sides.;Shrug your shoulders straight up.;Hold for a second and lower slowly.
+shrug-machine|Machine Shrug|M|tr|fo|W|IS|3|Grip the handles with straight arms.;Shrug your shoulders without rolling them.;Lower slowly.
+back-extension|Back Extension|N|lb|gl,ha|+|HI|1|Hips at the edge of the pad.;Lower with a flat back.;Raise until your body is in line, without hyperextending.
+back-extension-machine|Machine Back Extension|M|lb|gl|W|IS|3|Adjust the pad to your upper back.;Push back with a braced spine.;Return slowly.
+good-morning|Good Morning|B|ha|lb,gl|W|HI|3|Bar on your upper back and soft knees.;Push your hips back with a flat back.;Stand back up squeezing your glutes.
+superman|Superman|N|lb|gl|R|CO|2|Lie face down with arms extended.;Lift your arms and legs at the same time.;Hold for a second and lower.
+rack-pull|Rack Pull|B|lb|tr,gl,ha|W|HI|3|Set the bar at knee height.;Pull up with a flat back.;Lower with control back to the pins.
+straight-arm-hang|Dead Hang|N|fo|la|T|OT|2|Hang with straight arms.;Keep shoulders active, away from your ears.;Breathe and hold.
+# --- Biceps
+curl-bb|Barbell Curl|B|bi|fo|W|IS|1|Keep your elbows pinned to your sides.;Curl the bar up without moving your shoulders.;Lower over two to three seconds until straight.
+curl-ez|EZ-Bar Curl|B|bi|fo|W|IS|1|Grip the angled portion of the bar.;Curl up without swinging.;Lower slowly.
+curl-db|Dumbbell Curl|D|bi|fo|W|IS|1|Palms facing forward.;Curl both dumbbells up, turning your pinkies slightly inward.;Lower with control.
+curl-alternate|Alternating Dumbbell Curl|D|bi|fo|W|IS|2|Alternate arms.;Turn your palm upward as you curl.;Lower all the way before switching.
+curl-hammer|Hammer Curl|D|bi|fo|W|IS|1|Keep palms facing each other the entire rep.;Curl up without flaring your elbows.;Lower slowly.
+curl-incline|Incline Dumbbell Curl|D|bi|fo|W|IS|2|Bench at 45 to 60 degrees with arms hanging straight down.;Curl without bringing your elbows forward.;Lower until you feel a stretch.
+curl-preacher|Preacher Curl|B|bi|fo|W|IS|2|Rest your armpits over the top of the pad.;Curl up to nearly vertical.;Lower slowly without snapping your elbows straight.
+curl-preacher-machine|Machine Preacher Curl|M|bi|fo|W|IS|1|Align your elbows with the machine's pivot.;Curl up squeezing your biceps.;Lower slowly.
+curl-concentration|Concentration Curl|D|bi||W|IS|2|Sit with your elbow braced against your inner thigh.;Curl toward your shoulder.;Lower until your arm is fully straight.
+curl-cable|Cable Curl|C|bi|fo|W|IS|1|Low pulley with elbows fixed at your sides.;Curl up squeezing your biceps.;Lower slowly without losing tension.
+curl-cable-rope|Cable Rope Hammer Curl|C|bi|fo|W|IS|2|Rope on the low pulley, palms facing each other.;Curl without moving your elbows.;Lower slowly.
+curl-bayesian|Bayesian Cable Curl|C|bi||W|IS|3|Face away from the low pulley with your arm behind you.;Bend your elbow without swinging it forward.;Extend fully at the bottom.
+curl-spider|Spider Curl|D|bi||W|IS|3|Chest on an incline bench with arms hanging straight down.;Curl up without moving your upper arms.;Lower slowly.
+curl-reverse|Reverse Curl|B|fo|bi|W|IS|2|Palms facing down.;Curl with your wrists straight.;Lower slowly.
+curl-band|Band Curl|R|bi|fo|R|IS|2|Stand on the band and hold both ends.;Curl up with elbows fixed.;Lower resisting the pull.
+curl-trx|Suspension Curl|S|bi|fo|R|IS|3|Lean back with palms facing up.;Bend your elbows to bring your hands toward your forehead.;Return slowly.
+# --- Triceps
+pushdown|Cable Triceps Pushdown|C|tri||W|IS|1|Elbows pinned to your sides.;Push down until your arms are straight.;Return until your forearms pass horizontal.
+pushdown-rope|Rope Triceps Pushdown|C|tri||W|IS|1|Keep elbows fixed at your sides.;Push down and spread the rope apart at the bottom.;Return slowly.
+pushdown-one|Single-Arm Cable Pushdown|C|tri||W|IS|3|Single handle with elbow tucked in.;Straighten your arm downward.;Return with control.
+overhead-cable|Overhead Cable Triceps Extension|C|tri||W|IS|1|Face away from the pulley, rope behind your head.;Extend your arms forward and up.;Return until you feel a stretch.
+overhead-db|Overhead Dumbbell Triceps Extension|D|tri||W|IS|1|Hold one dumbbell with both hands overhead.;Lower behind your head without flaring your elbows.;Extend back to straight.
+skullcrusher|Barbell Skullcrusher|B|tri||W|IS|1|Lie down, bar over your forehead with arms angled slightly back.;Bend your elbows while keeping upper arms still.;Extend back to the top.
+skullcrusher-db|Dumbbell Skullcrusher|D|tri||W|IS|2|Hold dumbbells with palms facing each other.;Lower to the sides of your head.;Extend your elbows.
+kickback|Dumbbell Triceps Kickback|D|tri||W|IS|2|Hinge forward with your upper arm pinned to your side.;Extend your elbow straight back.;Hold for a second and return.
+kickback-tri-cable|Cable Triceps Kickback|C|tri||W|IS|2|Pulley at mid height, hinge forward with your other hand on your thigh.;With your upper arm pinned to your side, extend your elbow back.;Hold for a second and return without moving your shoulder.
+dips-triceps|Triceps Dip|N|tri|ch,sh|+|VP|1|Keep your torso upright and elbows pointing back.;Lower until your elbows bend to 90 degrees.;Press back to straight.
+dips-bench|Bench Dip|N|tri|sh,ch|R|IS|2|Hands on the edge of a bench, legs out in front.;Lower with elbows pointing back.;Press up without shrugging your shoulders.
+triceps-machine|Machine Triceps Extension|M|tri||W|IS|2|Rest elbows on the pad aligned with the pivot.;Extend your arms.;Return slowly.
+triceps-trx|Suspension Triceps Extension|S|tri|ab|R|IS|3|Lean forward with arms straight.;Bend your elbows to bring your hands toward your forehead.;Press back to straight.
+# --- Forearms & Neck
+wrist-curl|Barbell Wrist Curl|B|fo||W|IS|2|Forearms supported with palms facing up.;Curl only your wrists upward.;Lower letting the bar roll to your fingertips.
+wrist-curl-db|Dumbbell Wrist Curl|D|fo||W|IS|3|Forearm resting on your thigh.;Curl your wrist upward.;Lower slowly.
+wrist-extension|Dumbbell Wrist Extension|D|fo||W|IS|3|Forearm supported, palm facing down.;Lift the back of your hand up.;Lower slowly.
+farmer|Farmer's Carry|D|fo|tr,ab|WD|OT|1|Pick up two weights and stand tall.;Walk with short steps and shoulders packed.;Set them down with a flat back.
+plate-pinch|Plate Pinch|P|fo||WT|OT|3|Put two smooth plates together and pinch them with your fingers.;Keep your arm straight.;Hold until your grip gives out.
+wrist-roller|Wrist Roller|O|fo||W|IS|3|Hold arms straight out in front.;Roll the cord up by turning your wrists.;Unroll slowly.
+neck-curl|Plate Neck Curl|P|ne||W|IS|3|Lie on your back with a plate over a towel on your forehead.;Bring your chin to your chest.;Lower very slowly using light weight.
+neck-extension|Plate Neck Extension|P|ne|tr|W|IS|3|Lie face down with a plate over a towel on the back of your head.;Lift your head in line with your spine.;Lower slowly.
+# --- Quads
+squat|Barbell Back Squat|B|qu|gl,ad,ha,lb|W|SQ|1|Bar on your upper back and feet shoulder-width apart.;Lower by sending your hips back and knees out until past parallel.;Stand up pushing the floor through your whole foot.
+squat-front|Front Squat|B|qu|gl,ab|W|SQ|2|Bar resting on your front shoulders with elbows high.;Squat down with an upright torso.;Stand up without letting your elbows drop.
+squat-low|Low-Bar Squat|B|qu|gl,ha,lb|W|SQ|3|Rest the bar across your rear delts.;Lean your torso slightly more and sit your hips back.;Stand up driving your back into the bar.
+squat-box|Box Squat|B|qu|gl,ha|W|SQ|3|Set a box at knee height or slightly lower.;Sit back onto it with control, without plopping down.;Drive up without rocking your torso.
+squat-smith|Smith Machine Squat|M|qu|gl|W|SQ|2|Place your feet slightly in front of the bar.;Squat down to parallel.;Stand up without snapping your knees locked.
+goblet|Dumbbell Goblet Squat|D|qu|gl,ab|W|SQ|1|Hold a dumbbell vertically against your chest.;Squat down with your elbows inside your knees.;Stand up keeping your chest tall.
+goblet-kb|Kettlebell Goblet Squat|K|qu|gl,ab|W|SQ|1|Hold the kettlebell by the sides of the handle.;Squat down with a flat back.;Stand up pushing through your whole foot.
+squat-hack|Hack Squat|M|qu|gl|W|SQ|1|Keep your back and hips flat against the pad.;Lower until your knees are deeply bent.;Press up without snapping your knees locked.
+squat-pendulum|Pendulum Squat|M|qu|gl|W|SQ|3|Shoulders under the pads and feet in the middle of the platform.;Squat as deep as you can without lifting your hips.;Press up with control.
+squat-belt|Belt Squat|M|qu|gl|W|SQ|3|Hook the belt around your hips.;Squat down with an upright torso.;Drive up through your legs.
+squat-air|Bodyweight Squat|N|qu|gl|R|SQ|1|Feet shoulder-width apart.;Sit your hips back and down.;Stand up squeezing your glutes.
+squat-jump|Jump Squat|N|qu|gl,ca|R|SQ|2|Drop into a half squat.;Jump explosively.;Land softly and flow into the next rep.
+squat-pistol|Pistol Squat|N|qu|gl,ab|R|SQ|3|Extend one leg straight in front of you.;Lower slowly on the standing leg.;Stand back up without putting the raised foot down.
+squat-trx|Suspension Squat|S|qu|gl|R|SQ|2|Hold the handles with arms straight.;Squat down with an upright torso.;Use your arms only as much as needed.
+squat-band|Band Squat|R|qu|gl|R|SQ|2|Stand on the band and loop it over your shoulders.;Squat down to parallel.;Stand up against the band's tension.
+squat-sissy|Sissy Squat|N|qu||R|IS|3|Hold a support and rise onto the balls of your feet.;Send your knees forward and lean your torso back.;Rise back up squeezing your quads.
+wall-sit|Wall Sit|N|qu|gl|T|SQ|2|Back flat against a wall and knees bent at 90 degrees.;Spread your weight evenly across both feet.;Breathe and hold.
+leg-press|Leg Press|M|qu|gl,ha|W|SQ|1|Feet shoulder-width apart in the middle of the sled.;Lower without letting your lower back peel off the pad.;Press up without locking out your knees.
+leg-press-one|Single-Leg Press|M|qu|gl|W|SQ|3|Place one foot in the center of the platform.;Lower while keeping your hips on the seat.;Press through your whole foot.
+leg-extension|Leg Extension|M|qu||W|IS|1|Align your knees with the machine's pivot.;Extend your legs straight and hold for a second.;Lower slowly.
+lunge-db|Dumbbell Lunge|D|qu|gl,ha|W|LU|1|Take a long step forward.;Lower until your back knee nearly touches the floor.;Push back up through your front heel.
+lunge-walk|Walking Lunge|D|qu|gl,ha|W|LU|1|Step forward alternating legs.;Lower with an upright torso.;Push up and step straight into the next rep.
+lunge-bb|Barbell Lunge|B|qu|gl,ha|W|LU|2|Bar across your upper back like a squat.;Step out and drop straight down.;Push back through your front heel.
+lunge-reverse|Reverse Dumbbell Lunge|D|qu|gl,ha|W|LU|2|Step backward.;Lower with your weight over your front leg.;Return to the starting position.
+lunge-air|Bodyweight Lunge|N|qu|gl|R|LU|1|Take a long step.;Lower your back knee toward the floor.;Step back and switch legs.
+lunge-side|Lateral Lunge|D|ad|qu,gl|W|LU|2|Take a wide step out to one side.;Bend that knee while keeping the other leg straight.;Push back to center.
+bulgarian|Bulgarian Split Squat|D|qu|gl,ha|W|LU|1|Rest your back foot on a bench.;Lower straight down until your front thigh is parallel.;Drive up through your front heel.
+bulgarian-air|Bodyweight Bulgarian Split Squat|N|qu|gl|R|LU|2|Place your back foot on a bench or chair.;Lower with control.;Stand up without momentum.
+step-up|Dumbbell Step-Up|D|qu|gl|W|LU|2|Place your whole foot on the box.;Step up pushing only with that leg.;Lower yourself slowly.
+# --- Hamstrings & Glutes
+rdl|Barbell Romanian Deadlift|B|ha|gl,lb|W|HI|1|Stand with the bar against your thighs and soft knees.;Push your hips back keeping the bar close to your legs.;Drive your hips forward squeezing your glutes once you feel the stretch.
+rdl-db|Dumbbell Romanian Deadlift|D|ha|gl,lb|W|HI|1|Hold dumbbells in front of your thighs.;Hinge at the hips with a flat back.;Stand up without overarching your back.
+rdl-one|Single-Leg Romanian Deadlift|D|ha|gl|W|HI|2|Stand on one leg with a soft knee.;Lower your torso as your other leg lifts behind you.;Return with control.
+deadlift-sumo|Sumo Deadlift|B|gl|ad,qu,ha,lb|W|HI|2|Wide stance with toes pointed out.;Grip inside your knees with chest tall.;Push the floor away and lock out upright.
+deadlift-hex|Trap Bar Deadlift|B|gl|qu,ha,tr|W|HI|2|Stand in the center of the bar.;Flat back and straight arms.;Push the floor away to stand tall.
+deadlift-stiff|Stiff-Leg Deadlift|B|ha|lb,gl|W|HI|3|Keep your knees nearly straight.;Lower the bar close to your legs.;Stand back up with a flat back.
+deadlift-kb|Kettlebell Deadlift|K|gl|ha,lb|W|HI|2|Kettlebell between your feet.;Hips back and flat back.;Stand up squeezing your glutes.
+leg-curl-lying|Lying Leg Curl|M|ha|ca|W|IS|1|Position your knees just off the edge of the bench.;Curl your heels toward your glutes.;Lower slowly.
+leg-curl-seated|Seated Leg Curl|M|ha|ca|W|IS|1|Align your knees with the pivot and lock the thigh pad down.;Curl your legs downward.;Return slowly.
+leg-curl-standing|Standing Leg Curl|M|ha||W|IS|3|Brace your thigh against the pad and hold the handles.;Curl your heel toward your glute.;Lower slowly.
+nordic|Nordic Hamstring Curl|N|ha||R|IS|3|Kneel with your ankles anchored.;Lower your straight body as slowly as you can.;Use your hands to push back up.
+leg-curl-ball|Stability Ball Leg Curl|O|ha|gl|R|IS|3|Heels on the ball with hips lifted.;Pull the ball in by bending your knees.;Extend back out without dropping your hips.
+leg-curl-trx|Suspension Leg Curl|S|ha|gl|R|IS|2|Heels in the straps with hips lifted.;Pull your heels toward your glutes.;Extend back out without dropping your hips.
+hip-thrust|Barbell Hip Thrust|B|gl|ha|W|HI|1|Upper back on a bench and bar across your hips.;Drive your hips up to horizontal with your chin tucked.;Squeeze for a second and lower.
+hip-thrust-machine|Machine Hip Thrust|M|gl|ha|W|HI|1|Secure the belt across your hips.;Drive up until your body is in line.;Lower slowly.
+hip-thrust-smith|Smith Machine Hip Thrust|M|gl|ha|W|HI|2|Use a pad on the bar.;Drive your hips up with feet planted firmly.;Lower with control.
+glute-bridge|Glute Bridge|N|gl|ha|R|HI|1|Lie on your back with feet close to your glutes.;Drive your hips up and squeeze.;Hold for a second and lower.
+glute-bridge-one|Single-Leg Glute Bridge|N|gl|ha|R|HI|2|Extend one leg straight in the air.;Drive your hips up using the other leg.;Lower without twisting your pelvis.
+kickback-cable|Cable Glute Kickback|C|gl|ha|W|IS|1|Ankle strap on the low pulley.;Kick your leg back without arching your lower back.;Return slowly.
+kickback-machine|Machine Glute Kickback|M|gl|ha|W|IS|2|Place your foot on the platform.;Push straight back.;Return with control.
+kickback-floor|Donkey Kick|N|gl||R|IS|2|Start on all fours.;Drive your heel toward the ceiling.;Lower without resting your knee on the floor.
+pull-through|Cable Pull-Through|C|gl|ha,lb|W|HI|3|Face away from the low pulley, rope between your legs.;Push your hips back with a flat back.;Drive your hips forward and squeeze.
+swing|Kettlebell Swing|K|gl|ha,lb,sh|W|HI|1|Hinge your hips back with the kettlebell between your legs.;Snap your hips forward so the bell floats up on its own.;Let it swing back and link the next rep.
+abduction-machine|Hip Abduction Machine|M|abd|gl|W|IS|1|Keep your back against the pad.;Push your legs apart as far as you can.;Close slowly.
+abduction-cable|Cable Hip Abduction|C|abd|gl|W|IS|3|Ankle strap on your outer leg.;Lift your leg out to the side without leaning.;Return slowly.
+abduction-band|Banded Lateral Walk|R|abd|gl|R|IS|2|Band above your knees in a half squat.;Step sideways without bringing your feet together.;Repeat in the other direction.
+clamshell|Clamshell|R|abd|gl|R|IS|3|Lie on your side, knees bent and feet together.;Open your top knee upward.;Lower slowly.
+adduction-machine|Hip Adduction Machine|M|ad||W|IS|1|Back against the pad and legs wide.;Squeeze your legs together.;Open slowly.
+adduction-cable|Cable Hip Adduction|C|ad||W|IS|3|Ankle strap on the leg closer to the pulley.;Sweep it across in front of your other leg.;Return slowly.
+copenhagen|Copenhagen Plank|N|ad|ab|T|CO|3|Lie on your side with your top leg resting on a bench.;Lift your hips until your body is in line.;Hold without rotating.
+# --- Calves
+calf-standing|Standing Calf Raise|M|ca||W|IS|1|Balls of your feet on the edge with heels dropped.;Rise up as high as you can.;Hold for a second and lower all the way down.
+calf-seated|Seated Calf Raise|M|ca||W|IS|1|Pad resting over your knees.;Raise your heels high.;Lower until you feel a full stretch.
+calf-press|Leg Press Calf Raise|M|ca||W|IS|1|Only the balls of your feet on the bottom of the platform.;Press through your ankles.;Return slowly with nearly straight knees.
+calf-db|Dumbbell Calf Raise|D|ca||W|IS|2|Balls of your feet on a step or weight plate.;Raise your heels.;Lower slowly.
+calf-air|Bodyweight Calf Raise|N|ca||R|IS|1|Balls of your feet on a step.;Rise up as high as you can.;Lower your heels below the step.
+calf-smith|Smith Machine Calf Raise|M|ca||W|IS|3|Bar on your upper back and balls of your feet on a plate.;Raise your heels.;Lower slowly.
+tibialis|Tibialis Raise|N|ca||R|IS|3|Lean your back against a wall with feet out in front.;Lift your toes toward your shins.;Lower slowly.
+# --- Abs
+plank|Plank|N|ab|sh|T|CO|1|Elbows under shoulders and body in a straight line.;Brace your core and glutes.;Breathe without letting your hips sag.
+plank-side|Side Plank|N|ab|abd|T|CO|1|Rest on one forearm and align your body.;Lift your hips.;Hold and switch sides.
+plank-weighted|Weighted Plank|P|ab|sh|WT|CO|3|Have someone place a plate on your back.;Keep your hips in line.;Breathe and hold.
+crunch|Crunch|N|ab||R|CO|1|Lie on your back with knees bent.;Curl your shoulders up by flexing your spine.;Lower slowly without pulling on your neck.
+crunch-cable|Cable Crunch|C|ab||W|CO|1|Kneel holding the rope beside your head.;Curl your elbows toward your thighs by flexing your trunk.;Return slowly.
+crunch-machine|Machine Crunch|M|ab||W|CO|1|Adjust the seat to align with your midsection.;Flex your trunk forward.;Return slowly.
+crunch-decline|Decline Crunch|N|ab||+|CO|2|Hook your feet in.;Curl up by flexing your spine.;Lower without dropping back.
+situp|Sit-Up|N|ab||R|CO|2|Feet planted and knees bent.;Sit all the way up.;Lower back down one vertebra at a time.
+leg-raise-hang|Hanging Leg Raise|N|ab|fo|R|CO|1|Hang without swinging.;Lift your legs while curling your pelvis up.;Lower slowly. Bend your knees if needed.
+leg-raise-lying|Lying Leg Raise|N|ab||R|CO|1|Lie on your back with hands under your hips.;Raise your legs to vertical.;Lower without arching your lower back.
+knee-raise|Captain's Chair Knee Raise|N|ab||R|CO|1|Forearms on the pads and back against the backrest.;Bring your knees up toward your chest.;Lower slowly.
+ab-wheel|Ab Wheel Rollout|O|ab|la,sh|R|CO|2|Kneel with arms straight on the wheel.;Roll forward without letting your lower back sag.;Pull back by bracing your abs.
+russian-twist|Russian Twist|P|ab||W|CO|1|Sit with your torso leaned slightly back.;Rotate to bring the plate to each side.;Keep your back flat.
+woodchop|Cable Woodchop|C|ab|sh|W|CO|2|High pulley to one side.;Pull diagonally across while rotating your torso.;Return slowly.
+pallof|Pallof Press|C|ab||W|CO|2|Pulley at chest height to one side.;Press your arms straight out without letting it twist you.;Hold for a second and return.
+dead-bug|Dead Bug|N|ab||R|CO|1|Lie on your back with arms and bent knees raised.;Extend one arm and the opposite leg.;Return without lifting your lower back and switch.
+bird-dog|Bird Dog|N|ab|lb,gl|R|CO|2|Start on all fours.;Extend one arm and the opposite leg.;Hold for a second and switch.
+hollow|Hollow Body Hold|N|ab||T|CO|2|Lie on your back with legs and shoulders off the floor.;Press your lower back flat into the ground.;Hold while breathing steadily.
+bicycle|Bicycle Crunch|N|ab||R|CO|2|Hands lightly beside your head.;Bring one elbow toward the opposite knee.;Alternate without pulling on your neck.
+v-up|V-Up|N|ab||R|CO|3|Lie flat with arms extended overhead.;Lift your arms and legs at the same time.;Lower with control.
+toes-to-bar|Toes-to-Bar|N|ab|la,fo|R|CO|3|Hang with active shoulders.;Bring your toes all the way to the bar.;Lower without swinging.
+mountain-climber|Mountain Climber|N|ab|sh,car|T|CO|1|Start in a push-up position.;Drive your knees alternately toward your chest.;Keep your hips low.
+l-sit|L-Sit|N|ab|tri|T|CO|3|Support yourself on parallel bars with straight arms.;Lift your legs to horizontal.;Hold with shoulders pushed down.
+side-bend|Dumbbell Side Bend|D|ab||W|CO|3|Hold a dumbbell in one hand.;Lean down toward that side.;Return to upright.
+# --- Full Body
+clean|Power Clean|B|fb|tr,qu,gl,sh|W|OT|2|Pull the bar off the floor like a deadlift.;Extend your hips explosively and shrug your shoulders.;Catch the bar on your front shoulders with elbows high.
+clean-jerk|Clean and Jerk|B|fb|sh,qu,gl,tr|W|OT|3|Clean the bar to your shoulders.;Dip your knees slightly.;Drive up and catch overhead with straight arms.
+snatch|Barbell Snatch|B|fb|sh,tr,gl,qu|W|OT|3|Wide grip and flat back.;Extend your hips explosively keeping the bar close.;Catch it overhead with arms locked out.
+thruster|Barbell Thruster|B|fb|qu,sh,gl,tri|W|OT|2|Bar racked on your shoulders.;Drop into a front squat.;Use the drive up to press the bar overhead.
+thruster-db|Dumbbell Thruster|D|fb|qu,sh,gl,tri|W|OT|2|Hold dumbbells on your shoulders.;Drop into a squat.;Stand up and press overhead in one motion.
+clean-press-kb|Kettlebell Clean and Press|K|fb|sh,gl,qu|W|OT|2|Pop the kettlebell to your shoulder using your hips.;Press straight overhead.;Lower with control.
+turkish|Turkish Get-Up|K|fb|sh,ab,gl|W|OT|3|Lie down holding the kettlebell straight up.;Stand up step by step without taking your eyes off it.;Reverse the movement slowly.
+snatch-kb|Kettlebell Snatch|K|fb|sh,gl,ha|W|OT|3|Swing the bell between your legs.;Pull it overhead in one smooth motion.;Punch your hand through so it doesn't bang your forearm.
+burpee|Burpee|N|fb|ch,qu,ab|R|OT|1|Drop to the floor and do a push-up.;Jump your feet back in.;Jump up reaching your arms overhead.
+battle-rope|Battle Ropes|O|fb|sh,ab|T|CA|2|Half squat with a flat back.;Create waves with your arms.;Keep a steady rhythm.
+sled-push|Sled Push|O|fb|qu,gl,ca|WD|OT|2|Arms straight and body leaned forward.;Drive forward with short steps.;Keep your back flat.
+wall-ball|Wall Ball|O|fb|qu,sh|W|OT|3|Hold the ball against your chest.;Squat down and throw it to the target.;Catch it and flow into the next squat.
+box-jump|Box Jump|O|qu|gl,ca|R|OT|2|Bend your knees and swing your arms back.;Jump up and land with your whole foot on the box.;Step back down.
+kb-halo|Kettlebell Halo|K|sh|ab|W|OT|3|Hold the kettlebell upside down by the handle.;Circle it slowly around your head.;Switch directions.
+sandbag-carry|Sandbag Carry|O|fb|ab,gl|WD|OT|3|Hug the sandbag tight against your chest.;Walk with a straight back.;Set it down by bending your knees.
+# --- Cardio
+run|Running|N|car|qu,ca|DT|CA|1|Start easy for a few minutes.;Take light steps with relaxed shoulders.;Finish by slowing your pace.
+treadmill|Treadmill|M|car|qu,ca|DT|CA|1|Attach the safety clip.;Run without holding onto the rails.;Slow the speed gradually.
+walk|Walking|N|car|ca|DT|CA|1|Brisk pace with a tall posture.;Swing your arms naturally.;Keep a pace where you can still talk.
+walk-incline|Incline Treadmill Walk|M|car|gl,ca|DT|CA|2|Set the incline between 5 and 12%.;Walk without holding the rails.;Adjust the speed so you can still hold a conversation.
+bike|Cycling|O|car|qu|DT|CA|1|Set the saddle at hip height.;Pedal at a steady cadence.;Finish easy.
+bike-static|Stationary Bike|M|car|qu|DT|CA|1|Adjust the seat so your leg is almost straight at the bottom.;Keep a steady cadence.;Adjust resistance up or down.
+elliptical|Elliptical|M|car|qu,gl|DT|CA|1|Keep your whole foot on the pedals.;Push and pull with your arms.;Keep your back straight.
+rower|Rowing Machine|M|car|ub,qu,la|DT|CA|1|Drive with your legs, lean back slightly, then pull with your arms.;Return in reverse order.;Keep a steady rhythm.
+stairs|Stair Climber|M|car|gl,qu,ca|T|CA|1|Step with your whole foot.;Don't lean your weight on the handrails.;Keep your torso upright.
+jump-rope|Jump Rope|O|car|ca|T|CA|1|Stay low on the balls of your feet.;Turn the rope with your wrists.;Keep a steady rhythm.
+jumping-jack|Jumping Jacks|N|car|sh,ca|T|CA|2|Jump your feet wide as you raise your arms.;Jump back to closed.;Keep a steady pace.
+high-knees|High Knees|N|car|qu,ab|T|CA|2|Run in place.;Drive your knees up to hip height.;Land on the balls of your feet.
+swim|Swimming|O|car|la,sh|DT|CA|1|Warm up with easy laps.;Reach long on each stroke.;Breathe in a steady rhythm.
+sprint|Sprints|N|car|ha,qu,ca|DT|CA|2|Warm up thoroughly first.;Run near max effort.;Walk to recover between reps.
+airbike|Air Bike|M|car|qu,sh|DT|CA|2|Push and pull with your arms.;Hold a pace you can sustain.;Use intervals for higher intensity.
+hiit|HIIT Circuit|N|car|fb|T|CA|2|Alternate hard work with rest.;Keep good form even when tired.;Finish with a cool-down.
+stretch|Stretching|N|ot||T|OT|1|Stretch without bouncing.;Hold each stretch for 20 to 40 seconds.;Breathe slowly.
+yoga|Yoga|N|ot|ab|T|OT|2|Move with your breath.;Never force a pose.;Finish with a few minutes of relaxation.
+sport|Other Sport|N|car|fb|T|CA|3|Warm up before starting.;Log the duration.;Jot down which sport it was in the note.

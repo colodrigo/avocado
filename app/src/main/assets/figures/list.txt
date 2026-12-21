@@ -1,0 +1,68 @@
+abduction-machine|e|Glúteo medio: máximo al abrir las piernas.
+adduction-machine|f|Aductores: máximo a mitad del cierre.
+arnold|f|Hombro: máximo en la primera parte de la subida. Tríceps: a media subida.
+back-extension|e|Lumbar, glúteo e isquios: máximo con el tronco cerca de la horizontal.
+bench|f|Pecho: máximo con la barra en el pecho y al empezar a subir. Tríceps: a media altura.
+bench-close|f|Tríceps: máximo a media altura. Pecho: abajo.
+bench-db|f|Pecho: máximo abajo, al empezar a subir.
+bench-decline|f|Pecho: máximo abajo, al empezar a subir. Tríceps: a media altura.
+bench-incline|f|Pecho y hombro: máximo abajo, al empezar a subir. Tríceps: a media altura.
+bench-incline-db|f|Pecho y hombro: máximo abajo, al empezar a subir.
+calf-seated|e|Sóleo: máximo arriba, de puntillas.
+calf-standing|e|Gemelos: máximo arriba, de puntillas.
+chest-press|f|Pecho: máximo al empezar a empujar. Tríceps: más adelante.
+chinup|e|Bíceps: máximo a media subida. Dorsal: algo más arriba.
+crunch-cable|f|Abdomen: máximo al final, con el tronco encogido.
+curl-bb|f|Bíceps: máximo desde que el antebrazo está horizontal.
+curl-cable|f|Bíceps: alto casi todo el recorrido, máximo a la mitad.
+curl-db|f|Bíceps: máximo desde que el antebrazo está horizontal.
+curl-hammer|f|Bíceps y antebrazo: máximo desde que el antebrazo está horizontal.
+curl-incline|f|Bíceps: máximo desde que el antebrazo está horizontal.
+curl-preacher|f|Bíceps: máximo en la primera parte de la subida.
+wrist-curl|f|Antebrazo: máximo en la segunda mitad.
+deadlift|e|Lumbar y cuádriceps: máximo al despegar. Glúteo e isquios: con la barra hacia la rodilla.
+deadlift-sumo|f|Cuádriceps, lumbar y aductores: máximo al despegar. Glúteo: hacia la rodilla.
+dips-chest|f|Pecho y tríceps: máximo abajo, al empezar a subir.
+face-pull|e|Hombro posterior: máximo al final, con las manos junto a la cara.
+fly-cable|f|Pecho: máximo en la segunda mitad del cierre.
+fly-db|f|Pecho: máximo abajo, con los brazos abiertos.
+glute-bridge|e|Glúteo: máximo en la parte alta.
+kickback-cable|e|Glúteo: máximo con la pierna atrás.
+hip-thrust|e|Glúteo: alto en toda la subida. La carga es mayor en la primera parte.
+kickback-tri-cable|e|Tríceps: máximo en la segunda mitad de la extensión.
+lat-pulldown|e|Dorsal: máximo con la barra entre la frente y la barbilla.
+lateral-cable|f|Hombro: máximo hacia la mitad, antes que con mancuernas.
+lateral-db|f|Hombro: máximo con los brazos en horizontal.
+leg-curl-lying|e|Isquios: máximo en la segunda mitad.
+leg-curl-seated|e|Isquios: máximo en la segunda mitad.
+leg-extension|f|Cuádriceps: máximo con la pierna casi estirada.
+leg-press|f|Cuádriceps y glúteo: máximo abajo, al empezar a empujar.
+leg-raise-hang|f|Abdomen: máximo arriba, con las piernas en horizontal.
+lunge-db|f|Cuádriceps y glúteo de la pierna de delante: máximo abajo, al empezar a subir.
+ohp|f|Hombro: máximo cuando la barra pasa por la cara. Tríceps: más arriba.
+ohp-db|f|Hombro: máximo abajo, al empezar a subir. Tríceps: a media subida.
+overhead-cable|f|Tríceps: máximo en la primera mitad de la extensión.
+pec-deck|f|Pecho: máximo a mitad del cierre.
+lat-pulldown-close|e|Bíceps: máximo a media bajada. Dorsal: algo más abajo.
+pullover-cable|e|Dorsal: máximo hacia la mitad del recorrido.
+pullup|e|Bíceps: máximo a media subida. Dorsal: algo más arriba.
+pushdown|e|Tríceps: máximo a mitad de la extensión.
+pushup|f|Pecho y tríceps: máximo abajo, al empezar a subir.
+rdl|e|Isquios y glúteo: máximo abajo, al empezar a subir.
+rear-fly-machine|e|Hombro posterior: máximo en la segunda mitad.
+rear-fly-db|e|Hombro posterior: máximo arriba, con los brazos abiertos.
+row-barbell|e|Espalda: máximo al final, con la barra en el abdomen.
+row-cable|e|Espalda: máximo al final, con el agarre en el abdomen.
+row-db|e|Espalda: máximo arriba, con la mancuerna junto a la cadera.
+row-inverted|f|Espalda: máximo arriba, con el pecho en la barra.
+row-machine|e|Espalda: máximo al final, con los codos atrás.
+row-tbar|e|Espalda: máximo al final, con el agarre en el abdomen.
+ohp-machine|f|Hombro: máximo en la primera parte. Tríceps: más arriba.
+shrug-db|e|Trapecio: máximo arriba.
+skullcrusher|f|Tríceps: máximo con el antebrazo horizontal, cerca de la cabeza.
+bulgarian|f|Cuádriceps y glúteo de la pierna de delante: máximo abajo, al empezar a subir.
+squat|e|Cuádriceps: máximo abajo, al empezar a subir. Glúteo: a media subida.
+goblet|f|Cuádriceps: máximo abajo, al empezar a subir. Glúteo: a media subida.
+squat-hack|f|Cuádriceps: máximo abajo, al empezar a subir.
+squat-smith|f|Cuádriceps: máximo abajo, al empezar a subir. Glúteo: a media subida.
+step-up|f|Cuádriceps y glúteo de la pierna que sube: máximo al empezar a subir.

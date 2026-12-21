@@ -1,0 +1,16 @@
+name: Galego
+energy: enerxia enerxetico calorias
+fat: graxas graxa
+saturated: saturadas saturados
+carbohydrate: hidratos carbohidratos glicidos
+sugar: azucres
+fiber: fibra
+protein: proteinas proteina
+salt: sal
+sodium: sodio
+other: monoinsaturadas poliinsaturadas insaturadas trans polialcois amidon colesterol vitamina vitaminas
+serving: porcion porcions racion unidade envase
+percent: ir*
+ignore: acidos graxos cales valor nutricional informacion total producto
+added: engadidos
+traces: trazas

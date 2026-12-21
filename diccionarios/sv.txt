@@ -1,0 +1,18 @@
+name: Svenska
+energy: energi energivarde kalorier
+fat: fett
+saturated: mattat mattade
+carbohydrate: kolhydrater kolhydrat
+sugar: sockerarter socker
+fiber: fiber fibrer kostfiber
+protein: protein
+salt: salt
+sodium: natrium
+other: enkelomattat fleromattat enkelomattade fleromattade omattat polyoler starkelse vitamin vitaminer kalcium jarn magnesium kalium fosfor zink jod trans laktos
+serving: portion portioner skiva forpackning glas
+percent: dri ri*
+ignore: fettsyror varav naringsvarde naringsdeklaration innehall totalt produkt
+added: tillsatt tillsatta
+traces: spar
+prepared: tillagad tillagat kokt
+negligible: obetydlig forsumbar

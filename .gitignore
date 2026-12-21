@@ -1,0 +1,15 @@
+.gradle/
+build/
+local.properties
+/bench/
+/bench2/
+/scans/
+/figures/modelos/
+.kotlin/
+*.log
+/figures/out/
+__pycache__/
+figures/progreso.json
+keystore.properties
+*.jks
+*.keystore

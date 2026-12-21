@@ -1,0 +1,18 @@
+name: Polski
+energy: energia energetyczna energetyczne kalorie
+fat: tluszcz tluszcze tluszczu
+saturated: nasycone nasyconych
+carbohydrate: weglowodany weglowodanow
+sugar: cukry cukrow
+fiber: blonnik blonnika
+protein: bialko bialka
+salt: sol soli
+sodium: sod
+other: jednonienasycone wielonienasycone nienasycone poliole skrobia witamina witaminy wapn zelazo magnez potas fosfor cynk jod trans
+serving: porcja porcji porcje opakowanie opakowaniu sztuka szklanka
+percent: rws rws*
+ignore: kwasy tluszczowe tym wartosc wartosci odzywcza odzywcze informacja srednia produktu razem
+added: dodane dodanych
+traces: sladowe
+prepared: przygotowan ugotowan
+negligible: znikom

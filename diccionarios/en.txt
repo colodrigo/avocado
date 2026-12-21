@@ -1,0 +1,18 @@
+name: English
+energy: energy energetic calories
+fat: fat fats
+saturated: saturates saturated
+carbohydrate: carbohydrate carbohydrates carbs
+sugar: sugars sugar
+fiber: fibre fiber
+protein: proteins protein
+salt: salt
+sodium: sodium
+other: monoinsaturates monounsaturates polyunsaturates monounsaturated polyunsaturated unsaturated unsaturates trans polyols starch cholesterol vitamin vitamins calcium iron magnesium potassium phosphorus zinc iodine
+serving: serving servings portion
+percent: nrv dr gda ri
+ignore: acids which nutrition nutritional information value typical total product
+added: added
+traces: traces
+prepared: prepared cooked
+negligible: insignificant negligible

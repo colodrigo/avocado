@@ -1,0 +1,18 @@
+name: Dansk
+energy: energi kalorier
+fat: fedt
+saturated: mattede maettede maettet
+carbohydrate: kulhydrat kulhydrater
+sugar: sukkerarter sukker
+fiber: kostfibre fibre fiber kostfiber
+protein: protein proteiner
+salt: salt
+sodium: natrium
+other: enkeltumaettede flerumaettede umaettede enkeltumattede flerumattede polyoler sukkeralkoholer stivelse vitamin vitaminer calcium jern magnesium kalium fosfor zink jod trans
+serving: portion portioner stk pakke glas skive
+percent: ri* dri
+ignore: fedtsyrer heraf naeringsindhold naeringsdeklaration indhold total produkt
+added: tilsat tilsatte
+traces: spor
+prepared: tilberedt kogt
+negligible: ubetydelig

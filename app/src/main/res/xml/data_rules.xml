@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nothing goes to Google's cloud. Moving to a new phone with Android's own transfer (cable or Wi-Fi, phone to
+     phone) does carry everything; besides, Ajustes has «Pasar a otro móvil». -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" />
+        <exclude domain="file" />
+        <exclude domain="database" />
+        <exclude domain="sharedpref" />
+        <exclude domain="external" />
+    </cloud-backup>
+</data-extraction-rules>

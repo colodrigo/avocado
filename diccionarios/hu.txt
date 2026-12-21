@@ -1,0 +1,18 @@
+name: Magyar
+energy: energia energiatartalom kaloria
+fat: zsir zsirok
+saturated: telitett
+carbohydrate: szenhidrat szenhidratok
+sugar: cukrok cukor
+fiber: rost rostok elelmirost
+protein: feherje feherjek
+salt: so
+sodium: natrium
+other: telitetlen egyszeresen tobbszorosen poliolok kemenyito vitamin vitaminok kalcium vas magnezium kalium foszfor cink jod transz
+serving: adag adagonkent darab csomag
+percent: rib
+ignore: zsirsavak amelybol ebbol tapertek tapanyag atlagos osszesen termek
+added: hozzaadott
+traces: nyomokban
+prepared: elkeszit fott
+negligible: elhanyagolhat

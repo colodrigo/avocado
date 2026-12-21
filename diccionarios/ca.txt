@@ -1,0 +1,18 @@
+name: Català
+energy: energetic energia calories
+fat: greixos greix lipids
+saturated: saturats
+carbohydrate: hidrats glucids
+sugar: sucres
+fiber: fibra fibres
+protein: proteines proteina
+salt: sal
+sodium: sodi
+other: monoinsaturats poliinsaturats insaturats trans polialcohols polyols mido colesterol vitamina vitamines calci ferro magnesi potassi fosfor
+serving: porcio porcions racio racions unitat unitats envas got llesca galeta iogurt llauna bossa cullerada
+percent: ir* vrn vrn*
+ignore: acids quals valor valors nutricional informacio declaracio contingut total producte preparat
+added: afegits
+traces: traces
+prepared: preparat cuinat
+negligible: insignificant

@@ -1,0 +1,18 @@
+name: Română
+energy: energetica energie calorii
+fat: grasimi grasime lipide
+saturated: saturati saturate
+carbohydrate: glucide carbohidrati
+sugar: zaharuri zahar
+fiber: fibre fibra
+protein: proteine
+salt: sare
+sodium: sodiu
+other: mononesaturati polinesaturati nesaturati mononesaturate polinesaturate polioli amidon vitamina vitamine calciu fier magneziu potasiu fosfor zinc iod trans
+serving: portie portii bucata ambalaj
+percent: cr* vnr
+ignore: acizi grasi care valoare valori nutritionala nutritionale declaratie medii total produs
+added: adaugate
+traces: urme
+prepared: preparat gatit
+negligible: neglijabil

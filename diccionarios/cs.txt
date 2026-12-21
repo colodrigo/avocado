@@ -1,0 +1,18 @@
+name: Čeština a slovenčina
+energy: energie energia energeticka
+fat: tuky tuk
+saturated: nasycene nasytene nasycenych nasytenych
+carbohydrate: sacharidy
+sugar: cukry
+fiber: vlaknina
+protein: bilkoviny bielkoviny
+salt: sul sol
+sodium: sodik
+other: mononenasycene polynenasycene mononenasytene polynenasytene nenasycene nenasytene polyoly skrob vitamin vitaminy vapnik zelezo horcik draslik trans
+serving: porce porcia porcie baleni balenie kus
+percent: rhp rhp*
+ignore: mastne kyseliny toho hodnota hodnoty vyzivove nutricni nutricne udaje celkem spolu
+added: pridane
+traces: stopove
+prepared: pripraven pripraveneho uvaren
+negligible: zanedbateln

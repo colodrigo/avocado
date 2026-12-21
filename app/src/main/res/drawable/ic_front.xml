@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo 7: the avocado cut in half, the skin darker on one side and the pit as a hole. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#3F8F3C" android:pathData="M54,28 C61,28 64,34 66,42 C68,49 72,53 72,62 C72,72 64,80 54,80 C44,80 36,72 36,62 C36,53 40,49 42,42 C44,34 47,28 54,28 Z"/>
+    <group android:scaleX="0.875" android:scaleY="0.94" android:pivotX="40" android:pivotY="53">
+        <path android:fillColor="#A6D98B" android:pathData="M54,28 C61,28 64,34 66,42 C68,49 72,53 72,62 C72,72 64,80 54,80 C44,80 36,72 36,62 C36,53 40,49 42,42 C44,34 47,28 54,28 Z"/>
+    </group>
+    <path android:fillColor="#000000" android:pathData="M52,61 m-8.5,0 a8.5,8.5 0 1,0 17,0 a8.5,8.5 0 1,0 -17,0"/>
+</vector>

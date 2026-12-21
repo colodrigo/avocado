@@ -1,0 +1,18 @@
+name: Deutsch
+energy: energie brennwert kalorien
+fat: fett
+saturated: gesattigte gesattigt
+carbohydrate: kohlenhydrate
+sugar: zucker
+fiber: ballaststoffe
+protein: eiweiss eiweis protein
+salt: salz
+sodium: natrium
+other: ungesattigte ungesattigt mehrwertige alkohole starke vitamin vitamine calcium eisen magnesium kalium phosphor zink jod trans
+serving: portion portionen packung glas scheibe becher
+percent: nrv rm*
+ignore: fettsauren davon nahrwerte nahrwert nahrwertangaben durchschnittliche einfach mehrfach gesamt produkt
+added: zugesetzte
+traces: spuren
+prepared: zubereit gekocht gegart
+negligible: geringfugig

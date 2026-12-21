@@ -1,0 +1,367 @@
+# = id | título | nivel | objetivo | lugar | explicación
+# - día
+# ejercicio series x repeticiones [rDescanso] [sSuperserie]
+
+= full-new | Primeros pasos: cuerpo entero | Principiante | Ganar músculo | Gimnasio | Tres días por semana con máquinas y ejercicios fáciles de aprender. Deja un día de descanso entre sesiones.
+- Día A
+leg-press 3x10-12 r120
+chest-press 3x10-12 r120
+lat-pulldown 3x10-12 r120
+leg-curl-seated 2x12-15 r90
+lateral-db 2x12-15 r60
+plank 3x30s r60
+- Día B
+goblet 3x10-12 r120
+ohp-machine 3x10-12 r120
+row-machine 3x10-12 r120
+leg-extension 2x12-15 r90
+curl-db 2x12-15 r60
+pushdown-rope 2x12-15 r60
+- Día C
+rdl-db 3x10-12 r120
+bench-db 3x10-12 r120
+row-cable 3x10-12 r120
+lunge-db 2x10-12 r90
+calf-standing 2x12-15 r60
+dead-bug 3x10 r60
+
+= full-strength | Fuerza básica 5×5 | Principiante | Ganar fuerza | Gimnasio | Pocos ejercicios con barra y mucho peso. Alterna los días A y B, tres veces por semana, y sube peso cada vez que completes las series.
+- Día A
+squat 5x5 r180
+bench 5x5 r180
+row-barbell 5x5 r180
+- Día B
+squat 5x5 r180
+ohp 5x5 r180
+deadlift 1x5 r240
+chinup 3x6-10 r120
+
+= full-mid | Cuerpo entero 3 días | Intermedio | Ganar músculo | Gimnasio | Cada músculo tres veces por semana con ejercicios distintos cada día.
+- Día A
+squat 4x6-8 r180
+bench 4x6-8 r180
+row-cable 3x8-12 r120
+leg-curl-lying 3x10-12 r90
+lateral-cable 3x12-15 r60
+curl-ez 3x10-12 r60
+- Día B
+deadlift 3x5 r240
+ohp-db 4x8-10 r120
+lat-pulldown 4x8-12 r120
+leg-extension 3x12-15 r90
+fly-cable 3x12-15 r60
+pushdown-rope 3x10-12 r60
+- Día C
+leg-press 4x10-12 r150
+bench-incline-db 4x8-10 r120
+row-db 3x8-12 r120
+hip-thrust 3x8-12 r120
+rear-fly-machine 3x12-15 r60
+crunch-cable 3x12-15 r60
+
+= upper-lower | Torso y pierna 4 días | Intermedio | Ganar músculo | Gimnasio | Dos días de torso y dos de pierna. El reparto más equilibrado para entrenar cuatro días.
+- Torso A
+bench 4x6-8 r180
+row-barbell 4x6-10 r150
+ohp-db 3x8-12 r120
+lat-pulldown 3x8-12 r120
+curl-ez 3x10-12 r60 s1
+pushdown 3x10-12 r60 s1
+- Pierna A
+squat 4x6-8 r180
+rdl 3x8-10 r150
+leg-press 3x10-12 r120
+leg-curl-lying 3x10-12 r90
+calf-standing 4x10-15 r60
+leg-raise-hang 3x10-15 r60
+- Torso B
+bench-incline-db 4x8-10 r120
+pullup 4x6-10 r150
+row-cable 3x10-12 r120
+lateral-db 4x12-15 r60
+curl-hammer 3x10-12 r60 s1
+overhead-cable 3x10-12 r60 s1
+- Pierna B
+deadlift 3x5 r240
+bulgarian 3x8-12 r120
+leg-extension 3x12-15 r90
+leg-curl-seated 3x10-15 r90
+calf-seated 4x12-15 r60
+plank 3x45s r60
+
+= ppl-3 | Empuje, tirón y pierna | Intermedio | Ganar músculo | Gimnasio | El reparto clásico en tres días. Si puedes entrenar seis, repítelo dos veces por semana.
+- Empuje
+bench 4x6-8 r180
+ohp-db 3x8-12 r120
+bench-incline-db 3x8-12 r120
+lateral-cable 4x12-15 r60
+fly-cable 3x12-15 r60
+pushdown-rope 3x10-12 r60
+overhead-cable 2x12-15 r60
+- Tirón
+deadlift 3x5 r240
+lat-pulldown 4x8-12 r120
+row-cable 4x8-12 r120
+face-pull 3x12-15 r60
+curl-ez 3x8-12 r60
+curl-hammer 3x10-12 r60
+shrug-db 3x10-15 r60
+- Pierna
+squat 4x6-8 r180
+leg-press 3x10-12 r120
+rdl 3x8-10 r150
+leg-extension 3x12-15 r90
+leg-curl-seated 3x10-15 r90
+calf-standing 4x10-15 r60
+
+= ppl-6 | Empuje, tirón y pierna 6 días | Avanzado | Ganar músculo | Gimnasio | Cada músculo dos veces por semana, un día pesado y otro con más repeticiones.
+- Empuje pesado
+bench 4x5-7 r180
+ohp 3x6-8 r180
+dips-chest 3x8-12 r120
+lateral-db 4x12-15 r60
+skullcrusher 3x8-12 r90
+- Tirón pesado
+pullup 4x5-8 r180
+row-barbell 4x6-8 r150
+row-chest-db 3x8-12 r120
+rear-fly-machine 4x12-15 r60
+curl-bb 3x8-10 r90
+- Pierna pesada
+squat 4x5-7 r240
+rdl 4x6-8 r180
+leg-press 3x10-12 r120
+leg-curl-lying 3x8-12 r90
+calf-standing 4x8-12 r60
+- Empuje ligero
+bench-incline-db 4x8-12 r120
+ohp-machine 3x10-12 r120
+fly-cable 3x12-15 r60
+lateral-cable 4x15-20 r60
+overhead-cable 3x12-15 r60
+- Tirón ligero
+lat-pulldown-close 4x10-12 r120
+row-cable 4x10-12 r120
+pullover-cable 3x12-15 r60
+face-pull 4x15-20 r60
+curl-incline 3x10-12 r60
+curl-hammer 3x10-12 r60
+- Pierna ligera
+squat-hack 4x10-12 r150
+hip-thrust 4x8-12 r120
+leg-extension 4x12-15 r60
+leg-curl-seated 4x12-15 r60
+calf-seated 4x12-20 r60
+
+= strength-4 | Fuerza 4 días | Avanzado | Ganar fuerza | Gimnasio | Un levantamiento principal cada día y ejercicios que lo ayudan.
+- Sentadilla
+squat 5x3-5 r240
+leg-press 3x8-10 r150
+leg-curl-lying 3x8-12 r90
+ab-wheel 3x8-12 r60
+- Press de banca
+bench 5x3-5 r240
+bench-incline-db 3x8-10 r120
+row-chest-db 4x8-10 r120
+pushdown 3x10-12 r60
+- Peso muerto
+deadlift 4x3-5 r300
+squat-front 3x5-6 r180
+back-extension 3x10-12 r90
+leg-raise-hang 3x10-15 r60
+- Press militar
+ohp 5x3-5 r210
+bench-close 3x6-8 r150
+pullup 4x6-10 r150
+face-pull 3x15 r60
+
+= glutes | Glúteos y pierna | Intermedio | Ganar músculo | Gimnasio | Tres días con más trabajo de glúteo, y torso para mantener el equilibrio.
+- Glúteo pesado
+hip-thrust 4x6-10 r180
+rdl 4x8-10 r150
+bulgarian 3x8-12 r120
+abduction-machine 3x15-20 r60
+kickback-cable 3x12-15 r60
+- Torso
+lat-pulldown 3x8-12 r120
+ohp-db 3x8-12 r120
+row-cable 3x10-12 r120
+chest-press 3x10-12 r120
+lateral-db 3x12-15 r60
+- Pierna completa
+squat 4x8-10 r150
+hip-thrust-machine 3x10-15 r120
+leg-curl-seated 3x10-15 r90
+lunge-walk 3x10-12 r90
+adduction-machine 3x12-15 r60
+calf-standing 3x12-15 r60
+
+= arms | Brazos y hombros | Intermedio | Ganar músculo | Gimnasio | Un día extra para brazos y hombros, en superseries cortas.
+- Brazos y hombros
+curl-ez 4x8-12 r75 s1
+skullcrusher 4x8-12 r75 s1
+curl-incline 3x10-12 r75 s2
+overhead-cable 3x10-12 r75 s2
+lateral-cable 4x12-15 r60
+rear-fly-db 3x12-15 r60
+curl-reverse 3x12-15 r60
+
+= db-full | Solo mancuernas: cuerpo entero | Principiante | Ganar músculo | Mancuernas | Tres días con un par de mancuernas y, si tienes, un banco.
+- Día A
+goblet 4x10-12 r90
+bench-db 4x8-12 r120
+row-db 4x8-12 r90
+lateral-db 3x12-15 r60
+curl-db 3x10-12 r60
+- Día B
+rdl-db 4x8-12 r120
+ohp-db 4x8-12 r120
+row-chest-db 3x10-12 r90
+lunge-db 3x10-12 r90
+overhead-db 3x10-12 r60
+- Día C
+bulgarian 4x8-12 r120
+bench-incline-db 4x8-12 r120
+rear-fly-db 3x12-15 r60
+curl-hammer 3x10-12 r60 s1
+kickback 3x12-15 r60 s1
+calf-db 3x15-20 r60
+
+= db-ul | Solo mancuernas: torso y pierna | Intermedio | Ganar músculo | Mancuernas | Cuatro días en casa con mancuernas.
+- Torso A
+bench-db 4x8-10 r120
+row-db 4x8-12 r90
+ohp-db 3x8-12 r120
+lateral-db 3x12-15 r60
+curl-db 3x10-12 r60 s1
+overhead-db 3x10-12 r60 s1
+- Pierna A
+bulgarian 4x8-12 r120
+rdl-db 4x8-12 r120
+goblet 3x12-15 r90
+calf-db 4x15-20 r60
+- Torso B
+bench-incline-db 4x8-12 r120
+row-chest-db 4x10-12 r90
+arnold 3x8-12 r120
+rear-fly-db 3x12-15 r60
+curl-hammer 3x10-12 r60 s1
+skullcrusher-db 3x10-12 r60 s1
+- Pierna B
+lunge-walk 4x10-12 r90
+rdl-one 3x10-12 r90
+step-up 3x10-12 r90
+plank 3x45s r60
+
+= home-new | En casa sin material | Principiante | Estar en forma | En casa | Tres días con tu propio peso. Solo necesitas una silla firme.
+- Día A
+squat-air 3x15-20 r60
+pushup-incline 3x8-12 r60
+glute-bridge 3x15-20 r60
+superman 3x12-15 r45
+plank 3x30s r45
+- Día B
+lunge-air 3x10-12 r60
+pushup-knees 3x8-12 r60
+dips-bench 3x8-12 r60
+bird-dog 3x10 r45
+plank-side 2x25s r45
+- Día C
+bulgarian-air 3x8-12 r60
+pushup 3x6-12 r75
+glute-bridge-one 3x10-12 r60
+dead-bug 3x10 r45
+mountain-climber 3x30s r45
+
+= calisthenics | Con tu peso: calistenia | Intermedio | Ganar fuerza | En casa | Necesitas una barra de dominadas y unas paralelas.
+- Empuje
+dips-triceps 4x6-12 r120
+pushup-decline 4x10-15 r90
+pike-pushup 3x6-10 r90
+pushup-diamond 3x8-15 r75
+hollow 3x30s r60
+- Tirón
+pullup 5x4-8 r150
+chinup 3x6-10 r120
+row-inverted 4x8-15 r90
+leg-raise-hang 4x8-15 r60
+straight-arm-hang 3x30s r60
+- Pierna
+squat-pistol 4x5-8 r120
+bulgarian-air 4x12-15 r90
+nordic 3x4-8 r120
+squat-jump 3x12-15 r75
+calf-air 4x15-25 r45
+
+= travel | De viaje: habitación de hotel | Principiante | Estar en forma | Viaje | Veinte minutos sin material ni ruido.
+- Rápida
+squat-air 3x20 r30
+pushup 3x8-15 r30
+lunge-air 3x12 r30
+glute-bridge 3x20 r30
+plank 3x40s r30
+
+= band | Solo con bandas | Principiante | Estar en forma | Bandas | Dos días con un juego de bandas elásticas.
+- Día A
+squat-band 4x12-15 r60
+row-band 4x12-15 r60
+pushup 3x8-15 r60
+curl-band 3x12-15 r45
+abduction-band 3x15-20 r45
+- Día B
+glute-bridge 4x15-20 r60
+pullup-band 4x5-10 r90
+band-pull-apart 4x15-20 r45
+clamshell 3x15-20 r45
+dead-bug 3x10 r45
+
+= trx | Banda de suspensión | Intermedio | Estar en forma | Suspensión | Cuerpo entero con un TRX o similar.
+- Cuerpo entero
+squat-trx 4x12-15 r60
+row-trx 4x10-15 r60
+triceps-trx 3x10-15 r60
+curl-trx 3x10-15 r60
+leg-curl-trx 3x10-15 r60
+plank 3x40s r45
+
+= kettlebell | Solo pesa rusa | Intermedio | Estar en forma | Pesa rusa | Dos días con una sola pesa.
+- Día A
+swing 5x15 r60
+goblet-kb 4x10-12 r90
+row-kb 4x10-12 r75
+kb-halo 3x8 r60
+- Día B
+deadlift-kb 4x12 r90
+clean-press-kb 4x6-8 r90
+swing 5x20 r60
+turkish 3x2 r90
+
+= hiit | HIIT y cardio | Intermedio | Estar en forma | En casa | Intervalos cortos e intensos, con poco descanso. Calienta cinco minutos antes.
+- Circuito
+jumping-jack 4x40s r20
+burpee 4x10 r40
+mountain-climber 4x40s r20
+squat-jump 4x15 r40
+high-knees 4x40s r20
+plank 3x40s r30
+
+= run-5k | Empezar a correr 5 km | Principiante | Estar en forma | Aire libre | Tres salidas por semana. Sube la distancia cuando la anterior te resulte cómoda.
+- Salida corta
+walk 1x1km r0
+run 1x2km r0
+stretch 3x30s r10
+- Intervalos
+walk 1x1km r0
+sprint 6x0.2km r90
+walk 1x1km r0
+- Salida larga
+run 1x4km r0
+stretch 3x30s r10
+
+= core | Abdomen en 15 minutos | Principiante | Estar en forma | En casa | Para añadir al final de cualquier entreno o hacer suelto.
+- Abdomen
+dead-bug 3x10 r30
+crunch 3x15-20 r30
+plank-side 3x30s r30
+leg-raise-lying 3x10-15 r30
+plank 3x45s r30

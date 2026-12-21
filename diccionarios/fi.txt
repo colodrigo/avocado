@@ -1,0 +1,17 @@
+name: Suomi
+energy: energia energiaa energiasisalto
+fat: rasva rasvaa
+saturated: tyydyttynytta tyydyttynyt tyydyttyneita tyydyttyneet
+carbohydrate: hiilihydraatit hiilihydraattia hiilihydraatteja hiilihydraatti
+sugar: sokeria sokereita sokerit
+fiber: ravintokuitu ravintokuitua kuitu kuitua
+protein: proteiini proteiinia proteiinit
+salt: suola suolaa
+sodium: natrium natriumia
+other: kertatyydyttymatonta monityydyttymatonta kertatyydyttymattomat monityydyttymattomat tyydyttymatonta tyydyttymattomat polyolit polyoleja tarkkelys tarkkelysta vitamiini vitamiinit laktoosi laktoosia kalsium kalsiumia rauta transrasva
+serving: annos annosta annoksessa pakkaus
+percent: vrt
+ignore: josta joista ravintosisalto ravintoarvo rasvat rasvahappoja rasvahapot yhteensa tuote
+added: lisatty lisattya
+prepared: valmistettu keitetty
+negligible: merkityksetto

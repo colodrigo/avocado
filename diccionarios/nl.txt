@@ -1,0 +1,18 @@
+name: Nederlands
+energy: energie calorieen
+fat: vetten vet
+saturated: verzadigde verzadigd
+carbohydrate: koolhydraten
+sugar: suikers
+fiber: vezels voedingsvezels voedingsvezel
+protein: eiwitten eiwit
+salt: zout
+sodium: natrium
+other: onverzadigde onverzadigd enkelvoudig meervoudig polyolen zetmeel vitamine vitaminen ijzer trans
+serving: portie porties verpakking snee glas
+percent: ri* adh
+ignore: vetzuren waarvan voedingswaarde voedingswaarden gemiddelde totaal product
+added: toegevoegde
+traces: sporen
+prepared: bereid gekookt
+negligible: verwaarloosbar

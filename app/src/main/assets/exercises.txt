@@ -1,0 +1,263 @@
+# id|nombre|equipo|músculo principal|secundarios|datos|movimiento|nivel|técnica;técnica;...
+# equipo: B barra, D mancuerna, M máquina, C polea, K pesa rusa, P disco, N sin equipo, R banda, S suspensión, O otro
+# datos: W peso y reps, R reps, + lastre, - asistido, T duración, WT peso y duración, DT distancia y duración, WD peso y distancia
+# movimiento: SQ sentadilla, HI bisagra, LU zancada, HP empuje horizontal, VP empuje vertical, HL tirón horizontal, VL tirón vertical, IS aislamiento, CO core, CA cardio, OT otro
+# --- Pecho
+bench|Press de banca con barra|B|ch|sh,tri|W|HP|1|Túmbate con los ojos bajo la barra, pies firmes y omóplatos juntos contra el banco.;Baja la barra al centro del pecho con los codos a unos 60 grados del torso.;Empuja hasta estirar los brazos sin despegar los hombros ni la cadera.
+bench-db|Press de banca con mancuernas|D|ch|sh,tri|W|HP|1|Empieza con las mancuernas sobre el pecho y los brazos estirados.;Baja hasta notar el estiramiento, con los antebrazos verticales.;Sube acercando las mancuernas sin chocarlas.
+bench-incline|Press inclinado con barra|B|ch|sh,tri|W|HP|1|Pon el banco entre 30 y 45 grados.;Baja la barra a la parte alta del pecho.;Empuja hacia arriba y un poco atrás, hasta quedar sobre los hombros.
+bench-incline-db|Press inclinado con mancuernas|D|ch|sh,tri|W|HP|1|Banco a 30 grados y omóplatos juntos.;Baja las mancuernas a los lados de la parte alta del pecho.;Empuja sin arquear la espalda.
+bench-decline|Press declinado con barra|B|ch|tri,sh|W|HP|2|Asegura los pies antes de descolgar la barra.;Baja a la parte baja del pecho.;Sube en línea recta y controla la bajada.
+bench-decline-db|Press declinado con mancuernas|D|ch|tri,sh|W|HP|3|Asegura los pies y sube las mancuernas una a una.;Baja a los lados de la parte baja del pecho.;Empuja hasta casi estirar los codos.
+bench-close|Press de banca agarre cerrado|B|tri|ch,sh|W|HP|2|Agarra la barra a la anchura de los hombros.;Baja con los codos pegados al cuerpo.;Empuja pensando en estirar los codos.
+bench-smith|Press de banca en multipower|M|ch|sh,tri|W|HP|2|Coloca el banco para que la barra baje al centro del pecho.;Gira las muñecas para soltar los seguros.;Baja con control y empuja sin bloquear de golpe.
+bench-incline-smith|Press inclinado en multipower|M|ch|sh,tri|W|HP|2|Banco a 30 grados, con la barra sobre la parte alta del pecho.;Baja hasta rozar el pecho.;Empuja manteniendo los omóplatos juntos.
+chest-press|Press de pecho en máquina|M|ch|sh,tri|W|HP|1|Ajusta el asiento para que las asas queden a media altura del pecho.;Empuja sin separar la espalda del respaldo.;Vuelve despacio hasta notar el estiramiento.
+chest-press-incline|Press inclinado en máquina|M|ch|sh,tri|W|HP|2|Asas a la altura de la parte alta del pecho.;Empuja hacia arriba sin encoger los hombros.;Vuelve con control.
+floor-press|Press en el suelo con mancuernas|D|ch|tri,sh|W|HP|3|Túmbate en el suelo con las rodillas dobladas.;Baja hasta que los brazos toquen el suelo.;Para un instante y empuja.
+fly-db|Aperturas con mancuernas|D|ch|sh|W|IS|2|Brazos casi estirados sobre el pecho.;Abre en arco hasta la altura del pecho.;Cierra como si abrazaras un árbol, sin doblar más los codos.
+fly-incline-db|Aperturas inclinadas con mancuernas|D|ch|sh|W|IS|3|Banco a 30 grados y codos un poco doblados.;Abre hasta notar el estiramiento.;Cierra arriba apretando el pecho.
+fly-cable|Cruce de poleas|C|ch|sh|W|IS|1|Poleas altas y un paso adelante.;Lleva las manos juntas delante de la cadera.;Vuelve despacio sin que las pesas toquen.
+fly-cable-low|Cruce de poleas bajas|C|ch|sh|W|IS|2|Poleas abajo y palmas hacia delante.;Sube las manos hasta la altura de los ojos.;Aprieta la parte alta del pecho y baja despacio.
+pec-deck|Contractora de pecho|M|ch|sh|W|IS|1|Codos a la altura del pecho y espalda apoyada.;Junta los brazos delante y aprieta un segundo.;Abre hasta notar el estiramiento, sin pasarte.
+pushup|Flexiones|N|ch|tri,sh,ab|R|HP|1|Manos algo más abiertas que los hombros y cuerpo en línea recta.;Baja hasta casi tocar el suelo con el pecho.;Empuja sin hundir la cadera.
+pushup-incline|Flexiones inclinadas|N|ch|tri,sh|R|HP|1|Apoya las manos en un banco o una mesa firme.;Baja el pecho hasta el borde.;Empuja con el cuerpo recto. Cuanto más alto el apoyo, más fácil.
+pushup-knees|Flexiones con rodillas apoyadas|N|ch|tri,sh|R|HP|2|Apoya las rodillas y alinea hombros, cadera y rodillas.;Baja el pecho al suelo.;Empuja sin doblar la cadera.
+pushup-decline|Flexiones declinadas|N|ch|sh,tri|R|HP|2|Apoya los pies en un banco.;Baja el pecho manteniendo el abdomen duro.;Empuja hasta estirar los brazos.
+pushup-diamond|Flexiones diamante|N|tri|ch,sh|R|HP|2|Junta las manos bajo el pecho formando un rombo.;Baja con los codos pegados al cuerpo.;Empuja hasta estirar los codos.
+pushup-weighted|Flexiones con lastre|P|ch|tri,sh,ab|+|HP|3|Pide que te coloquen el disco en la parte alta de la espalda.;Baja con el cuerpo recto.;Empuja con control.
+dips-chest|Fondos para pecho|N|ch|tri,sh|+|HP|1|Sujétate en las paralelas e inclina el torso hacia delante.;Baja hasta que los hombros queden a la altura de los codos.;Empuja sin balancearte.
+dips-assisted|Fondos asistidos|M|ch|tri,sh|-|HP|2|Arrodíllate en la plataforma: más peso es más ayuda.;Baja hasta doblar los codos 90 grados.;Empuja hasta arriba sin encoger los hombros.
+pullover-db|Pullover con mancuerna|D|ch|la,tri|W|IS|3|Apoya la espalda en el banco y sujeta la mancuerna sobre el pecho.;Llévala detrás de la cabeza con los codos casi estirados.;Vuelve hasta dejarla sobre el pecho.
+svend-press|Press Svend con disco|P|ch|sh|W|IS|3|Aprieta el disco entre las palmas a la altura del pecho.;Estira los brazos sin dejar de apretar.;Vuelve despacio.
+# --- Hombros
+ohp|Press militar con barra|B|sh|tri,tr,ab|W|VP|1|Barra en la clavícula, glúteos y abdomen apretados.;Empuja hacia arriba apartando un poco la cabeza.;Termina con la barra sobre la nuca y baja con control.
+ohp-seated|Press de hombros sentado con barra|B|sh|tri|W|VP|2|Respaldo casi vertical y pies firmes.;Baja la barra a la altura de la barbilla.;Empuja hasta estirar los brazos.
+ohp-db|Press de hombros con mancuernas|D|sh|tri|W|VP|1|Mancuernas a la altura de las orejas y antebrazos verticales.;Empuja hacia arriba sin arquear la espalda.;Baja despacio a la posición inicial.
+ohp-db-standing|Press de hombros de pie con mancuernas|D|sh|tri,ab|W|VP|2|De pie, abdomen y glúteos apretados.;Empuja las mancuernas sobre la cabeza.;Baja con control a los hombros.
+arnold|Press Arnold|D|sh|tri|W|VP|2|Empieza con las palmas hacia ti delante de la cara.;Gira las manos mientras empujas hacia arriba.;Baja deshaciendo el giro.
+ohp-machine|Press de hombros en máquina|M|sh|tri|W|VP|1|Ajusta el asiento para que las asas queden a la altura de los hombros.;Empuja sin separar la espalda.;Baja hasta notar el estiramiento.
+ohp-smith|Press de hombros en multipower|M|sh|tri|W|VP|2|Banco casi vertical, barra justo delante de la cara.;Baja hasta la barbilla.;Empuja sin bloquear de golpe.
+push-press|Push press|B|sh|tri,qu,gl|W|VP|2|Dobla un poco las rodillas.;Empuja con las piernas y aprovecha el impulso para subir la barra.;Recibe la barra en los hombros con las rodillas blandas.
+landmine-press|Press landmine|B|sh|ch,tri|W|VP|3|Sujeta el extremo de la barra delante del hombro.;Empuja hacia arriba y adelante.;Vuelve sin girar el torso.
+pike-pushup|Flexiones en pica|N|sh|tri|R|VP|2|Cadera arriba, formando una V invertida.;Baja la cabeza hacia el suelo entre las manos.;Empuja hasta estirar los brazos.
+handstand-pushup|Flexiones haciendo el pino|N|sh|tri,tr|R|VP|3|Haz el pino con los talones en la pared.;Baja hasta rozar el suelo con la cabeza.;Empuja con el abdomen duro.
+lateral-db|Elevaciones laterales con mancuernas|D|sh||W|IS|1|Codos un poco doblados y hombros lejos de las orejas.;Sube los brazos hacia los lados hasta la horizontal.;Baja en dos o tres segundos.
+lateral-cable|Elevaciones laterales en polea|C|sh||W|IS|1|Polea abajo, sujeta el asa con la mano contraria.;Sube el brazo hasta la altura del hombro.;Baja despacio sin soltar la tensión.
+lateral-machine|Elevaciones laterales en máquina|M|sh||W|IS|2|Alinea los hombros con el eje de la máquina.;Sube los codos hasta la horizontal.;Baja despacio.
+front-raise-db|Elevaciones frontales con mancuernas|D|sh||W|IS|2|Brazos casi estirados delante de los muslos.;Sube hasta la altura de los ojos sin balancearte.;Baja con control.
+front-raise-plate|Elevación frontal con disco|P|sh||W|IS|3|Sujeta el disco por los lados.;Súbelo hasta la altura de la cara.;Baja despacio.
+front-raise-cable|Elevaciones frontales en polea|C|sh||W|IS|3|Da la espalda a la polea baja, con el cable entre las piernas.;Sube las manos hasta la altura de los hombros.;Baja despacio.
+rear-fly-db|Pájaros con mancuernas|D|sh|ub|W|IS|1|Inclina el torso con la espalda recta.;Abre los brazos hacia los lados con los codos blandos.;Aprieta la parte de atrás del hombro y baja despacio.
+rear-fly-machine|Contractora inversa|M|sh|ub|W|IS|1|Siéntate mirando al respaldo, asas a la altura de los hombros.;Abre los brazos hacia atrás.;Vuelve sin que las placas toquen.
+rear-fly-cable|Pájaros en polea|C|sh|ub|W|IS|2|Cruza los cables y sujeta cada uno con la mano contraria.;Abre los brazos a la altura de los hombros.;Vuelve despacio.
+face-pull|Face pull|C|sh|ub,tr|W|IS|1|Cuerda a la altura de la cara.;Tira hacia los ojos separando las manos.;Termina con los nudillos mirando hacia atrás.
+upright-row|Remo al mentón|B|sh|tr,bi|W|IS|3|Agarre algo más abierto que los hombros.;Sube los codos hasta la altura del hombro, no más.;Baja pegando la barra al cuerpo.
+upright-row-cable|Remo al mentón en polea|C|sh|tr,bi|W|IS|3|Polea baja con barra corta.;Sube los codos por delante de las manos.;Baja despacio.
+external-rotation|Rotación externa en polea|C|sh||W|IS|3|Codo pegado al costado y doblado 90 grados.;Gira el antebrazo hacia fuera.;Vuelve despacio. Usa poco peso.
+band-pull-apart|Separaciones con banda|R|sh|ub|R|IS|2|Brazos estirados delante, banda a la altura del pecho.;Separa las manos hasta tocar el pecho con la banda.;Vuelve despacio.
+# --- Espalda
+deadlift|Peso muerto con barra|B|gl|ha,lb,tr,fo,qu|W|HI|1|Barra sobre la mitad del pie, espalda recta y pecho alto.;Empuja el suelo con las piernas, con la barra pegada al cuerpo.;Termina de pie con los glúteos apretados y baja llevando la cadera atrás.
+pullup|Dominadas|N|la|bi,ub,fo|+|VL|1|Cuélgate con agarre algo más abierto que los hombros.;Tira de los codos hacia abajo hasta pasar la barbilla.;Baja hasta casi estirar los brazos.
+pullup-assisted|Dominadas asistidas|M|la|bi,ub|-|VL|1|Arrodíllate en la plataforma: más peso es más ayuda.;Tira llevando el pecho a la barra.;Baja despacio hasta estirar los brazos.
+pullup-band|Dominadas con banda|R|la|bi,ub|R|VL|2|Pasa la banda por la barra y apoya un pie o la rodilla.;Sube hasta pasar la barbilla.;Baja con control.
+chinup|Dominadas supinas|N|la|bi,ub|+|VL|1|Palmas hacia ti, manos a la anchura de los hombros.;Sube con el pecho alto.;Baja hasta estirar los brazos.
+pullup-neutral|Dominadas agarre neutro|N|la|bi,ub|+|VL|2|Palmas enfrentadas.;Tira de los codos hacia las costillas.;Baja despacio.
+lat-pulldown|Jalón al pecho|C|la|bi,ub|W|VL|1|Muslos bien sujetos y pecho alto.;Lleva la barra a la clavícula bajando los hombros primero.;Sube despacio hasta estirar los brazos.
+lat-pulldown-close|Jalón agarre cerrado|C|la|bi,ub|W|VL|1|Agarre en V o estrecho, torso un poco inclinado atrás.;Tira hacia la parte alta del pecho.;Vuelve notando el estiramiento.
+lat-pulldown-supine|Jalón agarre supino|C|la|bi|W|VL|2|Palmas hacia ti, manos a la anchura de los hombros.;Lleva los codos a las costillas.;Sube con control.
+lat-pulldown-machine|Jalón en máquina|M|la|bi,ub|W|VL|2|Ajusta el asiento para llegar a las asas con los brazos estirados.;Tira de los codos hacia abajo.;Vuelve despacio.
+lat-pulldown-one|Jalón a una mano|C|la|bi|W|VL|3|Arrodíllate o siéntate frente a la polea alta.;Lleva el codo a la cadera.;Estira del todo arriba.
+pullover-cable|Pullover en polea|C|la|tri|W|IS|2|Polea alta, brazos casi estirados e inclinación ligera.;Lleva la barra a los muslos en arco.;Vuelve hasta notar el estiramiento del dorsal.
+row-barbell|Remo con barra|B|ub|la,bi,lb|W|HL|1|Inclina el torso con la espalda recta y las rodillas blandas.;Lleva la barra al ombligo.;Baja sin redondear la espalda.
+row-pendlay|Remo Pendlay|B|ub|la,bi,lb|W|HL|2|Torso paralelo al suelo y barra apoyada.;Tira con fuerza hasta tocar el abdomen.;Deja la barra en el suelo en cada repetición.
+row-db|Remo con mancuerna a una mano|D|la|ub,bi|W|HL|1|Apoya una mano y una rodilla en el banco.;Lleva el codo hacia la cadera.;Baja hasta estirar el brazo sin girar el torso.
+row-chest-db|Remo con pecho apoyado|D|ub|la,bi|W|HL|2|Túmbate boca abajo en un banco inclinado.;Tira de los codos hacia atrás.;Aprieta los omóplatos y baja despacio.
+row-cable|Remo sentado en polea|C|ub|la,bi|W|HL|1|Pecho alto y rodillas un poco dobladas.;Lleva el agarre al ombligo juntando los omóplatos.;Vuelve sin encorvarte.
+row-cable-wide|Remo en polea agarre ancho|C|ub|sh,bi|W|HL|2|Barra ancha y codos abiertos.;Tira hacia la parte baja del pecho.;Vuelve despacio.
+row-machine|Remo en máquina|M|ub|la,bi|W|HL|1|Pecho apoyado y asas a la altura del ombligo.;Tira juntando los omóplatos.;Vuelve hasta estirar los brazos.
+row-tbar|Remo en T|B|ub|la,bi,lb|W|HL|2|Espalda recta y barra entre las piernas.;Lleva el agarre al pecho.;Baja con control.
+row-smith|Remo en multipower|M|ub|la,bi|W|HL|3|Torso inclinado y espalda recta.;Lleva la barra al ombligo.;Baja despacio.
+row-inverted|Remo invertido|N|ub|la,bi|R|HL|1|Cuélgate bajo una barra con el cuerpo recto.;Lleva el pecho a la barra.;Baja despacio. Dobla las rodillas para que sea más fácil.
+row-band|Remo con banda|R|ub|la,bi|R|HL|2|Sujeta la banda a un punto fijo o a los pies.;Tira de los codos hacia atrás.;Vuelve despacio.
+row-trx|Remo en suspensión|S|ub|la,bi|R|HL|1|Inclínate hacia atrás con el cuerpo recto.;Tira hasta llevar las manos a las costillas.;Baja con control.
+row-kb|Remo con pesa rusa|K|la|ub,bi|W|HL|3|Torso inclinado y mano libre apoyada.;Lleva la pesa a la cadera.;Baja despacio.
+shrug-bb|Encogimientos con barra|B|tr|fo|W|IS|2|De pie, barra delante de los muslos.;Sube los hombros hacia las orejas.;Aguanta un segundo y baja.
+shrug-db|Encogimientos con mancuernas|D|tr|fo|W|IS|1|Mancuernas a los lados.;Sube los hombros en línea recta.;Aguanta un segundo y baja despacio.
+shrug-machine|Encogimientos en máquina|M|tr|fo|W|IS|3|Sujeta las asas con los brazos estirados.;Sube los hombros sin girarlos.;Baja despacio.
+back-extension|Extensiones lumbares|N|lb|gl,ha|+|HI|1|Cadera en el borde del apoyo.;Baja con la espalda recta.;Sube hasta alinear el cuerpo, sin pasarte.
+back-extension-machine|Extensión lumbar en máquina|M|lb|gl|W|IS|3|Ajusta el apoyo a la parte alta de la espalda.;Empuja hacia atrás con la espalda firme.;Vuelve despacio.
+good-morning|Buenos días|B|ha|lb,gl|W|HI|3|Barra en la espalda y rodillas blandas.;Lleva la cadera atrás con la espalda recta.;Sube apretando los glúteos.
+superman|Superman|N|lb|gl|R|CO|2|Boca abajo con los brazos estirados.;Levanta brazos y piernas a la vez.;Aguanta un segundo y baja.
+rack-pull|Peso muerto desde soportes|B|lb|tr,gl,ha|W|HI|3|Barra a la altura de las rodillas.;Sube con la espalda recta.;Baja con control a los soportes.
+straight-arm-hang|Colgarse de la barra|N|fo|la|T|OT|2|Cuélgate con los brazos estirados.;Hombros activos, lejos de las orejas.;Respira y aguanta.
+# --- Bíceps
+curl-bb|Curl con barra|B|bi|fo|W|IS|1|Codos pegados al cuerpo.;Sube la barra sin mover los hombros.;Baja en dos o tres segundos hasta estirar.
+curl-ez|Curl con barra Z|B|bi|fo|W|IS|1|Agarra la parte inclinada de la barra.;Sube sin balancearte.;Baja despacio.
+curl-db|Curl con mancuernas|D|bi|fo|W|IS|1|Palmas hacia delante.;Sube las dos mancuernas girando un poco el meñique.;Baja con control.
+curl-alternate|Curl alterno con mancuernas|D|bi|fo|W|IS|2|Alterna los brazos.;Gira la palma hacia arriba al subir.;Baja del todo antes de cambiar.
+curl-hammer|Curl martillo|D|bi|fo|W|IS|1|Palmas enfrentadas todo el recorrido.;Sube sin separar los codos.;Baja despacio.
+curl-incline|Curl inclinado con mancuernas|D|bi|fo|W|IS|2|Banco a 45 o 60 grados y brazos colgando.;Sube sin adelantar los codos.;Baja hasta notar el estiramiento.
+curl-preacher|Curl predicador|B|bi|fo|W|IS|2|Axilas sobre el apoyo.;Sube hasta casi la vertical.;Baja despacio sin bloquear de golpe.
+curl-preacher-machine|Curl predicador en máquina|M|bi|fo|W|IS|1|Codos alineados con el eje.;Sube apretando el bíceps.;Baja despacio.
+curl-concentration|Curl concentrado|D|bi||W|IS|2|Sentado, codo apoyado en el muslo.;Sube hacia el hombro.;Baja estirando del todo.
+curl-cable|Curl en polea|C|bi|fo|W|IS|1|Polea baja y codos quietos.;Sube apretando el bíceps.;Baja despacio sin perder tensión.
+curl-cable-rope|Curl martillo en polea|C|bi|fo|W|IS|2|Cuerda en la polea baja, palmas enfrentadas.;Sube sin mover los codos.;Baja despacio.
+curl-bayesian|Curl de espaldas a la polea|C|bi||W|IS|3|Da la espalda a la polea baja con el brazo atrás.;Dobla el codo sin adelantarlo.;Estira del todo.
+curl-spider|Curl araña|D|bi||W|IS|3|Pecho apoyado en un banco inclinado y brazos colgando.;Sube sin mover los brazos.;Baja despacio.
+curl-reverse|Curl invertido|B|fo|bi|W|IS|2|Palmas hacia abajo.;Sube con las muñecas rectas.;Baja despacio.
+curl-band|Curl con banda|R|bi|fo|R|IS|2|Pisa la banda y sujeta los extremos.;Sube con los codos quietos.;Baja resistiendo.
+curl-trx|Curl en suspensión|S|bi|fo|R|IS|3|Inclínate hacia atrás con las palmas arriba.;Dobla los codos llevando las manos a la frente.;Vuelve despacio.
+# --- Tríceps
+pushdown|Extensión de tríceps en polea|C|tri||W|IS|1|Codos pegados al cuerpo.;Empuja hasta estirar los brazos.;Sube hasta que el antebrazo pase la horizontal.
+pushdown-rope|Extensión de tríceps con cuerda|C|tri||W|IS|1|Codos quietos a los lados.;Baja y separa la cuerda al final.;Sube despacio.
+pushdown-one|Extensión de tríceps a una mano|C|tri||W|IS|3|Asa sencilla y codo pegado.;Estira el brazo hacia abajo.;Vuelve con control.
+overhead-cable|Extensión sobre la cabeza en polea|C|tri||W|IS|1|De espaldas a la polea, cuerda detrás de la nuca.;Estira los brazos hacia delante y arriba.;Vuelve hasta notar el estiramiento.
+overhead-db|Extensión sobre la cabeza con mancuerna|D|tri||W|IS|1|Sujeta una mancuerna con las dos manos sobre la cabeza.;Baja detrás de la nuca sin abrir los codos.;Sube hasta estirar.
+skullcrusher|Press francés|B|tri||W|IS|1|Tumbado, barra sobre la frente con los brazos algo inclinados atrás.;Dobla los codos sin moverlos.;Estira hasta arriba.
+skullcrusher-db|Press francés con mancuernas|D|tri||W|IS|2|Mancuernas con las palmas enfrentadas.;Baja a los lados de la cabeza.;Estira los codos.
+kickback|Patada de tríceps|D|tri||W|IS|2|Torso inclinado y brazo pegado al cuerpo.;Estira el codo hacia atrás.;Aguanta un segundo y vuelve.
+kickback-tri-cable|Patada de tríceps en polea|C|tri||W|IS|2|Polea a media altura, torso inclinado y la otra mano en el muslo.;Con el brazo pegado al cuerpo, estira el codo hacia atrás.;Aguanta un segundo y vuelve sin mover el hombro.
+dips-triceps|Fondos para tríceps|N|tri|ch,sh|+|VP|1|Torso vertical y codos hacia atrás.;Baja hasta doblar los codos 90 grados.;Empuja hasta estirar.
+dips-bench|Fondos en banco|N|tri|sh,ch|R|IS|2|Manos en el borde del banco y piernas delante.;Baja con los codos hacia atrás.;Empuja sin encoger los hombros.
+triceps-machine|Extensión de tríceps en máquina|M|tri||W|IS|2|Codos apoyados y alineados con el eje.;Estira los brazos.;Vuelve despacio.
+triceps-trx|Extensión de tríceps en suspensión|S|tri|ab|R|IS|3|Inclínate hacia delante con los brazos estirados.;Dobla los codos llevando las manos a la frente.;Empuja hasta estirar.
+# --- Antebrazo y cuello
+wrist-curl|Curl de muñeca|B|fo||W|IS|2|Antebrazos apoyados y palmas arriba.;Sube solo las muñecas.;Baja dejando rodar la barra a los dedos.
+wrist-curl-db|Curl de muñeca con mancuerna|D|fo||W|IS|3|Antebrazo apoyado en el muslo.;Dobla la muñeca hacia arriba.;Baja despacio.
+wrist-extension|Extensión de muñeca|D|fo||W|IS|3|Antebrazo apoyado, palma hacia abajo.;Sube el dorso de la mano.;Baja despacio.
+farmer|Paseo del granjero|D|fo|tr,ab|WD|OT|1|Coge dos pesos y ponte recto.;Camina con pasos cortos y hombros firmes.;Déjalos en el suelo con la espalda recta.
+plate-pinch|Pinza con discos|P|fo||WT|OT|3|Junta dos discos lisos y sujétalos con los dedos.;Mantén el brazo estirado.;Aguanta hasta perder el agarre.
+wrist-roller|Rodillo de muñeca|O|fo||W|IS|3|Brazos estirados delante.;Enrolla la cuerda girando las muñecas.;Desenrolla despacio.
+neck-curl|Flexión de cuello con disco|P|ne||W|IS|3|Tumbado boca arriba, disco sobre una toalla en la frente.;Lleva la barbilla al pecho.;Baja muy despacio y con poco peso.
+neck-extension|Extensión de cuello con disco|P|ne|tr|W|IS|3|Tumbado boca abajo, disco sobre una toalla en la nuca.;Sube la cabeza hasta alinearla.;Baja despacio.
+# --- Cuádriceps
+squat|Sentadilla con barra|B|qu|gl,ad,ha,lb|W|SQ|1|Barra en la parte alta de la espalda y pies a la anchura de los hombros.;Baja llevando la cadera atrás y las rodillas hacia fuera, hasta pasar la horizontal.;Sube empujando el suelo con todo el pie.
+squat-front|Sentadilla frontal|B|qu|gl,ab|W|SQ|2|Barra sobre los hombros y codos altos.;Baja con el torso vertical.;Sube sin dejar caer los codos.
+squat-low|Sentadilla barra baja|B|qu|gl,ha,lb|W|SQ|3|Barra apoyada sobre los deltoides traseros.;Inclina algo más el torso y baja la cadera atrás.;Sube empujando la espalda contra la barra.
+squat-box|Sentadilla al cajón|B|qu|gl,ha|W|SQ|3|Cajón a la altura de las rodillas o algo menos.;Siéntate con control, sin dejarte caer.;Sube sin balancear el torso.
+squat-smith|Sentadilla en multipower|M|qu|gl|W|SQ|2|Pies un poco por delante de la barra.;Baja hasta la horizontal.;Sube sin bloquear las rodillas de golpe.
+goblet|Sentadilla goblet|D|qu|gl,ab|W|SQ|1|Mancuerna vertical pegada al pecho.;Baja con los codos por dentro de las rodillas.;Sube con el pecho alto.
+goblet-kb|Sentadilla goblet con pesa rusa|K|qu|gl,ab|W|SQ|1|Sujeta la pesa por los lados del asa.;Baja con la espalda recta.;Sube empujando con todo el pie.
+squat-hack|Sentadilla hack|M|qu|gl|W|SQ|1|Espalda y cadera apoyadas.;Baja hasta doblar bien las rodillas.;Empuja sin bloquear de golpe.
+squat-pendulum|Sentadilla péndulo|M|qu|gl|W|SQ|3|Hombros bajo los apoyos y pies en el centro.;Baja todo lo que puedas sin despegar la cadera.;Sube con control.
+squat-belt|Sentadilla con cinturón|M|qu|gl|W|SQ|3|Engancha el cinturón a la cadera.;Baja con el torso vertical.;Sube empujando con las piernas.
+squat-air|Sentadilla sin peso|N|qu|gl|R|SQ|1|Pies a la anchura de los hombros.;Baja la cadera atrás y abajo.;Sube apretando los glúteos.
+squat-jump|Sentadilla con salto|N|qu|gl,ca|R|SQ|2|Baja a media sentadilla.;Salta con fuerza.;Cae con suavidad y enlaza la siguiente.
+squat-pistol|Sentadilla a una pierna|N|qu|gl,ab|R|SQ|3|Estira una pierna delante.;Baja despacio con la otra.;Sube sin apoyar la que está en el aire.
+squat-trx|Sentadilla en suspensión|S|qu|gl|R|SQ|2|Sujeta las asas con los brazos estirados.;Baja con el torso vertical.;Ayúdate lo justo con los brazos.
+squat-band|Sentadilla con banda|R|qu|gl|R|SQ|2|Pisa la banda y pásala por los hombros.;Baja hasta la horizontal.;Sube venciendo la banda.
+squat-sissy|Sentadilla sissy|N|qu||R|IS|3|Sujétate a un apoyo y ponte de puntillas.;Lleva las rodillas adelante y el torso atrás.;Sube apretando el cuádriceps.
+wall-sit|Sentadilla en pared|N|qu|gl|T|SQ|2|Espalda contra la pared y rodillas a 90 grados.;Reparte el peso en todo el pie.;Respira y aguanta.
+leg-press|Prensa de piernas|M|qu|gl,ha|W|SQ|1|Pies a la anchura de los hombros en el centro de la plataforma.;Baja sin que la cadera se despegue.;Empuja sin bloquear las rodillas.
+leg-press-one|Prensa a una pierna|M|qu|gl|W|SQ|3|Un pie en el centro de la plataforma.;Baja con la cadera apoyada.;Empuja con todo el pie.
+leg-extension|Extensión de cuádriceps|M|qu||W|IS|1|Rodillas alineadas con el eje de la máquina.;Estira las piernas y aguanta un segundo.;Baja despacio.
+lunge-db|Zancadas con mancuernas|D|qu|gl,ha|W|LU|1|Da un paso largo.;Baja hasta que la rodilla de atrás casi toque el suelo.;Empuja con el talón de delante.
+lunge-walk|Zancadas caminando|D|qu|gl,ha|W|LU|1|Avanza alternando las piernas.;Baja con el torso recto.;Empuja y enlaza el siguiente paso.
+lunge-bb|Zancadas con barra|B|qu|gl,ha|W|LU|2|Barra en la espalda como en la sentadilla.;Da un paso y baja recto.;Vuelve empujando con el talón.
+lunge-reverse|Zancadas hacia atrás|D|qu|gl,ha|W|LU|2|Da el paso hacia atrás.;Baja con el peso en la pierna de delante.;Vuelve a la posición inicial.
+lunge-air|Zancadas sin peso|N|qu|gl|R|LU|1|Da un paso largo.;Baja la rodilla de atrás hacia el suelo.;Vuelve y cambia de pierna.
+lunge-side|Zancada lateral|D|ad|qu,gl|W|LU|2|Da un paso amplio hacia un lado.;Dobla esa rodilla y deja la otra pierna recta.;Vuelve empujando.
+bulgarian|Sentadilla búlgara|D|qu|gl,ha|W|LU|1|Pie de atrás apoyado en un banco.;Baja recto hasta la horizontal.;Sube empujando con el talón de delante.
+bulgarian-air|Sentadilla búlgara sin peso|N|qu|gl|R|LU|2|Pie de atrás en un banco o una silla.;Baja con control.;Sube sin impulso.
+step-up|Subidas al cajón|D|qu|gl|W|LU|2|Apoya todo el pie en el cajón.;Sube empujando solo con esa pierna.;Baja despacio.
+# --- Isquios y glúteos
+rdl|Peso muerto rumano|B|ha|gl,lb|W|HI|1|De pie con la barra en los muslos y rodillas blandas.;Lleva la cadera atrás con la barra pegada a las piernas.;Sube apretando los glúteos cuando notes el estiramiento.
+rdl-db|Peso muerto rumano con mancuernas|D|ha|gl,lb|W|HI|1|Mancuernas delante de los muslos.;Baja con la espalda recta y la cadera atrás.;Sube sin estirar la espalda de más.
+rdl-one|Peso muerto a una pierna|D|ha|gl|W|HI|2|Apoya una pierna con la rodilla blanda.;Baja el torso mientras la otra pierna sube atrás.;Vuelve con control.
+deadlift-sumo|Peso muerto sumo|B|gl|ad,qu,ha,lb|W|HI|2|Pies muy abiertos y puntas hacia fuera.;Agarra por dentro de las piernas, pecho alto.;Empuja el suelo y termina recto.
+deadlift-hex|Peso muerto con barra hexagonal|B|gl|qu,ha,tr|W|HI|2|Colócate en el centro de la barra.;Espalda recta y brazos estirados.;Empuja el suelo hasta ponerte de pie.
+deadlift-stiff|Peso muerto piernas rígidas|B|ha|lb,gl|W|HI|3|Rodillas casi estiradas.;Baja la barra cerca de las piernas.;Sube con la espalda recta.
+deadlift-kb|Peso muerto con pesa rusa|K|gl|ha,lb|W|HI|2|Pesa entre los pies.;Cadera atrás y espalda recta.;Ponte de pie apretando los glúteos.
+leg-curl-lying|Curl femoral tumbado|M|ha|ca|W|IS|1|Rodillas justo fuera del banco.;Lleva los talones a los glúteos.;Baja despacio.
+leg-curl-seated|Curl femoral sentado|M|ha|ca|W|IS|1|Rodillas alineadas con el eje y muslos sujetos.;Dobla las rodillas hacia abajo.;Vuelve despacio.
+leg-curl-standing|Curl femoral de pie|M|ha||W|IS|3|Apoya el muslo y sujétate.;Dobla la rodilla hacia el glúteo.;Baja despacio.
+nordic|Curl nórdico|N|ha||R|IS|3|Arrodíllate con los tobillos sujetos.;Baja el cuerpo recto lo más despacio que puedas.;Ayúdate con las manos para volver.
+leg-curl-ball|Curl femoral con pelota|O|ha|gl|R|IS|3|Talones sobre la pelota y cadera arriba.;Acerca la pelota doblando las rodillas.;Estira sin bajar la cadera.
+leg-curl-trx|Curl femoral en suspensión|S|ha|gl|R|IS|2|Talones en las asas y cadera arriba.;Lleva los talones a los glúteos.;Vuelve sin bajar la cadera.
+hip-thrust|Hip thrust con barra|B|gl|ha|W|HI|1|Espalda alta en el banco y barra sobre la cadera.;Sube la cadera hasta la horizontal con la barbilla recogida.;Aprieta un segundo y baja.
+hip-thrust-machine|Hip thrust en máquina|M|gl|ha|W|HI|1|Ajusta el cinturón a la cadera.;Sube hasta alinear el cuerpo.;Baja despacio.
+hip-thrust-smith|Hip thrust en multipower|M|gl|ha|W|HI|2|Usa una almohadilla en la barra.;Sube la cadera con los pies firmes.;Baja con control.
+glute-bridge|Puente de glúteos|N|gl|ha|R|HI|1|Tumbado, pies cerca de los glúteos.;Sube la cadera apretando.;Aguanta un segundo y baja.
+glute-bridge-one|Puente de glúteos a una pierna|N|gl|ha|R|HI|2|Una pierna estirada en el aire.;Sube la cadera con la otra.;Baja sin girar la pelvis.
+kickback-cable|Patada de glúteo en polea|C|gl|ha|W|IS|1|Tobillera en la polea baja.;Lleva la pierna atrás sin arquear la espalda.;Vuelve despacio.
+kickback-machine|Patada de glúteo en máquina|M|gl|ha|W|IS|2|Apoya el pie en la plataforma.;Empuja hacia atrás.;Vuelve con control.
+kickback-floor|Patada de glúteo en el suelo|N|gl||R|IS|2|A cuatro patas.;Empuja el talón hacia el techo.;Baja sin apoyar la rodilla.
+pull-through|Pull through en polea|C|gl|ha,lb|W|HI|3|De espaldas a la polea baja, cuerda entre las piernas.;Cadera atrás con la espalda recta.;Adelanta la cadera y aprieta.
+swing|Swing con pesa rusa|K|gl|ha,lb,sh|W|HI|1|Cadera atrás con la pesa entre las piernas.;Extiende la cadera con fuerza para que la pesa suba sola.;Deja que baje y enlaza.
+abduction-machine|Abducción de cadera en máquina|M|abd|gl|W|IS|1|Espalda apoyada.;Abre las piernas todo lo que puedas.;Cierra despacio.
+abduction-cable|Abducción de cadera en polea|C|abd|gl|W|IS|3|Tobillera en la pierna de fuera.;Separa la pierna sin inclinar el torso.;Vuelve despacio.
+abduction-band|Caminata lateral con banda|R|abd|gl|R|IS|2|Banda sobre las rodillas y posición de media sentadilla.;Da pasos hacia un lado sin juntar los pies.;Repite hacia el otro.
+clamshell|Almeja|R|abd|gl|R|IS|3|De lado, rodillas dobladas y pies juntos.;Abre la rodilla de arriba.;Baja despacio.
+adduction-machine|Aducción de cadera en máquina|M|ad||W|IS|1|Espalda apoyada y piernas abiertas.;Cierra las piernas y aprieta.;Abre despacio.
+adduction-cable|Aducción de cadera en polea|C|ad||W|IS|3|Tobillera en la pierna cercana a la polea.;Crúzala por delante de la otra.;Vuelve despacio.
+copenhagen|Plancha Copenhague|N|ad|ab|T|CO|3|De lado, con la pierna de arriba apoyada en un banco.;Sube la cadera hasta alinear el cuerpo.;Aguanta sin girar.
+# --- Gemelos
+calf-standing|Elevación de gemelos de pie|M|ca||W|IS|1|Punta del pie en el borde y talón abajo.;Sube todo lo que puedas.;Aguanta un segundo y baja del todo.
+calf-seated|Elevación de gemelos sentado|M|ca||W|IS|1|Apoyo sobre las rodillas.;Sube los talones.;Baja hasta notar el estiramiento.
+calf-press|Gemelos en prensa|M|ca||W|IS|1|Solo las puntas en la plataforma.;Empuja con los tobillos.;Vuelve despacio con las rodillas casi rectas.
+calf-db|Elevación de gemelos con mancuernas|D|ca||W|IS|2|Puntas sobre un escalón o un disco.;Sube los talones.;Baja despacio.
+calf-air|Elevación de gemelos sin peso|N|ca||R|IS|1|Puntas en un escalón.;Sube todo lo que puedas.;Baja por debajo del escalón.
+calf-smith|Gemelos en multipower|M|ca||W|IS|3|Barra en la espalda y puntas sobre un disco.;Sube los talones.;Baja despacio.
+tibialis|Elevación de tibial|N|ca||R|IS|3|Espalda en la pared y pies adelantados.;Levanta las puntas.;Baja despacio.
+# --- Abdomen
+plank|Plancha|N|ab|sh|T|CO|1|Codos bajo los hombros y cuerpo recto.;Aprieta abdomen y glúteos.;Respira sin hundir la cadera.
+plank-side|Plancha lateral|N|ab|abd|T|CO|1|Apoya un codo y alinea el cuerpo.;Sube la cadera.;Aguanta y cambia de lado.
+plank-weighted|Plancha con lastre|P|ab|sh|WT|CO|3|Pide que te coloquen el disco en la espalda.;Mantén la cadera alineada.;Respira y aguanta.
+crunch|Crunch|N|ab||R|CO|1|Tumbado con las rodillas dobladas.;Sube los hombros enrollando la espalda.;Baja despacio sin tirar del cuello.
+crunch-cable|Crunch en polea|C|ab||W|CO|1|Arrodíllate con la cuerda junto a la cabeza.;Lleva los codos a los muslos doblando el tronco.;Vuelve despacio.
+crunch-machine|Crunch en máquina|M|ab||W|CO|1|Ajusta el asiento al centro del abdomen.;Dobla el tronco.;Vuelve despacio.
+crunch-decline|Abdominales en banco declinado|N|ab||+|CO|2|Pies sujetos.;Sube enrollando la espalda.;Baja sin dejarte caer.
+situp|Abdominales completos|N|ab||R|CO|2|Pies apoyados y rodillas dobladas.;Sube hasta sentarte.;Baja vértebra a vértebra.
+leg-raise-hang|Elevación de piernas colgado|N|ab|fo|R|CO|1|Cuélgate sin balancearte.;Sube las piernas enrollando la pelvis.;Baja despacio. Dobla las rodillas si lo necesitas.
+leg-raise-lying|Elevación de piernas tumbado|N|ab||R|CO|1|Tumbado con las manos bajo la cadera.;Sube las piernas hasta la vertical.;Baja sin arquear la espalda.
+knee-raise|Elevación de rodillas en paralelas|N|ab||R|CO|1|Antebrazos apoyados y espalda en el respaldo.;Lleva las rodillas al pecho.;Baja despacio.
+ab-wheel|Rueda abdominal|O|ab|la,sh|R|CO|2|De rodillas, brazos estirados sobre la rueda.;Avanza sin hundir la espalda.;Vuelve apretando el abdomen.
+russian-twist|Giro ruso|P|ab||W|CO|1|Sentado con el torso inclinado atrás.;Gira llevando el disco a cada lado.;Mantén la espalda recta.
+woodchop|Leñador en polea|C|ab|sh|W|CO|2|Polea alta a un lado.;Tira en diagonal girando el tronco.;Vuelve despacio.
+pallof|Press Pallof|C|ab||W|CO|2|Polea a la altura del pecho, a un lado.;Estira los brazos sin dejar que te gire.;Aguanta un segundo y vuelve.
+dead-bug|Bicho muerto|N|ab||R|CO|1|Boca arriba, brazos y rodillas en alto.;Estira un brazo y la pierna contraria.;Vuelve sin despegar la espalda y cambia.
+bird-dog|Pájaro perro|N|ab|lb,gl|R|CO|2|A cuatro patas.;Estira un brazo y la pierna contraria.;Aguanta un segundo y cambia.
+hollow|Hollow hold|N|ab||T|CO|2|Boca arriba, piernas y hombros en el aire.;Pega la espalda baja al suelo.;Aguanta respirando.
+bicycle|Abdominales bicicleta|N|ab||R|CO|2|Manos junto a la cabeza.;Acerca un codo a la rodilla contraria.;Alterna sin tirar del cuello.
+v-up|Abdominales en V|N|ab||R|CO|3|Tumbado con los brazos estirados.;Sube brazos y piernas a la vez.;Baja con control.
+toes-to-bar|Pies a la barra|N|ab|la,fo|R|CO|3|Cuélgate con los hombros activos.;Lleva los pies a la barra.;Baja sin balancearte.
+mountain-climber|Escaladores|N|ab|sh,car|T|CO|1|Posición de flexión.;Lleva las rodillas al pecho de forma alterna.;Mantén la cadera baja.
+l-sit|L-sit|N|ab|tri|T|CO|3|Apóyate en paralelas con los brazos estirados.;Sube las piernas hasta la horizontal.;Aguanta con los hombros bajos.
+side-bend|Inclinación lateral con mancuerna|D|ab||W|CO|3|Mancuerna en una mano.;Inclínate hacia ese lado.;Sube hasta quedar recto.
+# --- Cuerpo entero
+clean|Cargada de fuerza|B|fb|tr,qu,gl,sh|W|OT|2|Arranca la barra como en un peso muerto.;Extiende la cadera con fuerza y encoge los hombros.;Recibe la barra en los hombros con los codos altos.
+clean-jerk|Dos tiempos|B|fb|sh,qu,gl,tr|W|OT|3|Carga la barra a los hombros.;Dobla un poco las rodillas.;Empuja y recibe con los brazos estirados.
+snatch|Arrancada|B|fb|sh,tr,gl,qu|W|OT|3|Agarre ancho y espalda recta.;Extiende la cadera con la barra pegada.;Recíbela arriba con los brazos estirados.
+thruster|Thruster|B|fb|qu,sh,gl,tri|W|OT|2|Barra en los hombros.;Haz una sentadilla frontal.;Aprovecha la subida para empujar la barra arriba.
+thruster-db|Thruster con mancuernas|D|fb|qu,sh,gl,tri|W|OT|2|Mancuernas en los hombros.;Baja en sentadilla.;Sube y empuja sobre la cabeza.
+clean-press-kb|Cargada y press con pesa rusa|K|fb|sh,gl,qu|W|OT|2|Lleva la pesa al hombro con la cadera.;Empuja sobre la cabeza.;Baja con control.
+turkish|Levantamiento turco|K|fb|sh,ab,gl|W|OT|3|Tumbado con la pesa en alto.;Levántate por pasos sin dejar de mirarla.;Deshaz el camino despacio.
+snatch-kb|Arrancada con pesa rusa|K|fb|sh,gl,ha|W|OT|3|Balancea la pesa entre las piernas.;Súbela en un solo movimiento.;Gira la mano para que no golpee el antebrazo.
+burpee|Burpees|N|fb|ch,qu,ab|R|OT|1|Baja al suelo y haz una flexión.;Recoge las piernas.;Salta estirando los brazos.
+battle-rope|Cuerdas de batalla|O|fb|sh,ab|T|CA|2|Media sentadilla y espalda recta.;Haz ondas con los brazos.;Mantén el ritmo.
+sled-push|Empuje de trineo|O|fb|qu,gl,ca|WD|OT|2|Brazos estirados y cuerpo inclinado.;Empuja con pasos cortos.;Mantén la espalda recta.
+wall-ball|Lanzamiento de balón a pared|O|fb|qu,sh|W|OT|3|Balón pegado al pecho.;Baja en sentadilla y lánzalo a la diana.;Recíbelo y enlaza.
+box-jump|Salto al cajón|O|qu|gl,ca|R|OT|2|Dobla las rodillas y echa los brazos atrás.;Salta y cae con todo el pie.;Baja andando.
+kb-halo|Halo con pesa rusa|K|sh|ab|W|OT|3|Sujeta la pesa por el asa, boca abajo.;Rodea la cabeza despacio.;Cambia de sentido.
+sandbag-carry|Cargar saco|O|fb|ab,gl|WD|OT|3|Abraza el saco contra el pecho.;Camina con la espalda recta.;Suéltalo doblando las rodillas.
+# --- Cardio
+run|Correr|N|car|qu,ca|DT|CA|1|Empieza suave unos minutos.;Pasos cortos y hombros relajados.;Termina bajando el ritmo.
+treadmill|Cinta de correr|M|car|qu,ca|DT|CA|1|Sujeta el clip de seguridad.;Corre sin agarrarte a las barras.;Baja la velocidad poco a poco.
+walk|Caminar|N|car|ca|DT|CA|1|Paso vivo y espalda recta.;Balancea los brazos.;Mantén un ritmo que te deje hablar.
+walk-incline|Caminar en cinta inclinada|M|car|gl,ca|DT|CA|2|Inclinación entre 5 y 12 %.;Camina sin agarrarte.;Ajusta la velocidad para poder hablar.
+bike|Bicicleta|O|car|qu|DT|CA|1|Sillín a la altura de la cadera.;Pedalea con cadencia constante.;Termina suave.
+bike-static|Bicicleta estática|M|car|qu|DT|CA|1|Ajusta el sillín para casi estirar la pierna.;Mantén la cadencia.;Sube o baja la resistencia.
+elliptical|Elíptica|M|car|qu,gl|DT|CA|1|Pies completos en los pedales.;Empuja y tira de los brazos.;Mantén la espalda recta.
+rower|Remo ergómetro|M|car|ub,qu,la|DT|CA|1|Empuja con las piernas, luego abre el torso y tira.;Vuelve en orden inverso.;Mantén un ritmo constante.
+stairs|Escaladora|M|car|gl,qu,ca|T|CA|1|Pisa con todo el pie.;No te cuelgues de las barras.;Mantén el torso recto.
+jump-rope|Saltar a la comba|O|car|ca|T|CA|1|Salta bajo, de puntillas.;Gira la cuerda con las muñecas.;Mantén el ritmo.
+jumping-jack|Saltos de tijera|N|car|sh,ca|T|CA|2|Salta abriendo piernas y brazos.;Cierra con otro salto.;Mantén el ritmo.
+high-knees|Rodillas arriba|N|car|qu,ab|T|CA|2|Corre en el sitio.;Sube las rodillas a la altura de la cadera.;Apoya de puntillas.
+swim|Natación|O|car|la,sh|DT|CA|1|Calienta con largos suaves.;Alarga la brazada.;Respira con ritmo.
+sprint|Sprints|N|car|ha,qu,ca|DT|CA|2|Calienta bien antes.;Corre casi al máximo.;Descansa andando entre series.
+airbike|Bicicleta de aire|M|car|qu,sh|DT|CA|2|Empuja y tira con los brazos.;Marca un ritmo que puedas aguantar.;Haz intervalos para más intensidad.
+hiit|Circuito HIIT|N|car|fb|T|CA|2|Alterna trabajo intenso y descanso.;Cuida la técnica aunque te canses.;Termina con vuelta a la calma.
+stretch|Estiramientos|N|ot||T|OT|1|Estira sin rebotes.;Aguanta entre 20 y 40 segundos.;Respira despacio.
+yoga|Yoga|N|ot|ab|T|OT|2|Muévete al ritmo de la respiración.;No fuerces ninguna postura.;Termina con relajación.
+sport|Otro deporte|N|car|fb|T|CA|3|Calienta antes de empezar.;Anota la duración.;Apunta en la nota de qué deporte se trata.

@@ -1,0 +1,18 @@
+name: Français
+energy: energetique energie calories
+fat: grasses lipides graisses
+saturated: saturees satures
+carbohydrate: glucides
+sugar: sucres sucre
+fiber: fibres
+protein: proteines proteine
+salt: sel
+sodium: sodium
+other: monoinsatures polyinsatures insatures trans polyols amidon cholesterol vitamine vitamines calcium fer magnesium potassium phosphore zinc iode
+serving: portion portions unite pot tranche biscuit
+percent: ajr vnr ar*
+ignore: acides gras dont matieres valeur valeurs nutritionnelle nutritionnelles moyenne moyennes informations total produit
+added: ajoutes
+traces: traces
+prepared: prepare cuit reconstitu
+negligible: insignificant negligeable

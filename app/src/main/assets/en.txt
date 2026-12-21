@@ -1,0 +1,1710 @@
+    azúcares	    sugars
+    saturadas	    saturated
+   antes {0}	   prev {0}
+  Avocado	  Avocado
+  Nuevo récord · {0}	  New PR · {0}
+  azúcares (g)	  sugars (g)
+  años	  years
+  cm	  cm
+  saturadas (g)	  saturated (g)
+  {0} récords batidos	  {0} PRs broken
+ (copia)	 (copy)
+ (mío)	 (mine)
+ (otra)	 (other)
+ Cumpliste las calorías {0} de {1} días y la proteína {2} de {3}.	 You hit your calories {0} of {1} days and protein {2} of {3}.
+ Descanso: {0}	 Rest: {0}
+ En hombres que entrenan sin fármacos rara vez pasa de 25.	 In natural male lifters it rarely goes above 25.
+ Sube sola	 Auto-increases
+ de 	 of 
+ por lado	 per side
+ reps	 reps
+ y lo que comer	 and what to eat
+ y {0} que se crearán como tuyos:	 and {0} that will be created as custom:
+ {0} entrenos ya estaban o no tenían datos.	 {0} workouts were already there or had no data.
+ · +{0} marcas	 · +{0} PRs
+ · antes {0}	 · prev {0}
+ · descanso {0}	 · rest {0}
+ · ligero	 · light
+ · propio	 · custom
+ · semana ligera	 · deload week
+ · sin foto	 · no photo
+ · superserie {0}	 · superset {0}
+ · {0}{1} por semana	 · {0}{1} per week
+([\\d½]) (kg|lb|cm|ml|g|m|kcal|min|h|s|%|reps|días?|veces|vez|series?|semanas?|años?|entrenos?|puntos)(?![\\p{L}])	([\\d½]) (kg|lb|cm|ml|g|m|kcal|min|h|s|%|reps|días?|veces|vez|series?|semanas?|años?|entrenos?|puntos)(?![\\p{L}])
+(\\d{1,2})[ /.-]([a-zé]{3})[a-zé.]*[ /.-](\\d{4}),? +(\\d{1,2}):(\\d{2})	(\\d{1,2})[ /.-]([a-zé]{3})[a-zé.]*[ /.-](\\d{4}),? +(\\d{1,2}):(\\d{2})
+(nutrigym|avocado)-\\d{4}-\\d\\d-\\d\\d-\\d{4}.*\\.zip	(nutrigym|avocado)-\\d{4}-\\d\\d-\\d\\d-\\d{4}.*\\.zip
++{0} que la última vez	+{0} vs. last time
+, conseguido	, achieved
+, te has pasado	, over target
+0 min	0 min
+1 año	1 year
+1 en marcha o conseguido	1 active or completed
+1 entreno	1 workout
+1 mes	1 month
+1 resultado	1 result
+1 récord batido	1 PR broken
+1 récord nuevo	1 new PR
+1 semana de racha	1-week streak
+1 semana	1 week
+1 serie	1 set
+1 vez	1 time
+10 dominadas seguidas	10 pull-ups in a row
+100 flexiones seguidas, tu peso en press de banca, 50 entrenos… Los de entreno y medidas avanzan solos con lo que apuntas.	100 push-ups in a row, bodyweight bench press, 50 workouts… Workout and measurement goals update automatically as you log.
+100 flexiones seguidas	100 push-ups in a row
+100 kg en press de banca	100 kg bench press
+1RM estimado	Estimated 1RM
+1RM {0}	1RM {0}
+2 semanas	2 weeks
+208 − 0,7 × edad (Tanaka, 2001). Puede variar unos 10 latidos.	208 − 0.7 × age (Tanaka, 2001). Can vary by about 10 bpm.
+3 meses	3 months
+30 días	30 days
+50 entrenos	50 workouts
+7 días	7 days
+A cero	Reset to zero
+A este ritmo, {0} unos {1} por semana.	At this pace, {0} about {1} per week.
+A la altura de los pezones, recta por la espalda.	At nipple level, straight across your back.
+A medio camino entre la ingle y la rodilla.	Halfway between your groin and your knee.
+A medio camino entre la punta del hombro y el codo.	Halfway between the tip of your shoulder and your elbow.
+A un ritmo en el que puedas hablar	At a pace where you can still talk
+Abdomen	Abs
+Abdominales	Abs
+Abductores	Abductors
+Abrir los ajustes de la app	Open app settings
+Abrir	Open
+Acaba hoy	Ends today
+Accesos rápidos	Quick actions
+Acerca de Avocado	About Avocado
+Aciertos y modo trabajo con el PC	Accuracy & PC work mode
+Activada. Se guardan las 5 últimas	On. Keeps the last 5 backups
+Actividad física	Physical activity
+Acércate un poco	Move a bit closer
+Aductores	Adductors
+Agua	Water
+Ahora	Now
+Ajustar mi objetivo a {0} kcal	Set my goal to {0} kcal
+Ajustes	Settings
+Al acabar una serie, toca su ✓. El descanso empieza solo y te avisa al terminar.	When you finish a set, tap its ✓. The rest timer starts automatically and alerts you when it's done.
+Algunos móviles cierran las apps para ahorrar	Some phones close apps to save battery
+Alta	High
+Altura (cm)	Height (cm)
+Altura	Height
+Aléjate un poco: la tabla se corta	Move back a bit: the label is cut off
+Amarillo	Yellow
+Antebrazo derecho	Right forearm
+Antebrazo izquierdo	Left forearm
+Antebrazos	Forearms
+Anterior	Previous
+Antes y después	Before & after
+Antes	Before
+Apagarla ahorra batería; el aviso del descanso suena igual	Turning it off saves battery; the rest alert still sounds
+Apunta a la información nutricional	Point at the nutrition facts
+Apunta cada avance y aquí verás la curva.	Log each update and you'll see your chart here.
+Apunta lo que comes en Nutrición y aquí verás tus medias.	Log what you eat in Nutrition and you'll see your averages here.
+Apunta tu peso en Medidas	Log your weight in Measurements
+Apunta tu peso y aquí verás la curva.	Log your weight and you'll see the trend here.
+Apunta tu peso, tus contornos o una foto. Se quedan solo en este móvil.	Log your weight, measurements, or a photo. They stay only on this phone.
+Apunta tu {0} para empezar a contar	Log your {0} to start tracking
+Apuntado a mano	Logged manually
+Apuntar avance	Log progress
+Apuntar el esfuerzo	Track effort
+Apuntar lo que comes	Track what you eat
+Apuntar medidas o una foto	Log measurements or a photo
+Apuntar medidas	Log measurements
+Apuntar un entreno	Log a workout
+Apuntar una marca	Log a PR
+Apuntarlo ahora	Log it now
+Aquí irán tus entrenos	Your workouts will appear here
+Aquí saldrán cuando termines el primero.	They'll show up here once you finish your first one.
+Aquí verás cada vez que lo hagas.	You'll see every time you do it here.
+Arrastra para ordenar. Toca la X para quitar.	Drag to reorder. Tap X to remove.
+Arrastrar	Drag
+Asiento en el 4, agarre ancho…	Seat on 4, wide grip…
+Así se han reconocido	How they were matched
+Atleta	Athlete
+Aumentada	Elevated
+Avanza cada vez que te midas.	Updates every time you log measurements.
+Avanza solo con los entrenos que apuntes.	Updates automatically with the workouts you log.
+Avanzado	Advanced
+Aviso	Alert
+Avisos y copias	Alerts & backups
+Avisos	Alerts
+Avocado {0} · Android {1} · {2} {3}\n{4}\n\n{5}	Avocado {0} · Android {1} · {2} {3}\n{4}\n\n{5}
+Avocado {0}	Avocado {0}
+Avocado · modo trabajo\n\n{0}\n\nNo cierres la app ni bloquees el móvil.	Avocado · work mode\n\n{0}\n\nDon't close the app or lock your phone.
+Avocado	Avocado
+Ayer	Yesterday
+Ayuda	Help
+Azul claro	Light blue
+Azú	Sug
+Azúcares, como mucho	Sugars, max
+Añade al menos un ejercicio	Add at least one exercise
+Añade algún ingrediente y su cantidad	Add at least one ingredient and its amount
+Añade el primer ejercicio. Se guarda solo, aunque cierres la app.	Add your first exercise. It saves automatically, even if you close the app.
+Añade los ejercicios que quieras hacer, con sus series y repeticiones.	Add the exercises you want to do, with their sets and reps.
+Añadido por ti	Added by you
+Añadido: {0}	Added: {0}
+Añadir 1 ejercicio	Add 1 exercise
+Añadir calentamiento	Add warm-up
+Añadir comida	Add food
+Añadir desde un archivo	Add from a file
+Añadir ejercicio	Add exercise
+Añadir ejercicios	Add exercises
+Añadir foto	Add photo
+Añadir ingredientes	Add ingredients
+Añadir nota fija	Add pinned note
+Añadir paso	Add step
+Añadir recordatorio	Add reminder
+Añadir serie	Add set
+Añadir {0} ejercicios	Add {0} exercises
+Añadir {0} series	Add {0} sets
+Añadir {0}	Add {0}
+Añadir	Add
+Años	Years
+Aún no has entrenado esta semana.	You haven't worked out this week yet.
+Aún no hay medidas	No measurements yet
+Aún no tienes ingredientes	No ingredients yet
+Aún no tienes recetas	No recipes yet
+Aún no tienes rutinas	No routines yet
+Bajo	Low
+Banda	Band
+Barakat y otros, 2020, Strength Cond J: es posible también en gente entrenada.	Barakat et al., 2020, Strength Cond J: possible in trained lifters too.
+Barra de {0}	{0} barbell
+Barra y discos	Barbell & plates
+Barra	Barbell
+Barriga suelta: lee al soltar el aire.	Relax your stomach: read as you breathe out.
+Basal: lo que gastas sin moverte. El total le suma tu día a día y tus entrenos. En 7 u 8 de cada 10 personas la cuenta del basal falla menos de un 10 %.	Basal: what you burn at rest. Total adds your daily activity and workouts. For 7 to 8 out of 10 people, the basal estimate is within 10%.
+Batido	Shake
+Bebida	Drink
+Bien	Good
+Borrado. Lo que ya apuntaste sigue igual	Deleted. Everything you already logged stays intact
+Borrar carpeta y rutinas	Delete folder and routines
+Borrar ejercicio	Delete exercise
+Borrar ingrediente	Delete ingredient
+Borrar receta	Delete recipe
+Borrar solo la carpeta	Delete folder only
+Borrar	Delete
+Brazo suelto y relajado, colgando.	Arm loose and relaxed at your side.
+Brazo suelto, con la palma hacia delante.	Arm relaxed, palm facing forward.
+Brazos caídos a los lados.	Arms hanging at your sides.
+Brazos	Arms
+Busca con los dedos la última costilla y el hueso de la cadera.	Feel for your bottom rib and the top of your hip bone.
+Buscando los datos en el texto… mantén el móvil quieto	Reading nutrition facts… hold your phone steady
+Buscar ejercicio	Search exercise
+Buscar ingredientes y recetas	Search ingredients and recipes
+Buscar por rutina, ejercicio o mes	Search by routine, exercise, or month
+Buscar un ingrediente	Search for an ingredient
+Buscar	Search
+Bíceps derecho	Right biceps
+Bíceps izquierdo	Left biceps
+Bíceps	Biceps
+CREATE TABLE doc(kind TEXT NOT NULL, id TEXT NOT NULL, json TEXT NOT NULL, PRIMARY KEY(kind, id))	CREATE TABLE doc(kind TEXT NOT NULL, id TEXT NOT NULL, json TEXT NOT NULL, PRIMARY KEY(kind, id))
+CSV para una hoja de cálculo	CSV for a spreadsheet
+Cada cuánto	How often
+Cada día	Every day
+Cada ración	Per serving
+Cada salto	Each jump
+Cadera	Hips
+Cafeína	Caffeine
+Calculado con lo que has apuntado y tu peso de las últimas 4 semanas ({0} por semana). Si no apuntas todo lo que comes, saldrá de menos.	Calculated from your food logs and weight over the last 4 weeks ({0} per week). If you don't log everything you eat, it will read too low.
+Calcular qué comer	Calculate what to eat
+Calcularlo con mis datos	Calculate from my data
+Calcularlo	Calculate
+Calendario	Calendar
+Calentamiento	Warm-up
+Calorías que gastas	Calories burned
+Calorías sueltas	Quick calories
+Calorías y macros del día	Daily calories & macros
+Calorías, proteína, ingredientes y recetas	Calories, protein, ingredients, and recipes
+Calorías	Calories
+Cambia la barra y los discos de tu gimnasio en Ajustes.	Change your gym's barbell and plates in Settings.
+Cambiar de carpeta	Move to folder
+Cambiar ejercicio	Swap exercise
+Cambiar foto	Change photo
+Cambiar hora	Change time
+Cambiar medidas	Edit measurements
+Cambiar nombre	Rename
+Cambiar nota fija	Edit pinned note
+Cambiar por otro ejercicio	Swap for another exercise
+Cambiar recordatorio	Edit reminder
+Cambiar respuestas	Change answers
+Cambiar reto	Edit goal
+Cambiar también la rutina	Update routine too
+Cambiarlos	Change them
+Cambio	Change
+Caminar	Walking
+Cancelar entreno	Cancel workout
+Cancelar	Cancel
+Cantidad (opcional): 5 g, 2 cápsulas…	Amount (optional): 5 g, 2 capsules…
+Cardio al final	Cardio at the end
+Cardio	Cardio
+Carpeta elegida	Selected folder
+Carpeta nueva	New folder
+Cena	Dinner
+Cerrar teclado	Close keyboard
+Cerrar	Close
+Cinta recta y músculo relajado.	Keep the tape level and the muscle relaxed.
+Cintura y altura (RFM)	Waist & height (RFM)
+Cintura y altura	Waist & height
+Cintura	Waist
+Colegio Americano de Medicina del Deporte (ACSM), 2026: unas 10 series por músculo y semana para crecer, cargas altas para la fuerza y cada músculo al menos dos días.	American College of Sports Medicine (ACSM), 2026: around 10 sets per muscle per week for growth, heavy loads for strength, and each muscle at least twice a week.
+Color de la app	App color
+Colágeno	Collagen
+Comer de menos	Eat less
+Comer de más	Eat more
+Comer mejor	Eat better
+Comer	Eat
+Comida de hoy	Today's food
+Comida sana	Healthy food
+Comida	Lunch
+Comidas apuntadas	Logged meals
+Comidas	Meals
+Comiendo algo menos de lo que gastas	Eating a bit less than you burn
+Comiendo algo más de lo que gastas	Eating a bit more than you burn
+Comiendo lo que gastas	Eating what you burn
+Comiendo menos, con pesas y mucha proteína	Eating less, with lifting and high protein
+Comiendo un poco más de lo que gastas	Eating slightly more than you burn
+Como al principio	Reset to default
+Como levantar {0} {1}	Like lifting {0} {1}
+Compara con la etiqueta. Si algo está mal, corrígelo arriba. Si la etiqueta no trae un dato, déjalo vacío.	Compare with the label. If anything is off, fix it above. If a value isn't on the label, leave it blank.
+Compara los números con el envase. Lo que esté en amarillo, dos veces.	Check the numbers against the package. Double-check anything in yellow.
+Comparado con los mismos días del año pasado.	Compared to the same days last year.
+Comparado con los {0} anteriores.	Compared to the previous {0}.
+Comparar	Compare
+Compartir el último fallo	Share last crash log
+Compartir sus palabras	Share its text
+Compartir	Share
+Completaste {0} × {1}: quita ayuda	You completed {0} × {1}: reduce assistance
+Completaste {0} × {1}: toca subir peso	You completed {0} × {1}: time to add weight
+Completo	Full
+Comprobado con fotos	Verified with photos
+Comprobados: {0} · leídos a la primera: {1} ({2} %)	Checked: {0} · read on first try: {1} ({2}%)
+Comprobar	Check
+Comprueba lo marcado en amarillo	Check what's highlighted in yellow
+Comprueba que el móvil no está en No molestar.	Make sure your phone isn't on Do Not Disturb.
+Con 3 días o más también podrás elegir empuje, tirón y pierna, o por partes.	With 3+ days you can also pick Push/Pull/Legs or a body-part split.
+Con cinta (Marina de EE. UU.)	Tape measure (U.S. Navy)
+Con el móvil bloqueado tienes un minimenú para seguir.	When locked, you have a mini menu to keep tracking.
+Con la cintura ya se puede estimar; con el cuello, mejor.	Waist alone is enough to estimate; adding neck makes it better.
+Con ropa interior o un pantalón fino.	In underwear or thin shorts.
+Con tu edad, altura y peso te diremos cuántas calorías y proteína tomar.	With your age, height, and weight, we'll tell you how many calories and how much protein to aim for.
+Con tus discos, lo más cerca es {0} {1}	Closest match with your plates is {0} {1}
+Con un día solo cabe el cuerpo entero. Con dos días ya avanzarías bastante más.	With one day, full body is the only fit. With two days you'll make much better progress.
+Con varias semanas apuntadas, la app calcula lo que gastas de verdad.	With a few weeks logged, the app calculates what you actually burn.
+Con {0} días, cada músculo se entrena una vez por semana o poco más. Funciona, aunque se suele aconsejar dos.	With {0} days, each muscle is trained about once a week. It works, though twice a week is usually recommended.
+Con {0}: {1}	With {0}: {1}
+Conseguido	Completed
+Conseguidos	Completed
+Contar las dos mancuernas	Count both dumbbells
+Contar mi peso en el volumen	Count my bodyweight in volume
+Copia automática	Auto backup
+Copia guardada	Backup saved
+Copiar lo de la última vez	Copy last time
+Crea la tuya, coge un programa hecho en Explorar o pide un plan a tu medida.	Create your own, pick a ready-made program in Explore, or build a custom plan.
+Crear ejercicio	Create exercise
+Crear plan	Create plan
+Crear uno a partir de este	Create one from this
+Crear «{0}»	Create "{0}"
+Creatina, omega 3, colágeno… Pon el nombre, los días y las horas, y el móvil te avisa.	Creatine, omega-3, collagen… Set the name, days, and times, and your phone will remind you.
+Creatina	Creatine
+Cronómetro	Stopwatch
+Cuando lo hagas verás aquí tus gráficas y tus récords.	Once you do, you'll see your charts and PRs here.
+Cuando superes una marca, saldrá aquí.	When you beat a record, it'll show up here.
+Cuello	Neck
+Cuenta atrás terminada	Countdown finished
+Cuenta atrás	Countdown
+Cuerpo con los músculos trabajados en rojo: {0}	Body with worked muscles in red: {0}
+Cuerpo entero {0}	Full Body {0}
+Cuerpo entero	Full body
+Cumple tu objetivo esta semana y empieza tu racha	Hit your goal this week to start your streak
+Cumple tu objetivo semanal y empieza tu racha	Hit your weekly goal to start your streak
+Cuádriceps	Quads
+Cuánto has hecho	How much you've done
+Cámara	Camera
+Cápsula	Capsule
+Cómo repartirlo	How to split it
+Cómo se usa	How to use
+Cómo vas con tus metas	How you're doing on your goals
+De 6 a 15 repeticiones y unos 2 minutos de descanso en los ejercicios grandes. Acaba cada serie con 1 a 3 repeticiones de margen: llegar al fallo siempre no aporta casi nada.	6 to 15 reps and around 2 minutes of rest on big lifts. End each set with 1 to 3 reps in reserve: going to failure every time adds very little.
+De 6 meses a 2 o 3 años	6 months to 2–3 years
+De dónde salen las calorías	Where calories come from
+De dónde salen	Where they come from
+De lunes a viernes	Monday to Friday
+De pie o andando bastante	Standing or walking a lot
+De pie, con el peso repartido en las dos piernas.	Standing with weight even on both legs.
+De pie, con el peso repartido.	Standing with weight evenly distributed.
+De pie, con los pies juntos.	Standing with feet together.
+De qué: km, libros, días…	Unit: km, books, days…
+Deja al menos uno	Keep at least one
+Del {0} al {1}.	From {0} to {1}.
+Deprecated in Java	Deprecated in Java
+Desactivar	Turn off
+Desaparecerá de tu historial, de las gráficas y de los récords.	It will be removed from your history, charts, and PRs.
+Desayuno	Breakfast
+Desbloquea para terminar el entreno.	Unlock to finish the workout.
+Desbloquear	Unlock
+Descansados: {0}.	Recovered: {0}.
+Descanso entre series	Rest between sets
+Descanso saltado	Rest skipped
+Descanso terminado	Rest finished
+Descanso tras calentar	Rest after warm-up
+Descanso	Rest
+Descansos	Rest times
+Descartada	Discarded
+Descartarlo y empezar	Discard and start
+Desde los 65 años conviene trabajar también el equilibrio tres días por semana: sostente a una pierna junto a una pared o camina en línea recta.	From age 65 on, it also helps to train balance three days a week: stand on one leg near a wall or walk heel-to-toe in a straight line.
+Desde una foto	From a photo
+Desmarcar la serie	Uncheck set
+Desmarcar	Uncheck
+Después	After
+Di para cuántas raciones es. Calorías y nutrientes se suman solos.	Enter how many servings it makes. Calories and nutrients add up automatically.
+Dinos qué buscas y te montamos un plan, o coge uno ya hecho.	Tell us your goal and we'll build a plan, or pick a ready-made one.
+Disco	Plate
+Discos	Plates
+Distancia y duración	Distance & duration
+Distancia	Distance
+Dormir	Sleep
+Dorsales	Lats
+Dos días sin llegar a {0} reps: baja un 10 % y vuelve a subir	Two sessions short of {0} reps: drop 10% and build back up
+Duplicar	Duplicate
+Duración	Duration
+Día anterior	Previous day
+Día siguiente	Next day
+Días de entreno	Workout days
+Días por semana	Days per week
+Días	Days
+EEE d MMM yyyy	EEE d MMM yyyy
+EEE d MMM	EEE d MMM
+EEEE d MMMM	EEEE d MMMM
+ESCANEAR CON LA CÁMARA	SCAN WITH CAMERA
+Ecuación de la Marina de EE. UU. (Hodgdon y Beckett, 1984). Error típico de 3 a 4 puntos frente al pesaje bajo el agua. Tiende a quedarse corta con mucha grasa y a pasarse con muy poca.	U.S. Navy equation (Hodgdon & Beckett, 1984). Typical error of 3 to 4 percentage points vs. underwater weighing. Tends to underestimate at high body fat and overestimate at very low levels.
+Edad	Age
+Editar ejercicio	Edit exercise
+Editar entreno	Edit workout
+Editar ingrediente	Edit ingredient
+Editar receta	Edit recipe
+Editar rutina	Edit routine
+Editar	Edit
+Ejercicio borrado	Exercise deleted
+Ejercicio guardado	Exercise saved
+Ejercicio nuevo	New exercise
+Ejercicio quitado	Exercise removed
+Ejercicio	Exercise
+Ejercicios más hechos	Most logged exercises
+Ejercicios	Exercises
+El FFMI es tu masa sin grasa según la altura: si sube con el tiempo, ganas músculo.	FFMI measures your fat-free mass for your height: if it rises over time, you're gaining muscle.
+El aviso del descanso no llega	Rest alert isn't working
+El cardio suma salud y gasto. La OMS aconseja al menos 150 minutos a la semana de actividad moderada: caminar también cuenta.	Cardio boosts health and burns calories. The WHO recommends at least 150 minutes of moderate activity per week—walking counts too.
+El cuerpo con lo que has trabajado	Body map of what you worked
+El detalle está solo en tu móvil. Si quieres, compártelo para poder arreglarlo: no lleva tus datos de entreno.	The details stay only on your phone. Share them if you'd like us to fix it—no workout data is included.
+El dibujo de las medidas está hecho con IA. Las explicaciones son generales: si algo te duele o tienes una lesión, consulta a un profesional.	The measurement illustrations are AI-generated. Explanations are general: if anything hurts or you have an injury, consult a professional.
+El entreno es casi el mismo que para ganar músculo: la grasa se pierde con la comida, y las pesas hacen que no se vaya el músculo con ella.	Training is almost the same as for building muscle: diet drops the fat, and lifting keeps the muscle from going with it.
+El mismo volumen que la última vez	Same volume as last time
+El móvil no deja a Avocado mandar notificaciones, así que no te puede avisar.	Your phone is blocking notifications from Avocado, so it can't alert you.
+El peso casi no cambia, la cintura sí. Va mejor si empiezas, vuelves o tienes grasa que perder	Scale weight barely changes while your waist shrinks. Works best if you're starting out, returning, or have fat to lose
+El peso que apuntas es el de una; el volumen cuenta las dos	You log the weight of one dumbbell; volume counts both
+El plan lo montan reglas fijas sacadas de estas revisiones y guías, no una inteligencia artificial. Los estudios dan medias de grupos: ajusta según cómo respondas tú.	Your plan is built with fixed rules from these reviews and guidelines, not AI. Studies show group averages—adjust based on how you respond.
+El plazo acabó el {0}	Deadline ended on {0}
+El próximo entreno	Next workout
+El volumen de las últimas semanas	Volume over recent weeks
+Elegido	Selected
+Elegir carpeta	Choose folder
+Elegir de la galería	Choose from gallery
+Elegir ejercicio	Choose exercise
+Elegir ingredientes	Choose ingredients
+Elegir una rutina hecha	Pick a ready-made routine
+Elegir	Choose
+Elige un ingrediente o una receta y cuánto has comido.	Pick an ingredient or recipe and how much you ate.
+Elige una carpeta y se guardará tras cada entreno	Pick a folder and it will back up after every workout
+Elige una o las dos. Así Inicio te enseña lo que te sirve; lo demás sigue ahí.	Pick one or both. Home will show what matters to you; everything else stays available.
+Empezar en semana ligera	Start with a deload week
+Empezar · {0}	Start · {0}
+Empezar	Start
+Empieza en lunes	Start on Monday
+Empieza por aquí	Start here
+Empuje A	Push A
+Empuje B	Push B
+Empuje, tirón y pierna	Push, Pull, Legs
+Empuje	Push
+En 30 min	In 30 min
+En Ajustes, activa la copia automática en una carpeta tuya.	In Settings, turn on auto backup to a folder of your choice.
+En Entrenar, abre una rutina y empieza.	In Train, open a routine and start.
+En Nutrición, abre Mi biblioteca y toca Recetas.	In Nutrition, open My Library and tap Recipes.
+En Nutrición, toca Añadir en la comida que sea.	In Nutrition, tap Add on any meal.
+En Progreso están tus récords, medidas, músculos y retos.	In Progress you'll find your PRs, measurements, muscles, and goals.
+En Xiaomi, Redmi y POCO activa también «Inicio automático».	On Xiaomi, Redmi, and POCO, also enable "Autostart".
+En dominadas, fondos y parecidos. Usa tu última medida de peso	For pull-ups, dips, and similar lifts. Uses your latest bodyweight
+En domingo	On Sunday
+En esta serie	On this set
+En este tiempo no lo has trabajado.	You haven't trained it in this period.
+En forma	Fit
+En la primera pantalla toca «Ya tengo una copia» y elige el archivo. Si ya la usabas allí, está en Ajustes, «Restaurar una copia».	On the welcome screen, tap "I already have a backup" and pick the file. If you're already using the app there, go to Settings → "Restore a backup".
+En los ajustes de la app, pon la batería en «Sin restricciones».	In app settings, set battery usage to "Unrestricted".
+En los primeros ejercicios grandes, calculadas solas con el peso de ese día	On your first big lifts, calculated automatically from that day's weight
+En pausa: el reloj está parado	Paused: timer is stopped
+En pruebas: revisa los números	Beta: double-check the numbers
+En qué estudios se basa	Studies behind this
+En qué se basa	What it's based on
+En reposo (basal)	At rest (basal)
+En total al día	Daily total
+Energía (kcal)	Energy (kcal)
+Energía	Energy
+Entera: {0} kcal	Whole recipe: {0} kcal
+Entrar	Enter
+Entre horas	Snacks
+Entrena, come y mira cómo avanzas.	Train, eat, and watch your progress.
+Entrenado	Trained
+Entrenar otra vez	Train again
+Entrenar	Train
+Entreno borrado	Workout deleted
+Entreno de mañana	Morning workout
+Entreno de noche	Night workout
+Entreno de tarde	Afternoon workout
+Entreno en marcha	Workout in progress
+Entreno guardado	Workout saved
+Entreno número {0} · {1}	Workout #{0} · {1}
+Entreno pasado	Past workout
+Entreno vacío	Empty workout
+Entreno, calorías y medidas según tus datos	Workouts, calories, and measurements tailored to you
+Entreno	Workout
+Entrenos, comidas y medidas de cada día	Daily workouts, meals, and measurements
+Entrenos	Workouts
+Enviar el archivo	Send file
+Enviar la copia	Send backup
+Equilibrio	Balance
+Equipo	Equipment
+Es muy poco para un adulto. No bajes de ahí sin que lo siga un profesional.	That's very low for an adult. Don't go below this without professional guidance.
+Es más fácil con ayuda: la cinta tiene que ir recta también por detrás.	Easier with help: the tape needs to stay level across your back too.
+Es un cálculo aproximado, mejor cuantas menos repeticiones. No hace falta probarlo.	It's an estimate—more accurate with fewer reps. No need to test it.
+Es un cálculo de partida y puede fallar bastante. Si apuntas lo que comes y tu peso, en tres o cuatro semanas la app te dirá lo que gastas de verdad.	This is a starting estimate and can be quite far off. If you log your food and weight, in three to four weeks the app will calculate what you really burn.
+Esa carpeta no deja guardar copias. Elige otra	Can't save backups to that folder. Pick another one
+Esa foto no se puede abrir	Can't open that photo
+Esa foto no se puede leer	Can't read that photo
+Escanea la etiqueta de lo que comes una sola vez, ponle nombre y ya lo tendrás siempre aquí.	Scan a food's label once, name it, and it's saved here for good.
+Escanea la etiqueta solo la primera vez, o escríbela.	Scan the label just once, or type it in.
+Escaneando la etiqueta o a mano	By scanning the label or manually
+Escanear etiqueta	Scan label
+Escanear, añadir comida, medirte…	Scan, log food, measure…
+Escanear	Scan
+Escribe al menos una serie	Enter at least one set
+Escribe antes el peso de la primera serie, y que sea más que la barra vacía.	Enter your first set's weight first, and make sure it's heavier than the empty bar.
+Escribe un peso para ver los discos	Enter a weight to see the plates
+Escribe una nota	Write a note
+Escribirlo	Type it in
+Ese archivo no es una copia de Avocado	That file isn't an Avocado backup
+Ese archivo no es una copia de Avocado. No se ha cambiado nada	That file isn't an Avocado backup. Nothing was changed
+Ese archivo no se puede leer	Can't read that file
+Ese día no hay ningún entreno.	No workout on that day.
+Esfuerzo percibido (RPE)	Perceived effort (RPE)
+Esfuerzo	Effort
+Espalda alta	Upper back
+Espalda y bíceps	Back & biceps
+Espalda	Back
+Esperando encargos del PC	Waiting for PC tasks
+Esta semana	This week
+Estadísticas de nutrición	Nutrition stats
+Estadísticas	Stats
+Estar en forma	Stay fit
+Estas fórmulas están hechas con adultos. Con un cuerpo que aún crece no valen.	These formulas are made for adults and don't apply to a growing body.
+Estas fórmulas valen de 18 a 100 años y de 1,20 a 2,30 m de altura. Revisa tus datos.	These formulas work for ages 18 to 100 and heights from 1.20 to 2.30 m. Check your details.
+Este ejercicio es tuyo y no tiene explicación.	This is your custom exercise and has no description.
+Estimado	Estimated
+Estirar	Stretch
+Etiquetas	Labels
+Experiencia con pesas	Lifting experience
+Explicación	Explanation
+Explorar	Explore
+Exportar a una tabla	Export to spreadsheet
+FAILED {0}	FAILED {0}
+FAILED: the app closed while doing it	FAILED: the app closed while doing it
+FALLO al volver {0}	FAILED on return {0}
+FALLO camara {0}	FAILED camera {0}
+FALLO foto {0}	FAILED photo {0}
+FALLO {0}	FAILED {0}
+Falta el peso o las repeticiones. Desbloquea para escribirlo.	Missing weight or reps. Unlock to enter them.
+Falta: {0}	Missing: {0}
+Faltan datos para calcular qué comer	Missing details to calculate what to eat
+Faltan las calorías	Calories are missing
+Faltan tus datos	Your details are missing
+Fecha límite	Deadline
+Fecha	Date
+Fib	Fib
+Fibra (g)	Fiber (g)
+Fibra, al menos	Fiber, at least
+Fibra	Fiber
+Ficha de {0}	{0} details
+Fin del descanso	Rest finished
+Fines de semana	Weekends
+Flojo	Weak
+Foto	Photo
+Fotos	Photos
+Franjas de grasa	Body fat ranges
+Fruta	Fruit
+Fuera de las tablas	Off the charts
+Fuera del gimnasio	Outside the gym
+Fuerza y cardio para la salud, sin agobios	Strength and cardio for health, no stress
+Fíjate en la media de la semana: de un día a otro puede variar uno o dos kilos por el agua.	Watch your weekly average: day-to-day weight can swing by a kilo or two from water.
+Fórmula de Mifflin-St Jeor. En reposo acierta con un margen del 10 % en 7 u 8 de cada 10 personas: es un punto de partida.	Mifflin-St Jeor formula. At rest, it's within 10% for 7 to 8 out of 10 people—a good starting point.
+Galería	Gallery
+Ganar fuerza	Build strength
+Ganar músculo y perder grasa a la vez	Build muscle and lose fat at the same time
+Ganar músculo y perder grasa	Build muscle & lose fat
+Ganar músculo y peso	Build muscle & gain weight
+Ganar peso	Gain weight
+Gastas unas {0} kcal al día contando el entreno. 	You burn about {0} kcal a day including workouts. 
+Gasto basal	Basal burn
+Gemelo derecho	Right calf
+Gemelo izquierdo	Left calf
+Gemelos	Calves
+General ({0})	General ({0})
+General	Default
+Genial	Great
+Gestionar recordatorios	Manage reminders
+Gimnasio	Gym
+Glúteos	Glutes
+Gra	Fat
+Grasa con cinta	Tape body fat
+Grasa con cintura y altura	Waist-to-height body fat
+Grasa corporal, gasto basal y más	Body fat, basal burn, and more
+Grasa corporal, gasto basal y otros indicadores	Body fat, basal burn, and other metrics
+Grasa corporal	Body fat
+Grasa	Fat
+Grasas (g)	Fat (g)
+Grasas	Fat
+Green	Green
+Guardada en Mis rutinas	Saved to My Routines
+Guardada. ¡Siguiente!	Saved. Next!
+Guardado en Mis rutinas	Saved to My Routines
+Guardado. Grasa estimada con la cinta: {0} %, con 3 o 4 puntos de error	Saved. Tape body fat estimate: {0}% (±3–4 percentage points)
+Guardando…	Saving…
+Guardar como receta	Save as recipe
+Guardar como rutina	Save as routine
+Guardar el programa	Save program
+Guardar en mis rutinas	Save to My Routines
+Guardar entreno	Save workout
+Guardar ingredientes	Save ingredients
+Guardar los pesos de hoy en la rutina	Update routine with today's weights
+Guardar mis primeros ingredientes	Save my first ingredients
+Guardar una copia	Save a backup
+Guardar y usar	Save & use
+Guardar	Save
+Guía NG246 del NICE británico: sano por debajo de 0,5; riesgo alto desde 0,6.	UK NICE NG246 guideline: healthy below 0.5; high risk from 0.6.
+Hace {0} días que no lo haces: vuelve con un 10 % menos	It's been {0} days since you last did this: come back 10% lighter
+Hace {0} días	{0} days ago
+Hacen falta al menos 14 días apuntados y 4 pesadas repartidas en las últimas 4 semanas. Con eso, la app compara lo que comes con lo que cambia tu peso.	You need at least 14 logged food days and 4 weigh-ins across the last 4 weeks. That lets the app compare what you eat with how your weight changes.
+Hacen falta sesiones de 45 minutos o más	Requires sessions of 45 minutes or more
+Hacer foto	Take photo
+Hacer otra parecida	Make a similar one
+Hacer recetas	Build recipes
+Hacer superserie con…	Superset with…
+Han pasado {0} desde que empezaste. Si se te olvidó terminar, corrige la duración.	It's been {0} since you started. If you forgot to finish, adjust the duration.
+Has movido en total	Total lifted
+Has terminado todas las series	You finished all sets
+Hasta los 18 años el cuerpo está creciendo: no conviene que una app te diga cuánto comer. Pregunta a tu médico si lo necesitas.	Under 18 your body is still growing, so an app shouldn't set your calorie targets. Ask a doctor if you need guidance.
+Hasta no poder hacer ni una más	Until you can't do one more
+Haz una foto o elige una para este marco	Take a photo or choose one for this frame
+Hazme un plan	Build me a plan
+Hecha	Done
+Hecho	Done
+Helms y otros, 2014, J Int Soc Sports Nutr: entre el 0,5 y el 1 % del peso por semana para conservar músculo.	Helms et al., 2014, J Int Soc Sports Nutr: 0.5 to 1% of bodyweight per week to preserve muscle.
+Helms y otros, 2023, Sports Med Open: con más superávit se gana sobre todo más grasa. Estudio pequeño, con 17 personas.	Helms et al., 2023, Sports Med Open: larger surpluses mostly add more fat. Small study (17 people).
+Herramientas	Tools
+Hid	Carb
+Hidratos (g)	Carbs (g)
+Hidratos	Carbs
+Historial · {0}	History · {0}
+Historial	History
+Hombre	Male
+Hombro y brazos	Shoulders & arms
+Hombro	Shoulder
+Hombros	Shoulders
+Hora de inicio	Start time
+Horas	Hours
+Hoy has cambiado ejercicios o series de «{0}». Lo que no te ha dado tiempo a hacer se queda en ella	Today you changed exercises or sets in "{0}". Anything you didn't get to stays in it
+Hoy he movido	Today I lifted
+Hoy no toca nada.	Nothing scheduled today.
+Hoy ya has entrenado	You already worked out today
+Hoy	Today
+Hoy: {0}{1} × {2}	Today: {0}{1} × {2}
+Icono	Icon
+Ideas	Ideas
+Idiomas de las etiquetas	Label languages
+Importados {0} entrenos	Imported {0} workouts
+Importar de otra app	Import from another app
+Importar {0} entrenos	Import {0} workouts
+Importar	Import
+Informes mensuales	Monthly reports
+Ingrediente nuevo	New ingredient
+Ingredientes	Ingredients
+Inicio se ordena a tu gusto con el lápiz de arriba.	Customize Home however you like using the pencil above.
+Inicio	Home
+Instala Avocado en el móvil nuevo.	Install Avocado on your new phone.
+Intermedio	Intermediate
+Intervalo	Interval
+Intervalos	Intervals
+Ir a la siguiente	Go to next
+Ir	Go
+Isquiotibiales	Hamstrings
+Junta tus ingredientes y di cuánto lleva de cada uno.	Combine your ingredients and enter how much of each.
+Junta tus ingredientes, di cuánto lleva de cada uno y la app suma lo demás. Luego la apuntas de un toque.	Combine your ingredients, enter the amounts, and the app totals the rest. Then log it in one tap.
+Justo después de otra, con menos peso	Right after another set, with less weight
+Peso movido por semana	Weight lifted per week
+Peso movido	Weight lifted
+Kilos	Kilograms
+Kilómetros, libros, días sin azúcar…	Kilometers, books, sugar-free days…
+Kouri y otros (1995), con hombres que entrenaban fuerza.	Kouri et al. (1995), in strength-trained men.
+LLLL yyyy	LLLL yyyy
+La app se cerró por un fallo	The app closed unexpectedly
+La app solo te lo recuerda: qué tomar y cuánto lo decides tú o tu médico.	The app only reminds you: what to take and how much is up to you or your doctor.
+La báscula no distingue grasa de músculo; la cinta ayuda a verlo. Te avisaremos en Inicio cuando toque y te enseñaremos por dónde pasarla.	The scale can't tell fat from muscle; a tape measure helps show it. We'll remind you on Home when it's time and show you where to measure.
+La cinta pasa por encima del ombligo.	Run the tape across your belly button.
+La cinta va justo en medio de los dos, recta todo alrededor.	Place the tape right between the two, level all the way around.
+La de siempre	The usual one
+La elige la app según tus días	Let the app pick based on your days
+La gráfica de los últimos 3 meses	Chart from the last 3 months
+La idea es mantener el peso.	The goal is to maintain your weight.
+La línea es tu objetivo.	The line is your target.
+La que mejor encaje	Best fit
+La receta	The recipe
+La verás cada vez que lo hagas. Por ejemplo, la altura del asiento.	You'll see it every time you do this exercise—like seat height.
+La última vez: {0}	Last time: {0}
+Las clásicas, listas para usar	The classics, ready to go
+Las dos cosas son opcionales y se cambian en Ajustes.	Both are optional and can be changed in Settings.
+Las dos cuentas no coinciden: repite las medidas, por si acaso.	The two estimates don't match: recheck your measurements just in case.
+Las fórmulas cambian según el sexo. Sin él, se usa un valor intermedio.	The formulas differ by sex. Without it, a midpoint value is used.
+Las fórmulas solo existen para hombre o mujer: sin ese dato no se puede estimar.	These formulas only exist for male or female: without that, it can't be estimated.
+Lector de etiquetas	Label scanner
+Lee al final de soltar el aire con normalidad.	Read after a normal exhale.
+Lee al final de soltar el aire, sin meter tripa.	Read after exhaling, without sucking in your stomach.
+Letra pequeña: hago una foto, no te muevas	Small print: taking a photo, hold still
+Levanta los brazos, pasa la cinta y vuelve a bajarlos.	Lift your arms, wrap the tape, then lower them again.
+Leyendo… mantén el móvil quieto	Reading… hold your phone steady
+Leyendo…	Reading…
+Leída	Scanned
+Leída. Compárala con la etiqueta	Scanned. Compare it with the label
+Libras	Pounds
+Libre, gratis y sin conexión: la app no tiene permiso para usar internet, así que tus datos no pueden salir del móvil si tú no los compartes.	Free, open, and offline: the app has no internet permission, so your data can never leave your phone unless you share it.
+Light blue	Light blue
+Listo · {0} kcal	Done · {0} kcal
+Listo · {0}	Done · {0}
+Listo	Done
+Lleva todo: entrenos, rutinas, ingredientes, recetas, comidas, medidas, retos, ajustes y fotos. No va cifrado: envíalo solo a sitios tuyos.	Includes everything: workouts, routines, ingredients, recipes, meals, measurements, goals, settings, and photos. Not encrypted—only send it to places you trust.
+Lo básico en un par de minutos	The basics in a couple of minutes
+Lo básico	The basics
+Lo normal es dejarlos todos: muchos envases traen varios idiomas, y con uno solo se lee peor. Quita alguno solo si ves que confunde.	Usually it's best to leave them all on: many packages list several languages, and using just one reads worse. Only disable one if it causes mix-ups.
+Lo normal es que falle 3 o 4 puntos: entre {0} y {1} %.	Typically off by 3 to 4 points: between {0} and {1}%.
+Lo que gastas de verdad	What you actually burn
+Lo que has trabajado	What you worked
+Lo que hay ahora en la app se cambiará por lo que haya en la copia.	Everything currently in the app will be replaced by the backup.
+Lo que he trabajado	What I worked
+Lo que te toca tomar	What's due
+Lo que toca, listo para empezar	Up next, ready to go
+Lo usas en entrenos o rutinas, no se puede borrar	Used in workouts or routines, can't be deleted
+Los avisos están apagados	Alerts are off
+Los días entrenados y tu objetivo	Workout days and your goal
+Los días	Days
+Los ejercicios en movimiento usan el modelo 3D «Male base muscular anatomy», de Harshit Prajapati (sketchfab.com/harshit77), con licencia CC BY 4.0 (creativecommons.org/licenses/by/4.0), modificado. El rojo es una estimación del esfuerzo, no una medida.	Animated exercises use the 3D model "Male base muscular anatomy" by Harshit Prajapati (sketchfab.com/harshit77), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0), modified. Red shows estimated effort, not a measurement.
+Los entrenos que ya hiciste se quedan en tu historial.	Workouts you already logged stay in your history.
+Los gramos suman {0} kcal, no {1}.	The grams add up to {0} kcal, not {1}.
+Los mismos que el mes anterior	Same as last month
+Los músculos que aún están cansados	Muscles still recovering
+Los nutrientes suman unas {0} kcal. Revisa los números, salvo que lleve alcohol o edulcorantes.	The nutrients add up to about {0} kcal. Double-check the numbers unless it contains alcohol or sweeteners.
+Los números exactos de calorías, gramos y series por nivel son una elección nuestra dentro de esos márgenes.	Exact calorie, gram, and set numbers per level are our own picks within those ranges.
+Los pasos, uno por línea	Steps, one per line
+Los que entiende el lector	Languages the scanner reads
+Los tres más recientes	Three most recent
+Lumbares	Lower back
+Luz	Light
+Mancuerna	Dumbbell
+Mancuernas	Dumbbells
+Mantenerme	Maintain
+Marca (opcional)	Brand (optional)
+Marca al menos una, o cancela el entreno.	Check off at least one set, or cancel the workout.
+Marcar como tomado	Mark as taken
+Marcar la serie	Check off set
+Mayor peso	Heaviest weight
+Mañana	Tomorrow
+Media de la semana del {0}	Average for week of {0}
+Media de los días apuntados	Average of logged days
+Media	Average
+Medidas borradas	Measurements deleted
+Medidas guardadas	Measurements saved
+Medidas y fotos	Measurements & photos
+Medidas	Measurements
+Medirme ahora	Measure now
+Medirme paso a paso	Measure step by step
+Medirme	Measure myself
+Medirse · {0} de {1}	Measure · {0} of {1}
+Medirse	Measure
+Mejor 1RM	Best 1RM
+Mejor peso por repeticiones	Best weight by reps
+Mejor racha	Best streak
+Mejor serie	Best set
+Menos de 6 meses seguidos	Less than 6 months consistently
+Menos medidas	Fewer measurements
+Menos	Less
+Merienda	Afternoon snack
+Meses	Months
+Meta	Target
+Mi biblioteca	My Library
+Mi plan: {0}	My plan: {0}
+Mide siempre a la misma hora y en reposo, no después de entrenar. La cinta pegada a la piel, sin hundirla. Hazlo dos veces y, si no coinciden, quédate con la media.	Always measure at the same time at rest, not after training. Keep the tape snug against your skin without digging in. Measure twice and average if they differ.
+Mifflin-St Jeor (1990), la que más acierta en la revisión de Frankenfield (2005).	Mifflin-St Jeor (1990), the most accurate in Frankenfield's (2005) review.
+Minimenú con el móvil bloqueado	Lock-screen mini menu
+Minimizar	Minimize
+Mira al frente, con los hombros sueltos.	Look straight ahead with relaxed shoulders.
+Mis datos	My details
+Mis medidas y fotos	My measurements & photos
+Mis rutinas	My Routines
+Mismo peso, busca una repetición más	Same weight, aim for one more rep
+Modo trabajo (pruebas desde el PC)	Work mode (PC testing)
+Morton y otros, 2018, Br J Sports Med: 49 estudios; por encima de 1,6 g por kilo al día no se vio más ganancia de músculo.	Morton et al., 2018, Br J Sports Med: 49 studies; above 1.6 g per kg per day, no extra muscle gain was seen.
+Mover a una carpeta	Move to folder
+Mover «{0}»	Move "{0}"
+Mujer	Female
+Murphy y Koehler, 2022, Scand J Med Sci Sports: con déficits de unas 500 kcal dejó de ganarse músculo, aunque sí fuerza. Es una cifra discutida.	Murphy & Koehler, 2022, Scand J Med Sci Sports: at deficits around 500 kcal, muscle gain stopped, though strength still rose. The threshold is debated.
+Muslo derecho	Right thigh
+Muslo izquierdo	Left thigh
+Muy baja	Very low
+Muy mal	Very bad
+Máquina	Machine
+Más de 2 o 3 años	More than 2–3 years
+Más distancia	More distance
+Más opciones	More options
+Más repeticiones	More reps
+Más rutinas	More routines
+Más suave a propósito: no cuenta para los récords ni las gráficas	Intentionally lighter: doesn't count toward PRs or charts
+Más tiempo	More time
+Más trabajo para… (hasta 2)	Extra work for… (up to 2)
+Más	More
+Máximo	Max
+Mídete para completarlo	Measure yourself to complete it
+Mínimo	Min
+Músculo principal	Primary muscle
+Músculo y pulso	Muscle & heart rate
+Músculos trabajados	Muscles worked
+Músculos, comparaciones, calorías y gasto real	Muscles, comparisons, calories, and true burn
+Músculos, últimos 7 días	Muscles, last 7 days
+Músculos	Muscles
+NICE (Reino Unido): procura que tu cintura mida menos de la mitad de tu altura.	NICE (UK): aim to keep your waist under half your height.
+Nada apuntado en este tiempo	Nothing logged in this period
+Nada en este tiempo.	Nothing in this period.
+Nada	Nothing
+Naranja	Orange
+Ninguna es mejor por sí misma: con las mismas series por semana, los resultados son casi iguales. Elige la que más te guste.	No split is better on its own: with the same weekly sets, results are nearly identical. Pick the one you enjoy most.
+Ninguno con ese nombre.	None with that name.
+Ningún día	No days
+Ningún entreno con eso.	No workouts match that.
+No apuntaste nada.	You didn't log anything.
+No cuenta para los récords ni las gráficas	Doesn't count toward PRs or charts
+No decirlo	Prefer not to say
+No está	Not found
+No has cambiado ningún valor: corrige el que esté mal o pulsa Todo está bien	You haven't changed any value: fix what's wrong or tap Everything looks right
+No has marcado ninguna serie	You haven't checked off any sets
+No hay entrenos nuevos en ese archivo	No new workouts in that file
+No hay ninguna app de cámara	No camera app found
+No hay programas con esos filtros.	No programs match those filters.
+No he podido leer la tabla. Prueba otra vez o escríbelo	Couldn't read the label. Try again or type it in
+No lo tienes guardado. Escanéalo o escríbelo.	You don't have it saved. Scan it or type it in.
+No perder nada	Don't lose anything
+No podías ni una más	Couldn't do another rep
+No reconozco ese archivo	Don't recognize that file
+No se ha podido abrir la foto	Couldn't open the photo
+No se ha podido guardar la copia	Couldn't save the backup
+No se ha podido guardar	Couldn't save
+No se ha podido preparar el archivo	Couldn't prepare the file
+No se puede abrir la cámara	Can't open the camera
+No	No
+Nombre (opcional)	Name (optional)
+Nombre de la carpeta	Folder name
+Nombre de la receta	Recipe name
+Nombre de la rutina	Routine name
+Nombre del ejercicio	Exercise name
+Nombre del proyecto	Project name
+Nombre, como «Atún Mercadona»	Name, like "Canned tuna"
+Nombre	Name
+Nombre: creatina, omega 3…	Name: creatine, omega-3…
+Normal	Normal
+Nota de hoy	Today's note
+Nota en la rutina	Routine note
+Nota fija del ejercicio	Exercise pinned note
+Nota fija	Pinned note
+Notas (opcional)	Notes (optional)
+Notas del entreno	Workout notes
+Nueva receta	New recipe
+Nuevo paso	New step
+Nuevo recordatorio	New reminder
+Nuevo reto o proyecto	New goal or project
+NutriGym	NutriGym
+Nutrición	Nutrition
+Número de entrenos	Number of workouts
+O elige lo que tienes:	Or pick what you have:
+Obesidad	Obesity
+Objetivo cambiado	Goal updated
+Objetivo semanal	Weekly goal
+Objetivo {0}	Goal {0}
+Objetivos del día	Daily goals
+Obra, reparto, hostelería	Construction, delivery, hospitality
+Oficina, estudio, coche	Office, studying, driving
+Olvidar	Forget
+Omega 3	Omega-3
+Opcional	Optional
+Opcional. Solo si te vas a servir por gramos: al cocinar cambia el agua, no las calorías.	Optional. Only if you'll portion by grams: cooking changes water weight, not calories.
+Opciones de {0}	{0} options
+Opciones del reto	Goal options
+Opciones	Options
+Orange	Orange
+Organización Mundial de la Salud, 2020.	World Health Organization, 2020.
+Otra cosa que se cuenta	Something else to track
+Otra hora	Another time
+Otra medida	Another measurement
+Otro	Other
+Oírlo como la música	Play through media audio
+PRAGMA synchronous=NORMAL	PRAGMA synchronous=NORMAL
+Pantalla encendida al entrenar	Keep screen on during workouts
+Pantalla	Screen
+Para cambiar de móvil: Ajustes, «Pasar a otro móvil».	To switch phones: Settings → "Move to another phone".
+Para cuando comes fuera o no tienes la etiqueta.	For eating out or when you don't have a label.
+Para el fin del descanso y para tus recordatorios.	For rest alerts and your reminders.
+Para ganar músculo suelen bastar entre 10 y 20 series por semana.	For building muscle, 10 to 20 sets per week is usually enough.
+Para la fuerza cuentan sobre todo el peso alto y practicar los básicos: pocas repeticiones y descansos de 3 minutos.	For strength, heavy loads and practicing the main lifts matter most: low reps and 3-minute rests.
+Para llegar a tu primera serie. Los porcentajes se cambian en Ajustes.	To ramp up to your first working set. Percentages can be changed in Settings.
+Para que se pueda comparar	So they can be compared
+Para tu altura, de {0} a {1}. No distingue músculo de grasa: si entrenas fuerza, fíate más de la cintura y de la grasa.	For your height, {0} to {1}. Doesn't distinguish muscle from fat—if you lift, rely more on waist and body fat.
+Parado	Stopped
+Parar o seguir	Pause or resume
+Parar	Stop
+Parece que se te olvidó terminar: la duración va hasta tu última serie.	Looks like you forgot to finish: duration is set to your last set.
+Parecidos	Similar
+Pares de cada disco que hay en tu gimnasio	Pairs of each plate available at your gym
+Parte del peso de tu primera serie. Con 0 % se hace con la barra vacía.	Percentage of your first working set. 0% uses the empty bar.
+Pasa la cinta justo por debajo de la nuez.	Place the tape just below your Adam's apple.
+Pasar a otro móvil	Move to another phone
+Paso quitado	Step removed
+Pasos	Steps
+Pastilla	Pill
+Pausar entreno	Pause workout
+Pecho y tríceps	Chest & triceps
+Pecho, hombro y tríceps; espalda y bíceps; pierna	Chest, shoulders & triceps; back & biceps; legs
+Pecho	Chest
+Perder grasa sin perder músculo	Lose fat without losing muscle
+Perder grasa	Lose fat
+Permite las notificaciones de Avocado.	Allow notifications for Avocado.
+Permitidos	Allowed
+Permitir avisos	Allow alerts
+Permitirlos	Allow them
+Personalizar Inicio	Customize Home
+Pesa cada cosa como dice su etiqueta: el arroz, la pasta o la carne, en crudo.	Weigh each item as listed on its label: rice, pasta, or meat uncooked.
+Pesa rusa	Kettlebell
+Pesarse	Weigh in
+Peso ({0})	Weight ({0})
+Peso corporal asistido	Assisted bodyweight
+Peso corporal con lastre	Weighted bodyweight
+Peso corporal	Bodyweight
+Peso de la barra	Barbell weight
+Peso de la máquina sin discos	Machine weight without plates
+Peso en un ejercicio	Weight on an exercise
+Peso máximo	Max weight
+Peso total ({0})	Total weight ({0})
+Peso y distancia	Weight & distance
+Peso y duración	Weight & duration
+Peso y repeticiones	Weight & reps
+Peso, cintura, brazo…	Weight, waist, arm…
+Peso, contornos y fotos de progreso	Weight, measurements, and progress photos
+Peso	Weight
+Peso: {0}	Weight: {0}
+Pesos en	Weight units
+Pesos	Weights
+Pierna A	Legs A
+Pierna B	Legs B
+Pierna C	Legs C
+Pierna y hombro	Legs & shoulders
+Pierna	Legs
+Plan a medida	Custom plan
+Plan a tu medida	Your custom plan
+Plan guardado en Mis rutinas	Plan saved to My Routines
+Planta	Plant
+Plegar	Collapse
+Pocas repeticiones con mucho peso en los básicos	Low reps with heavy weight on the main lifts
+Podías hacer 1 más	Could do 1 more
+Podías hacer 1 o 2 más	Could do 1–2 more
+Podías hacer 2 más	Could do 2 more
+Podías hacer 2 o 3 más	Could do 2–3 more
+Podías hacer 3 más	Could do 3 more
+Podías hacer 4 o más	Could do 4 or more
+Polea	Cable
+Pon tus datos y tus medidas para ver tu grasa corporal, tu gasto basal y más.	Add your details and measurements to see your body fat, basal burn, and more.
+Ponerlo a mano	Enter manually
+Ponerlos	Enter them
+Ponle un nombre que reconozcas, como «Atún Mercadona». Ya lo tienes para siempre.	Give it a name you'll recognize, like "Canned tuna". Now you have it forever.
+Ponle un nombre	Give it a name
+Ponte un reto y verás aquí cómo avanzas.	Set a goal and track your progress here.
+Ponte un reto	Set a goal
+Ponte una meta y mira cómo avanzas	Set a goal and watch your progress
+Por 100 g	Per 100 g
+Por 100 ml	Per 100 ml
+Por dónde pasa la cinta para medir: {0}	Where to place the tape to measure: {0}
+Por ejemplo, 1.000 dominadas en un mes	For example, 1,000 pull-ups in a month
+Por ejemplo, 100 flexiones sin parar	For example, 100 push-ups in a row
+Por ejemplo, 100 kg en press de banca	For example, 100 kg bench press
+Por ejemplo, 50 entrenos antes de verano	For example, 50 workouts before summer
+Por la mañana, después de ir al baño y antes de desayunar.	In the morning, after using the bathroom and before breakfast.
+Por la parte más gruesa, un poco por debajo del codo.	Around the thickest part, just below the elbow.
+Por la parte más gruesa: sube y baja la cinta hasta encontrarla.	Around the thickest part: slide the tape up and down to find it.
+Por partes	Body-part split
+Por qué es así	Why it's like this
+Prefiero no decirlo	Prefer not to say
+Preparando…	Preparing…
+Prepárate	Get ready
+Principiante	Beginner
+Pro	Pro
+Producto (opcional)	Product (optional)
+Progreso	Progress
+Proteína {0} · Hidratos {1} · Grasas {2}	Protein {0} · Carbs {1} · Fat {2}
+Proteína	Protein
+Proteínas (g)	Protein (g)
+Proyecto por pasos	Step-by-step project
+Pruebas del lector de etiquetas	Label scanner tests
+Próximo: {0}	Next: {0}
+Puedes crearlo tú, con los músculos que trabaja.	You can create it yourself, with the muscles it targets.
+Puedes permitirlos cuando quieras en los ajustes del móvil	You can allow them anytime in your phone's settings
+Pulso máximo	Max heart rate
+Que baje un poco hacia delante, sin apretar.	Let it slope slightly forward, without pulling tight.
+Queda 1 día	1 day left
+Queda 1 serie sin marcar	1 unchecked set left
+Quedan {0} días	{0} days left
+Quedan {0} series sin marcar	{0} unchecked sets left
+Quedan {0}	{0} left
+Quitado	Removed
+Quitar ejercicio	Remove exercise
+Quitar filtro	Clear filter
+Quitar foto	Remove photo
+Quitar hora	Remove time
+Quitar la fecha	Remove date
+Quitar serie	Remove set
+Quitar subida automática	Turn off auto-increase
+Quitar {0}	Remove {0}
+Quitar	Remove
+Quizá una más	Maybe one more
+Qué buscas	What's your goal
+Qué es (opcional)	What it is (optional)
+Qué hay que hacer	What needs to be done
+Qué medida	Which measurement
+Qué quieres conseguir	What do you want to achieve
+Qué quieres seguir	What do you want to track
+Qué se apunta	What to log
+Qué te mides	What you measure
+RFM (Woolcott y Bergman, 2018), comparada con densitometría en miles de adultos. Acierta más que el índice de masa corporal.	RFM (Woolcott & Bergman, 2018), compared against DEXA scans in thousands of adults. More accurate than BMI.
+RIR (en reserva)	RIR (in reserve)
+RIR {0}	RIR {0}
+RPE {0}	RPE {0}
+Racha	Streak
+Raciones	Servings
+Ramos-Campo y otros, 2024, J Strength Cond Res: entrenar por partes o el cuerpo entero da lo mismo en fuerza y músculo si las series semanales son iguales.	Ramos-Campo et al., 2024, J Strength Cond Res: split vs. full-body training yields similar strength and muscle gains when weekly sets are matched.
+Receta guardada	Recipe saved
+Receta nueva	New recipe
+Recetas	Recipes
+Recientes	Recent
+Recordatorios de creatina, omega 3…	Reminders for creatine, omega-3…
+Recordatorios de hoy	Today's reminders
+Recordatorios	Reminders
+Recta todo alrededor, también por detrás.	Level all the way around, including across your back.
+Recuperación	Recovery
+Red	Red
+Reloj	Timer
+Relojes y calculadoras	Timers & calculators
+Relojes	Timers
+Reordenar	Reorder
+Reparto de los días	Workout split
+Reparto: {0}, como has elegido. A igualdad de series por semana, los estudios ven resultados casi iguales con un reparto que con otro, así que manda el que más te guste.	Split: {0}, as you chose. With equal weekly sets, studies show nearly identical results across splits, so go with what you like best.
+Reparto: {0}. Con {1} días es la forma más cómoda de que cada músculo trabaje al menos dos veces por semana. No es mejor por sí misma: a igualdad de series, los estudios ven casi lo mismo con un reparto que con otro.	Split: {0}. With {1} days, it's the easiest way to hit every muscle at least twice a week. It isn't better on its own: with equal sets, studies show similar results across splits.
+Repeticiones en reserva	Reps in reserve
+Repeticiones en total	Total reps
+Repeticiones medias y descansos de minuto y medio. Para la salud, lo que más cuenta es no dejarlo.	Moderate reps and 90-second rests. For health, what matters most is staying consistent.
+Repeticiones seguidas	Consecutive reps
+Repeticiones	Reps
+Repetir este entreno	Repeat this workout
+Repetir los primeros pasos	Replay quick start
+Repetir: {0}	Repeat: {0}
+Repite el peso hasta hacer {0} reps en todas las series	Keep the same weight until you hit {0} reps on every set
+Reps	Reps
+Rest Timer	Rest Timer
+Restaurados {0} entrenos y {1} rutinas	Restored {0} workouts and {1} routines
+Restaurar una copia	Restore a backup
+Restaurar	Restore
+Resumen	Summary
+Reto borrado	Goal deleted
+Retos y proyectos	Goals & projects
+Revisa el peso	Check your weight
+Revisa la altura, en centímetros	Check your height, in centimeters
+Revisa la edad	Check your age
+Revisa sobre todo lo marcado en naranja	Double-check anything highlighted in orange
+Ritmo al perder peso	Weight-loss pace
+Rodea los glúteos por donde más sobresalen: mírate de lado en un espejo.	Wrap around the fullest part of your glutes: check sideways in a mirror.
+Rodea los hombros por su parte más ancha, por encima del pecho.	Wrap around the widest part of your shoulders, above your chest.
+Rojo	Red
+Ronda {0} de {1}	Round {0} of {1}
+Rondas	Rounds
+Rutina borrada	Routine deleted
+Rutina guardada	Routine saved
+Rutina nueva	New routine
+Rutina vacía	Empty routine
+Rutinas, series, descansos y récords	Routines, sets, rest timers, and PRs
+Rutinas, series, músculos y récords	Routines, sets, muscles, and PRs
+Récord	PR
+Récords	PRs
+SELECT json FROM doc WHERE kind=?	SELECT json FROM doc WHERE kind=?
+SELECT kind, json FROM doc	SELECT kind, json FROM doc
+Sacar de la superserie	Remove from superset
+Sal (g)	Salt (g)
+Sal, como mucho	Salt, max
+Sal	Salt
+Salir sin guardar	Exit without saving
+Saltar y entrar	Skip and enter
+Saltar	Skip
+Saltos de peso y barra	Weight jumps & barbell
+Salud	Health
+Saludable	Healthy
+Sat	Sat
+Se borrará todo lo apuntado hoy, también las series hechas. No se puede deshacer.	Everything logged today will be deleted, including completed sets. This can't be undone.
+Se guardará una copia tras cada entreno	A backup will be saved after every workout
+Se hacen por turnos, y el descanso llega al acabar la ronda.	Alternate between them, and rest after finishing each round.
+Se perderán los cambios.	Your changes will be lost.
+Se puede cambiar en cualquier momento desde Ajustes.	You can change this anytime in Settings.
+Se quedan cortos por tiempo, días o equipo: {0}. Un día más o sesiones más largas lo arreglan.	Short on sets due to time, days, or equipment: {0}. An extra day or longer sessions will fix it.
+Secundario: cada serie cuenta media	Secondary: each set counts as half
+Seguir entreno	Resume workout
+Seguir	Continue
+Selfie	Selfie
+Semana del {0}	Week of {0}
+Semana y racha	Week & streak
+Sentado casi todo el día	Sitting most of the day
+Serie al fallo	Failure set
+Serie de descarga	Deload set
+Serie descendente	Drop set
+Serie hecha	Set done
+Serie normal	Normal set
+Serie quitada	Set removed
+Serie ya hecha	Set already done
+Serie	Set
+Series de calentamiento	Warm-up sets
+Series de este periodo: más rojo, más series. Las secundarias cuentan media. Toca un músculo para ver de dónde salen.	Sets in this period: darker red means more sets. Secondary muscles count as half. Tap a muscle to see where they come from.
+Series por músculo y semana	Sets per muscle per week
+Series por músculo	Sets per muscle
+Series por semana y en cuántos días se reparten. Cuando un músculo solo ayuda, la serie cuenta media.	Weekly sets and how many days they're spread across. When a muscle only assists, each set counts as half.
+Series por semana	Sets per week
+Series, frecuencia y peso	Sets, frequency, and weight
+Series	Sets
+Sexo, edad y altura, para poder calcularlo. Se quedan en este móvil.	Sex, age, and height to calculate this. They stay on this phone.
+Sexo, edad, altura y actividad	Sex, age, height, and activity
+Si a un ingrediente le falta un dato en su etiqueta, aquí sale de menos.	If an ingredient is missing a value on its label, this total will read low.
+Si empiezas otro, se pierde lo que has apuntado en «{0}».	If you start another, what you've logged in "{0}" will be lost.
+Si estás embarazada, tienes una enfermedad o has tenido problemas con la comida, habla con un profesional antes de seguir un plan.	If you're pregnant, have a medical condition, or have a history of disordered eating, talk to a professional before following a plan.
+Si hay brillos, inclina un poco el envase	If there's glare, tilt the package slightly
+Si prefieres medirlo apretando, hazlo siempre así: lo que cuenta es comparar.	If you prefer measuring flexed, always do it that way—consistency is what matters.
+Si tienes una báscula que la mide, apunta lo que diga.	If your scale measures it, log what it shows.
+Siendo menor de edad, aprende la técnica con alguien que sepa antes de subir pesos.	If you're under 18, learn proper form with someone experienced before adding weight.
+Sigue: {0}	Next: {0}
+Siguiente	Next
+Sin cambios	No changes
+Sin carpeta	No folder
+Sin contar	Not counted
+Sin cuenta, sin anuncios y sin internet: todo se queda en el móvil	No account, no ads, no internet: everything stays on your phone
+Sin cálculo de calorías	No calorie calculation
+Sin datos todavía	No data yet
+Sin discos	No plates
+Sin ejercicios	No exercises
+Sin equipo	No equipment
+Sin fecha	No date
+Sin grasa	Lean
+Sin hacer	Not done
+Sin historial	No history
+Sin material	No equipment
+Sin permiso de cámara no puedo leer la etiqueta	Can't scan the label without camera permission
+Sin permiso de cámara: elige una foto de la galería	No camera permission: pick a photo from the gallery
+Sin recordatorios	No reminders
+Sin ropa o siempre con la misma.	Undressed or always in the same clothes.
+Singer y otros, 2024, Front Sports Act Living: pequeña ventaja de descansar más de 60 segundos y nada claro a partir de 90.	Singer et al., 2024, Front Sports Act Living: slight benefit to resting over 60 seconds, with no clear gain past 90.
+Sirve para calcular cuánto comer y adaptar el entreno. Puedes dejar en blanco lo que no quieras decir. No sale de este móvil.	Used to calculate nutrition targets and tailor your workouts. Leave anything blank if you'd rather not share. Never leaves this phone.
+Sobre ti	About you
+Sobrepeso	Overweight
+Solo calorías	Calories only
+Solo cuenta lo de hoy: aún no hay más días.	Only counting today: no other days logged yet.
+Solo da la ración de {0} g: pasado a 100 g. Compruébalo	Only lists a {0} g serving: converted to 100 g. Double-check it
+Solo la barra	Barbell only
+Solo lo que no esté en tus entrenos: lo de los entrenos ya se cuenta.	Only activity outside your workouts—your workouts are already counted.
+Solo para mayores de 18	For ages 18+ only
+Solo repeticiones	Reps only
+Solo se guarda lo que está marcado.	Only checked sets are saved.
+Solo suma lo que viene en las etiquetas: si a un alimento le falta un dato, aquí sale de menos.	Only sums what's on the labels: if a food is missing a nutrient, this total will be lower.
+Solo una vez por semana: {0}. Funciona, aunque se suele recomendar repetir cada músculo dos veces.	Only once a week: {0}. It works, though hitting each muscle twice a week is usually recommended.
+Son estimaciones para orientarte, no un diagnóstico. Lo que cuenta es cómo cambian con el tiempo.	These are estimates to guide you, not a diagnosis. What matters is how they trend over time.
+Son medidas de hace más de dos meses: {0}.	These measurements are over two months old: {0}.
+Sonido al acabar el descanso	Sound when rest ends
+Subir peso automáticamente	Auto-increase weight
+Suena en los auriculares aunque el móvil esté en silencio, y baja la música un momento	Plays through headphones even on silent, and briefly ducks your music
+Superserie con…	Superset with…
+Superserie {0}	Superset {0}
+Suspensión	Suspension
+TERMINA SOLO	AUTO-FINISH
+Tabata 20/10	Tabata 20/10
+Tabla del American Council on Exercise.	American Council on Exercise chart.
+Tabla guardada	Spreadsheet saved
+Tablas CSV de Hevy, Strong o FitNotes	CSV files from Hevy, Strong, or FitNotes
+También trabaja	Also works
+Te falta 1 día	1 day to go
+Te faltan {0} días	{0} days to go
+Te faltan {0}	{0} to go
+Termina el primero y empezarás a ver tu progreso. También puedes apuntar entrenos pasados desde el calendario.	Finish your first workout to start seeing progress. You can also log past workouts from the calendar.
+Termina un entreno y vuelve.	Finish a workout and come back.
+Terminar igualmente	Finish anyway
+Terminar	Finish
+Tiempo por sesión	Session length
+Tiempo	Time
+Tiempos, serie hecha y cambiar de serie o de ejercicio. Para editar hay que desbloquear	Timers, check off sets, and switch sets or exercises. Unlock to edit
+Tienda, aula, muchos paseos	Retail, classroom, lots of walking
+Tienes {0} recordatorios	You have {0} reminders
+Tipo de serie	Set type
+Tirón A	Pull A
+Tirón B	Pull B
+Tirón	Pull
+Toca medirse	Time to measure
+Toca «Enviar el archivo» y mándatelo como quieras: Quick Share, cable, Drive, correo…	Tap "Send file" and transfer it however you like: Quick Share, cable, Drive, email…
+Todas las series hechas	All sets done
+Todas	All
+Todavía no hay escaneos comprobados	No verified scans yet
+Todavía no lo has hecho	You haven't done this yet
+Todavía no se puede saber	Not enough data yet
+Todo descansado.	Fully recovered.
+Todo el cuerpo cada día. Si faltas un día, no dejas nada sin entrenar	Full body every session. Miss a day and nothing gets skipped
+Todo el equipo	All equipment
+Todo en su sitio: {0}, {1} y {2}	Everything in place: {0}, {1}, and {2}
+Todo en un archivo que abres en el nuevo	Everything in one file you open on your new phone
+Todo está solo en este móvil. Si lo pierdes o borras la app, se pierde: guarda copias.	Everything is stored only on this phone. If you lose it or uninstall the app, your data is gone—keep backups.
+Todo está solo en este móvil.	Everything stays only on this phone.
+Todo listo	All set
+Todo lo del día	Everything from the day
+Todo	All
+Todos los días	Every day
+Todos los músculos	All muscles
+Tomado	Taken
+Torso A	Upper A
+Torso B	Upper B
+Torso C	Upper C
+Torso y pierna	Upper / Lower
+Torso	Upper
+Trabajo físico	Physical job
+Trabajo	Work
+Trae tus entrenos de Hevy, Strong o FitNotes: en Ajustes, «Importar de otra app»	Bring your workouts from Hevy, Strong, or FitNotes: Settings → "Import from another app"
+Trapecio	Traps
+Tríceps	Triceps
+Tu cintura debería medir menos de la mitad que tu altura: menos de {0} cm. Dice más de la salud que el peso, también si tienes mucho músculo.	Your waist should be less than half your height: under {0} cm. It tells you more about health than weight does, even if you carry a lot of muscle.
+Tu día, sin contar el entreno	Your day, outside of workouts
+Tu estado	Your status
+Tu foto aquí	Your photo here
+Tu marca de hoy	Today's best
+Tu mejor	Your best
+Tu máximo estimado a una repetición	Your estimated one-rep max
+Tu peso ya es bajo para tu altura: el recorte es pequeño a propósito.	Your weight is already low for your height, so the deficit is intentionally small.
+Tu peso ya está por debajo de lo saludable para tu altura, así que no te proponemos comer menos. Coméntalo con un profesional.	Your weight is already below the healthy range for your height, so we won't suggest eating less. Talk to a professional.
+Tu peso	Your weight
+Tu plan	Your plan
+Tu primer mes, o vuelves tras un descanso	Your first month, or returning after a break
+Tus datos solo están en este móvil. Elige una carpeta y, tras cada entreno, se guardará allí una copia por si lo pierdes o lo cambias.	Your data stays only on this phone. Pick a folder to auto-save a backup after every workout in case you lose or switch phones.
+Tus datos	Your data
+Tus entrenos	Your workouts
+Tus ingredientes y recetas, leyendo la etiqueta una sola vez	Your ingredients and recipes—scan each label just once
+Tus marcas, la técnica y el historial de cada uno	Your PRs, technique, and full history for each one
+Tus medidas	Your measurements
+Tus mejores marcas recientes	Your recent best lifts
+Tus recordatorios	Your reminders
+Técnica	Technique
+Un archivo con todo, también las fotos	One file with everything, including photos
+Un día la parte de arriba, otro la de abajo	Upper body one day, lower body the next
+Un momento…	Just a moment…
+Un paso en cada línea (opcional)	One step per line (optional)
+Un récord	A PR
+Una columna más en cada serie	One extra column on every set
+Una lista de pasos que vas tachando	A checklist of steps you cross off
+Una medida del cuerpo	A body measurement
+Una unidad (opcional)	One unit (optional)
+Unas preguntas y te monto la rutina	Answer a few questions and we'll build your routine
+Unas series al final de cada día. Apágalo si no quieres trabajarlos	A few sets at the end of each day. Turn off if you don't want to train them
+Unas {0} kcal al día	About {0} kcal per day
+Unida al girar el envase: comprueba todos los valores	Stitched as you turned the package: check all values
+Uno o dos músculos al día, con muchas series cada uno	One or two muscles a day, with lots of sets each
+Usa {0} y altura	Uses {0} and height
+Usar lo calculado: {0} kcal	Use calculated value: {0} kcal
+Vaciar	Clear
+Valores por 100 g o 100 ml	Values per 100 g or 100 ml
+Veces	Times
+Velocidad de los ejercicios	Exercise speed
+Velocidad	Speed
+Vengo de otra app	Coming from another app
+Veo la tabla pero no los números: gira el envase despacio	I see the label but not the numbers: turn the package slowly
+Ver a través	Ghost overlay
+Ver cómo avanzas	See your progress
+Ver cómo se usa	See how it works
+Ver de espaldas	Back view
+Ver de frente	Front view
+Ver ficha y técnica	View details & form
+Ver todos	View all
+Ver tu gasto real	See your true burn
+Ver {0}	View {0}
+Verde	Green
+Versión {0}	Version {0}
+Vibración al acabar el descanso	Vibrate when rest ends
+Vitamina D	Vitamin D
+Vitamina	Vitamin
+Vitaminas	Vitamins
+Volumen	Volume
+Volver a la receta	Back to recipe
+Volver al entreno	Back to workout
+Volver	Back
+Ya hay 10 añadidos. Quita alguno antes	Already 10 added. Remove one first
+Ya hay un entreno en marcha	A workout is already in progress
+Ya tengo una copia	I already have a backup
+Ya tienes unos objetivos puestos a mano: no se cambiarán.	You already have manual goals set—they won't be changed.
+Yellow	Yellow
+Zoom {0}x	Zoom {0}x
+[\\w-]+\\.jpg	[\\w-]+\\.jpg
+ab wheel	ab wheel
+app {0}  {1}  {2}  {3} ms\n{4}	app {0}  {1}  {2}  {3} ms\n{4}
+arnold press dumbbell	arnold press dumbbell
+autobús|autobuses	bus|buses
+avión de pasajeros vacío|aviones de pasajeros vacíos	empty passenger plane|empty passenger planes
+azúcares	sugars
+back extension hyperextension hiperextensiones	back extension hyperextension hiperextensiones
+bench press barbell press plano	bench press barbell press plano
+bench press dumbbell	bench press dumbbell
+bent over row barbell	bent over row barbell
+bicep curl barbell	bicep curl barbell
+bicep curl cable	bicep curl cable
+bicep curl dumbbell	bicep curl dumbbell
+body/{0}	body/{0}
+body/{0}-key.png	body/{0}-key.png
+bulgarian split squat	bulgarian split squat
+busca en {0}x{1}: {2} palabras, {3}	search in {0}x{1}: {2} words, {3}
+cable crunch	cable crunch
+cable fly crossover	cable fly crossover
+calf press leg press pantorrillas	calf press leg press pantorrillas
+chest dip	chest dip
+chest fly dumbbell	chest fly dumbbell
+chest fly machine butterfly pec deck	chest fly machine butterfly pec deck
+chest press machine	chest press machine
+chin up chinup	chin up chinup
+close grip bench press barbell	close grip bench press barbell
+coche pequeño|coches pequeños	small car|small cars
+concentration curl	concentration curl
+contrast:1.6:55:28,x2:2:0:0,soft:2:38:14,x3:3:0:0	contrast:1.6:55:28,x2:2:0:0,soft:2:38:14,x3:3:0:0
+cuello, abdomen	neck, abdomen
+cuello, cintura, cadera	neck, waist, hips
+cuello, cintura	neck, waist
+d MMM yy	d MMM yy
+d MMM	d MMM
+de entrenamiento	training
+de entreno	of training
+de más	over
+deadlift barbell convencional	deadlift barbell convencional
+dip assisted	dip assisted
+dose:{0}	dose:{0}
+dumbbell row one arm row	dumbbell row one arm row
+elefante|elefantes	elephant|elephants
+en esta serie	on this set
+esta semana	this week
+estudia, nitidez {0}	analyzing, sharpness {0}
+ez bar biceps curl	ez bar biceps curl
+face pull	face pull
+farmers walk	farmers walk
+figures/{0}-{1}{2}	figures/{0}-{1}{2}
+figures/{0}.jpg	figures/{0}.jpg
+foto {0}x{1}: letra {2} px	photo {0}x{1}: text {2} px
+foto {0}x{1}: sin tabla	photo {0}x{1}: no table
+front raise dumbbell	front raise dumbbell
+front squat barbell	front squat barbell
+gato|gatos	cat|cats
+glute bridge	glute bridge
+glute kickback	glute kickback
+goblet squat	goblet squat
+good morning barbell	good morning barbell
+gorila|gorilas	gorilla|gorilas
+guide/{0}	guide/{0}
+guide/{0}@0	guide/{0}@0
+hace una semana	a week ago
+hace {0} días	{0} days ago
+hace {0} semanas	{0} weeks ago
+hack squat machine	hack squat machine
+hammer curl dumbbell	hammer curl dumbbell
+hanging leg raise	hanging leg raise
+hip abduction machine	hip abduction machine
+hip adduction machine	hip adduction machine
+hip thrust barbell empuje de cadera	hip thrust barbell empuje de cadera
+hip thrust machine	hip thrust machine
+image/*	image/*
+incline bench press barbell	incline bench press barbell
+incline bench press dumbbell	incline bench press dumbbell
+incline curl dumbbell seated incline curl	incline curl dumbbell seated incline curl
+item+	item+
+jump rope	jump rope
+kcal basales	basal kcal
+kettlebell swing	kettlebell swing
+kind=? AND id=?	kind=? AND id=?
+lat pulldown cable jalon dorsal	lat pulldown cable jalon dorsal
+lateral raise cable	lateral raise cable
+lateral raise dumbbell	lateral raise dumbbell
+lateral raise machine	lateral raise machine
+lavadora|lavadoras	washing machine|washing machines
+leg extension machine	leg extension machine
+leg press	leg press
+lunge dumbbell estocadas	lunge dumbbell estocadas
+lying leg curl machine	lying leg curl machine
+mitad de series	half the sets
+miércoles	Wednesday
+overhead press barbell shoulder press barbell ohp	overhead press barbell shoulder press barbell ohp
+overhead triceps extension cable	overhead triceps extension cable
+paddle/{0}	paddle/{0}
+para corregirlas	to fix them
+perro labrador|perros labradores	Labrador dog|Labrador dogs
+photos/{0}	photos/{0}
+piano de cola|pianos de cola	grand piano|grand pianos
+pide foto grande	requesting large photo
+plan-{0}	plan-{0}
+preacher curl barbell	preacher curl barbell
+pull up assisted	pull up assisted
+pull up pullup	pull up pullup
+push up pushup lagartijas	push up pushup lagartijas
+ración	serving
+rear delt fly dumbbell reverse fly	rear delt fly dumbbell reverse fly
+rear delt reverse fly machine	rear delt reverse fly machine
+romanian deadlift barbell rdl	romanian deadlift barbell rdl
+romanian deadlift dumbbell rdl	romanian deadlift dumbbell rdl
+rowing machine	rowing machine
+russian twist	russian twist
+seated cable row seated row remo gironda	seated cable row seated row remo gironda
+seated calf raise pantorrillas	seated calf raise pantorrillas
+seated leg curl machine	seated leg curl machine
+seated row machine	seated row machine
+semana cumpliendo tu objetivo	week hitting your goal
+semanas seguidas cumpliendo tu objetivo	weeks in a row hitting your goal
+set+	set+
+shoulder press dumbbell overhead press dumbbell	shoulder press dumbbell overhead press dumbbell
+shoulder press machine	shoulder press machine
+shrug barbell	shrug barbell
+shrug dumbbell	shrug dumbbell
+sin tabla ({0} palabras)	no table ({0} words)
+skullcrusher barbell lying triceps extension rompecraneos	skullcrusher barbell lying triceps extension rompecraneos
+solo {0}	only {0}
+squat barbell back squat	squat barbell back squat
+stair machine climber	stair machine climber
+standing calf raise pantorrillas	standing calf raise pantorrillas
+stationary bike spinning	stationary bike spinning
+step{0}	step{0}
+straight arm pulldown	straight arm pulldown
+sumo deadlift barbell	sumo deadlift barbell
+sábado	Saturday
+t bar row	t bar row
+tabla, letra {0} px, {1}	table, text {0} px, {1}
+tab{0}	tab{0}
+text/*	text/*
+threads {0}: prepare/find/read/lines {1}	threads {0}: prepare/find/read/lines {1}
+threads {0}: {1}	threads {0}: {1}
+title,start_time,end_time,description,exercise_title,superset_id,exercise_notes,set_index,set_type,weight_kg,reps,distance_km,duration_seconds,rpe\n	title,start_time,end_time,description,exercise_title,superset_id,exercise_notes,set_index,set_type,weight_kg,reps,distance_km,duration_seconds,rpe\n
+triceps dip	triceps dip
+triceps extension dumbbell	triceps extension dumbbell
+triceps pushdown	triceps pushdown
+triceps rope pushdown	triceps rope pushdown
+turn{0}	turn{0}
+unidas {0} vistas: {1}	merged {0} views: {1}
+upright row barbell	upright row barbell
+verdict\t{0}\nname\t{1}\nnutrient\tread\tdoubtful\tfinal\n	verdict\t{0}\nname\t{1}\nnutrient\tread\tdoubtful\tfinal\n
+y {0} ejercicios más	and {0} more exercises
+y {0} más	and {0} more
+yogur, loncha, vaso…	yogurt, slice, glass…
+yyyy-MM-dd HH:mm:ss	yyyy-MM-dd HH:mm:ss
+zoom {0}	zoom {0}
+{0} anterior	Previous {0}
+{0} con comida apuntada, sin contar hoy.	{0} with food logged, not counting today.
+{0} de proteína	{0} protein
+{0} de {1} kcal	{0} of {1} kcal
+{0} de {1} series	{0} of {1} sets
+{0} de {1} tomas en los últimos 30 días	{0} of {1} doses in the last 30 days
+{0} de {1}	{0} of {1}
+{0} ejercicios reconocidos	{0} exercises matched
+{0} ejercicios · {1} series · {2} min aprox.	{0} exercises · {1} sets · ~{2} min
+{0} en marcha o conseguidos	{0} active or completed
+{0} en {1}	{0} on {1}
+{0} entrenos	{0} workouts
+{0} g al día	{0} g per day
+{0} h {1} min	{0} h {1} min
+{0} kcal al día	{0} kcal per day
+{0} kcal	{0} kcal
+{0} km	{0} km
+{0} menos que el mes anterior	{0} less than last month
+{0} menos que la última vez	{0} less than last time
+{0} min aprox.	~{0} min
+{0} min	{0} min
+{0} minutos suaves, dentro del tiempo de la sesión	{0} easy minutes, within your session time
+{0} ms  {1}\n	{0} ms  {1}\n
+{0} más que el mes anterior	{0} more than last month
+{0} photos, {1} failed, {2} ms	{0} photos, {1} failed, {2} ms
+{0} reps	{0} reps
+{0} resultados	{0} results
+{0} récords batidos	{0} PRs broken
+{0} récords nuevos	{0} new PRs
+{0} semanas de racha	{0}-week streak
+{0} series	{0} sets
+{0} siguiente	Next {0}
+{0} veces	{0} times
+{0} {1} de {2}	{0} {1} of {2}
+{0} · {1} · {2} de {3} min	{0} · {1} · {2} of {3} min
+{0} · {1}\n{2} · {3} · {4} series\n	{0} · {1}\n{2} · {3} · {4} sets\n
+{0}, en movimiento	{0}, animated
+{0}-{1} reps	{0}-{1} reps
+{0}.jpg	{0}.jpg
+{0}: borrado	{0}: deleted
+{0}: quitado	{0}: removed
+{0}: vaciado	{0}: cleared
+{0}: {1} kcal	{0}: {1} kcal
+{0}{1} {2} desde la vez anterior	{0}{1} {2} since last time
+¡Conseguido!	Achieved!
+¡Objetivo cumplido!	Goal reached!
+¡Reto conseguido!	Goal completed!
+¡Récord! {0}: {1}	New PR! {0}: {1}
+¡Todos conseguidos! Toca para ponerte otro.	All completed! Tap to set another.
+¿Borrar este entreno?	Delete this workout?
+¿Borrar «{0}» y sus rutinas?	Delete "{0}" and its routines?
+¿Cancelar el entreno?	Cancel workout?
+¿Comes lo mismo que ayer? En los tres puntos, «Repetir».	Eating the same as yesterday? Tap the three dots, then "Repeat".
+¿Cuánto te conviene comer? Se calcula con tu edad, altura, peso y objetivo.	How much should you eat? Calculated from your age, height, weight, and goal.
+¿Cómo ha ido?	How did it go?
+¿Para cuántas da?	How many servings?
+¿Para qué la quieres?	What's it for?
+¿Por dónde empiezas?	Where do you want to start?
+¿Restaurar esta copia?	Restore this backup?
+¿Salir sin guardar?	Exit without saving?
+Ábrelo para terminar	Open it to finish
+Índice de masa corporal	Body mass index
+Última vez {0}	Last time {0}
+Últimas veces y récords	Recent sessions & PRs
+Último encargo: {0}\n{1}\n\nEsperando encargos del PC	Last task: {0}\n{1}\n\nWaiting for PC tasks
+Último entreno	Last workout
+Últimos entrenos	Recent workouts
+Últimos récords	Recent PRs
+Úsala siempre igual y mira la tendencia: el número exacto falla bastante.	Always use it the same way and watch the trend: the exact number can be quite far off.
+✎ Había errores y ya los he corregido	✎ There were errors and I fixed them
+✔ Todo está bien	✔ Everything looks right
+✖ Descartar (no es válida)	✖ Discard (not valid)
+Contraseña de las copias	Backup password
+Contraseña incorrecta	Wrong password
+Contraseña	Password
+Esta copia tiene contraseña	This backup has a password
+Hecho. Si la olvidas, las copias no se pueden abrir	Done. If you forget it, the backups can't be opened
+Idioma	Language
+Las copias van sin contraseña	Backups have no password
+Lleva todo: entrenos, rutinas, ingredientes, recetas, comidas, medidas, retos, ajustes y fotos. Sin contraseña de las copias no va cifrado: envíalo solo a sitios tuyos.	It carries everything: workouts, routines, ingredients, recipes, meals, measurements, goals, settings and photos. Without a backup password it isn't encrypted: only send it to places of your own.
+Puesta: las copias van cifradas	On: backups are encrypted
+Sin contraseña: quien tenga el archivo lo puede leer	No password: anyone with the file can read it
+Vacía: sin contraseña	Empty: no password
+antes {0}	was {0}
++{0} marcas	+{0} PRs
+Como levantar un gato	Like lifting a cat
+Como levantar {0} gatos	Like lifting {0} cats
+Como levantar un perro labrador	Like lifting a Labrador
+Como levantar {0} perros labradores	Like lifting {0} Labradors
+Como levantar una lavadora	Like lifting a washing machine
+Como levantar {0} lavadoras	Like lifting {0} washing machines
+Como levantar un gorila	Like lifting a gorilla
+Como levantar {0} gorilas	Like lifting {0} gorillas
+Como levantar un piano de cola	Like lifting a grand piano
+Como levantar {0} pianos de cola	Like lifting {0} grand pianos
+Como levantar un coche pequeño	Like lifting a small car
+Como levantar {0} coches pequeños	Like lifting {0} small cars
+Como levantar un elefante	Like lifting an elephant
+Como levantar {0} elefantes	Like lifting {0} elephants
+Como levantar un autobús	Like lifting a bus
+Como levantar {0} autobuses	Like lifting {0} buses
+Como levantar un avión de pasajeros vacío	Like lifting an empty airliner
+Como levantar {0} aviones de pasajeros vacíos	Like lifting {0} empty airliners
+Subir	Move up
+Bajar	Move down
+Peso ya hecha	Cooked weight
+Solo tuyo	Yours only
+Sigue	Next
+Te toca	Up next
+Series por músculo: lo que se busca son unas {0} por semana para {1}, dentro del tiempo que tienes.	Sets per muscle: aiming for about {0} per week at {1} level, within the time you have.
+quedan	left
+día	day
+entreno	workout
+ingrediente	ingredient
+receta	recipe
+semana	week
+en pausa	paused
+Entreno en pausa	Workout paused
+Marca una serie para seguir	Tick a set to go on
+{0} · en pausa	{0} · paused
+Entreno cancelado	Workout cancelled
+Deshacer	Undo
+te has pasado	over the limit
+conseguido	reached
+Azúcares: máximo {0} g	Sugars: at most {0} g
+Fibra: al menos {0} g	Fiber: at least {0} g
+Sal: máximo {0} g	Salt: at most {0} g
+Fibra {0} de {1} g	Fiber {0} of {1} g
+Azúcares {0} de {1} g	Sugars {0} of {1} g
+Sal {0} de {1} g	Salt {0} of {1} g
+A hoy	To today
+A mañana	To tomorrow
+{0}: a {1}	{0}: to {1}
+Copiar todo {0}	Copy all of {0}
+Copiar el día	Copy the day
+Copiado a {0}	Copied to {0}
+Pasar a otra comida	Move to another meal
+A este ritmo, subirías unos {0} por semana.	At this pace, you would gain about {0} a week.
+A este ritmo, bajarías unos {0} por semana.	At this pace, you would lose about {0} a week.
+No se ha podido preparar la imagen	The picture could not be made
+Este entreno ya no está.	This workout is no longer here.
+Copia guardada en {0}	Backup saved in {0}
+Última copia automática: {0}	Last automatic backup: {0}
+La última copia automática falló	The last automatic backup failed
+Ver	View
+Copiar todo el {0}	Copy all of {0}
+Copiar todo lo de {0}	Copy all of {0}
+ · en pausa	 · paused
+ · conseguido	 · reached
+ · te has pasado	 · over the limit
+Repítela	Repeat it
+No coinciden.	They don't match.
+Las copias que ya tienes siguen con la contraseña que tenían. Si la olvidas, no hay forma de abrirlas.	The copies you already have keep the password they had. If you forget it, there is no way to open them.
+Ver detalle	See details
+Compartir como texto	Share as text
+225 lb en press de banca	225 lb bench press
+descanso	rest
+hoy	today
+ayer	yesterday
+TIEMPO	TIME
+SERIE	SET
+ANTERIOR	PREVIOUS
+ejercicio	exercise
+entrenos	workouts
+pasos	steps
+cintura	waist
+ (superserie {0})	 (superset {0})
+1 día	1 day
+12 meses	12 months
+{0} días	{0} days
+Todos	All
+Frecuentes	Frequent
+Fijar en frecuentes	Pin to frequent
+Quitar de frecuentes	Remove from frequent
+sale arriba al apuntar una comida	shows at the top when you log a meal
+Copiar la última vez	Copy last time
+Copiado de la última vez	Copied from last time
+Unir con otro ejercicio	Merge with another exercise
+si es el mismo con otro nombre	if it is the same one with another name
+¿Unir con {0}?	Merge with {0}?
+Todo lo que hiciste con {0} pasa a {1}: entrenos, rutinas, récords y metas. Después {2} se borra. No se puede deshacer.	Everything you did with {0} moves to {1}: workouts, routines, records and goals. Then {2} is deleted. This can't be undone.
+Unir	Merge
+Unido a {0}	Merged into {0}
+Aviso 10 s antes	Heads-up 10 s before
+Un pitido corto antes de que acabe el descanso	A short beep before the rest ends
+CSV para una hoja de cálculo: entrenos, comidas o medidas	CSV for a spreadsheet: workouts, meals or measurements
+como Hevy y Strong: se puede importar	like Hevy and Strong: can be imported
+cada alimento con su día y su comida	each food with its day and meal
+tu peso y tus medidas, un día por fila	your weight and measurements, one day per row
+Entrenos	Workouts
+Comidas	Meals
+Medidas	Measurements
+Proteína {0} · Hidratos {1} · Grasas {2}	Protein {0} · Carbs {1} · Fat {2}
+lunes	Monday
+martes	Tuesday
+jueves	Thursday
+viernes	Friday
+domingo	Sunday
+Solo se puede unir con uno que se apunte igual	It can only be merged with one logged the same way
+‹‹ Ejercicio	‹‹ Exercise
+‹ Serie	‹ Set
+Serie ›	Set ›
+Ejercicio ››	Exercise ››
+Ejercicio anterior	Previous exercise
+Serie anterior	Previous set
+Serie siguiente	Next set
+Ejercicio siguiente	Next exercise
+Quitar 15 segundos	Remove 15 seconds
+Añadir 15 segundos	Add 15 seconds
+Serie hecha o saltar el descanso	Set done or skip the rest
+A {0}	To {0}
+{0} y {1}	{0} and {1}
+arrastrando	by dragging
+METROS	METRES
+nuevo	new
+igual	same
+10 a 20	10 to 20
+IMC	BMI
+Abdomen: máximo al final, con el tronco encogido.	Abs: peak at the end, with the torso curled.
+Abdomen: máximo arriba, con las piernas en horizontal.	Abs: peak at the top, with the legs level.
+Aductores: máximo a mitad del cierre.	Adductors: peak halfway through closing.
+Antebrazo: máximo en la segunda mitad.	Forearm: peak in the second half.
+Bíceps y antebrazo: máximo desde que el antebrazo está horizontal.	Biceps and forearm: peak from the point the forearm is level.
+Bíceps: alto casi todo el recorrido, máximo a la mitad.	Biceps: high almost all the way, peak at the middle.
+Bíceps: máximo a media bajada. Dorsal: algo más abajo.	Biceps: peak halfway down. Lats: a little lower.
+Bíceps: máximo a media subida. Dorsal: algo más arriba.	Biceps: peak halfway up. Lats: a little higher.
+Bíceps: máximo desde que el antebrazo está horizontal.	Biceps: peak from the point the forearm is level.
+Bíceps: máximo en la primera parte de la subida.	Biceps: peak in the first part of the lift.
+Cuádriceps y glúteo de la pierna de delante: máximo abajo, al empezar a subir.	Quads and glutes of the front leg: peak at the bottom, as you start to rise.
+Cuádriceps y glúteo de la pierna que sube: máximo al empezar a subir.	Quads and glutes of the stepping leg: peak as you start to rise.
+Cuádriceps y glúteo: máximo abajo, al empezar a empujar.	Quads and glutes: peak at the bottom, as you start to push.
+Cuádriceps, lumbar y aductores: máximo al despegar. Glúteo: hacia la rodilla.	Quads, lower back and adductors: peak off the floor. Glutes: near the knee.
+Cuádriceps: máximo abajo, al empezar a subir.	Quads: peak at the bottom, as you start to rise.
+Cuádriceps: máximo abajo, al empezar a subir. Glúteo: a media subida.	Quads: peak at the bottom, as you start to rise. Glutes: halfway up.
+Cuádriceps: máximo con la pierna casi estirada.	Quads: peak with the leg almost straight.
+Dorsal: máximo con la barra entre la frente y la barbilla.	Lats: peak with the bar between forehead and chin.
+Dorsal: máximo hacia la mitad del recorrido.	Lats: peak around the middle of the movement.
+Espalda: máximo al final, con el agarre en el abdomen.	Back: peak at the end, with the handle at the belly.
+Espalda: máximo al final, con la barra en el abdomen.	Back: peak at the end, with the bar at the belly.
+Espalda: máximo al final, con los codos atrás.	Back: peak at the end, with the elbows back.
+Espalda: máximo arriba, con el pecho en la barra.	Back: peak at the top, with the chest at the bar.
+Espalda: máximo arriba, con la mancuerna junto a la cadera.	Back: peak at the top, with the dumbbell by the hip.
+Gemelos: máximo arriba, de puntillas.	Calves: peak at the top, on tiptoe.
+Glúteo medio: máximo al abrir las piernas.	Glute medius: peak as the legs open.
+Glúteo: alto en toda la subida. La carga es mayor en la primera parte.	Glutes: high all the way up. The load is greatest in the first part.
+Glúteo: máximo con la pierna atrás.	Glutes: peak with the leg back.
+Glúteo: máximo en la parte alta.	Glutes: peak near the top.
+Hombro posterior: máximo al final, con las manos junto a la cara.	Rear delts: peak at the end, with the hands by the face.
+Hombro posterior: máximo arriba, con los brazos abiertos.	Rear delts: peak at the top, with the arms open.
+Hombro posterior: máximo en la segunda mitad.	Rear delts: peak in the second half.
+Hombro: máximo abajo, al empezar a subir. Tríceps: a media subida.	Shoulders: peak at the bottom, as you start to press. Triceps: halfway up.
+Hombro: máximo con los brazos en horizontal.	Shoulders: peak with the arms level.
+Hombro: máximo cuando la barra pasa por la cara. Tríceps: más arriba.	Shoulders: peak as the bar passes the face. Triceps: higher up.
+Hombro: máximo en la primera parte de la subida. Tríceps: a media subida.	Shoulders: peak in the first part of the press. Triceps: halfway up.
+Hombro: máximo en la primera parte. Tríceps: más arriba.	Shoulders: peak in the first part. Triceps: higher up.
+Hombro: máximo hacia la mitad, antes que con mancuernas.	Shoulders: peak around the middle, earlier than with dumbbells.
+Isquios y glúteo: máximo abajo, al empezar a subir.	Hamstrings and glutes: peak at the bottom, as you start to rise.
+Isquios: máximo en la segunda mitad.	Hamstrings: peak in the second half.
+Lumbar y cuádriceps: máximo al despegar. Glúteo e isquios: con la barra hacia la rodilla.	Lower back and quads: peak off the floor. Glutes and hamstrings: with the bar near the knee.
+Lumbar, glúteo e isquios: máximo con el tronco cerca de la horizontal.	Lower back, glutes and hamstrings: peak with the torso near level.
+Pecho y hombro: máximo abajo, al empezar a subir.	Chest and shoulders: peak at the bottom, as you start to press.
+Pecho y hombro: máximo abajo, al empezar a subir. Tríceps: a media altura.	Chest and shoulders: peak at the bottom, as you start to press. Triceps: halfway up.
+Pecho y tríceps: máximo abajo, al empezar a subir.	Chest and triceps: peak at the bottom, as you start to press.
+Pecho: máximo a mitad del cierre.	Chest: peak halfway through closing.
+Pecho: máximo abajo, al empezar a subir.	Chest: peak at the bottom, as you start to press.
+Pecho: máximo abajo, al empezar a subir. Tríceps: a media altura.	Chest: peak at the bottom, as you start to press. Triceps: halfway up.
+Pecho: máximo abajo, con los brazos abiertos.	Chest: peak at the bottom, with the arms open.
+Pecho: máximo al empezar a empujar. Tríceps: más adelante.	Chest: peak as you start to push. Triceps: further on.
+Pecho: máximo con la barra en el pecho y al empezar a subir. Tríceps: a media altura.	Chest: peak with the bar on the chest and as you start to press. Triceps: halfway up.
+Pecho: máximo en la segunda mitad del cierre.	Chest: peak in the second half of closing.
+Sóleo: máximo arriba, de puntillas.	Soleus: peak at the top, on tiptoe.
+Trapecio: máximo arriba.	Traps: peak at the top.
+Tríceps: máximo a media altura. Pecho: abajo.	Triceps: peak halfway up. Chest: at the bottom.
+Tríceps: máximo a mitad de la extensión.	Triceps: peak halfway through the extension.
+Tríceps: máximo con el antebrazo horizontal, cerca de la cabeza.	Triceps: peak with the forearm level, near the head.
+Tríceps: máximo en la primera mitad de la extensión.	Triceps: peak in the first half of the extension.
+Tríceps: máximo en la segunda mitad de la extensión.	Triceps: peak in the second half of the extension.
+Aún no hay nada que exportar	Nothing to export yet
+avocado-entrenos.csv	avocado-workouts.csv
+avocado-comidas.csv	avocado-meals.csv
+avocado-medidas.csv	avocado-measurements.csv
+Fijado	Pinned
+Gratis y sin conexión: la app no tiene permiso para usar internet, así que tus datos no pueden salir del móvil si tú no los compartes.	Free and offline: the app has no permission to use the internet, so your data can't leave your phone unless you share it.
+Cualquiera puede usarla, copiarla, cambiarla y compartirla gratis, pero no venderla ni ganar dinero con ella (licencia PolyForm Noncommercial 1.0.0). Lleva piezas de otros con su propia licencia: el lector de texto ML Kit de Google, ONNX Runtime (MIT) y los modelos de PaddleOCR (Apache 2.0).	Anyone may use, copy, change and share it for free, but not sell it or make money with it (PolyForm Noncommercial 1.0.0 licence). It includes parts by others under their own licences: Google's ML Kit text reader, ONNX Runtime (MIT) and the PaddleOCR models (Apache 2.0).
+Números en el dibujo	Numbers on the drawing
+Biblioteca	Library
++1 marca más	+1 more PR

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/exercise" style="@style/LockTitle" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/place" style="@style/LockText" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:gravity="end" android:orientation="vertical">
+            <Chronometer android:id="@+id/clock" style="@style/LockTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="24sp"/>
+            <TextView android:id="@+id/what" style="@style/LockText" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+        <TextView android:id="@+id/less" style="@style/LockButton" android:layout_width="0dp" android:layout_weight="1" android:text="−15 s" android:contentDescription="Quitar 15 segundos"/>
+        <TextView android:id="@+id/done" style="@style/LockButton" android:layout_width="0dp" android:layout_weight="2" android:background="@drawable/lock_main_green" android:textColor="#0F2108" android:text="Hecha" android:contentDescription="Serie hecha o saltar el descanso"/>
+        <TextView android:id="@+id/more" style="@style/LockButton" android:layout_width="0dp" android:layout_weight="1" android:text="+15 s" android:contentDescription="Añadir 15 segundos"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:orientation="horizontal">
+        <TextView android:id="@+id/item_back" style="@style/LockButton" android:layout_width="0dp" android:layout_weight="1" android:text="‹‹ Ejercicio" android:contentDescription="Ejercicio anterior"/>
+        <TextView android:id="@+id/set_back" style="@style/LockButton" android:layout_width="0dp" android:layout_weight="1" android:text="‹ Serie" android:contentDescription="Serie anterior"/>
+        <TextView android:id="@+id/set_next" style="@style/LockButton" android:layout_width="0dp" android:layout_weight="1" android:text="Serie ›" android:contentDescription="Serie siguiente"/>
+        <TextView android:id="@+id/item_next" style="@style/LockButton" android:layout_width="0dp" android:layout_weight="1" android:text="Ejercicio ››" android:contentDescription="Ejercicio siguiente"/>
+    </LinearLayout>
+</LinearLayout>

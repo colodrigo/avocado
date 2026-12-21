@@ -1,0 +1,367 @@
+# = id | title | level | goal | place | explanation
+# - day
+# exercise sets x reps [rRest] [sSuperset]
+
+= full-new | First Steps: Full Body | Beginner | Build muscle | Gym | Three days a week with machines and easy-to-learn exercises. Take a rest day between sessions.
+- Day A
+leg-press 3x10-12 r120
+chest-press 3x10-12 r120
+lat-pulldown 3x10-12 r120
+leg-curl-seated 2x12-15 r90
+lateral-db 2x12-15 r60
+plank 3x30s r60
+- Day B
+goblet 3x10-12 r120
+ohp-machine 3x10-12 r120
+row-machine 3x10-12 r120
+leg-extension 2x12-15 r90
+curl-db 2x12-15 r60
+pushdown-rope 2x12-15 r60
+- Day C
+rdl-db 3x10-12 r120
+bench-db 3x10-12 r120
+row-cable 3x10-12 r120
+lunge-db 2x10-12 r90
+calf-standing 2x12-15 r60
+dead-bug 3x10 r60
+
+= full-strength | Basic Strength 5×5 | Beginner | Build strength | Gym | A few heavy barbell lifts. Alternate Day A and Day B, three times a week, and add weight each time you complete all sets.
+- Day A
+squat 5x5 r180
+bench 5x5 r180
+row-barbell 5x5 r180
+- Day B
+squat 5x5 r180
+ohp 5x5 r180
+deadlift 1x5 r240
+chinup 3x6-10 r120
+
+= full-mid | 3-Day Full Body | Intermediate | Build muscle | Gym | Hit every muscle three times a week with different exercises each day.
+- Day A
+squat 4x6-8 r180
+bench 4x6-8 r180
+row-cable 3x8-12 r120
+leg-curl-lying 3x10-12 r90
+lateral-cable 3x12-15 r60
+curl-ez 3x10-12 r60
+- Day B
+deadlift 3x5 r240
+ohp-db 4x8-10 r120
+lat-pulldown 4x8-12 r120
+leg-extension 3x12-15 r90
+fly-cable 3x12-15 r60
+pushdown-rope 3x10-12 r60
+- Day C
+leg-press 4x10-12 r150
+bench-incline-db 4x8-10 r120
+row-db 3x8-12 r120
+hip-thrust 3x8-12 r120
+rear-fly-machine 3x12-15 r60
+crunch-cable 3x12-15 r60
+
+= upper-lower | 4-Day Upper / Lower | Intermediate | Build muscle | Gym | Two upper-body days and two lower-body days. The most balanced split for training four days a week.
+- Upper A
+bench 4x6-8 r180
+row-barbell 4x6-10 r150
+ohp-db 3x8-12 r120
+lat-pulldown 3x8-12 r120
+curl-ez 3x10-12 r60 s1
+pushdown 3x10-12 r60 s1
+- Lower A
+squat 4x6-8 r180
+rdl 3x8-10 r150
+leg-press 3x10-12 r120
+leg-curl-lying 3x10-12 r90
+calf-standing 4x10-15 r60
+leg-raise-hang 3x10-15 r60
+- Upper B
+bench-incline-db 4x8-10 r120
+pullup 4x6-10 r150
+row-cable 3x10-12 r120
+lateral-db 4x12-15 r60
+curl-hammer 3x10-12 r60 s1
+overhead-cable 3x10-12 r60 s1
+- Lower B
+deadlift 3x5 r240
+bulgarian 3x8-12 r120
+leg-extension 3x12-15 r90
+leg-curl-seated 3x10-15 r90
+calf-seated 4x12-15 r60
+plank 3x45s r60
+
+= ppl-3 | Push, Pull, Legs | Intermediate | Build muscle | Gym | The classic 3-day split. If you can train six days, run it twice a week.
+- Push
+bench 4x6-8 r180
+ohp-db 3x8-12 r120
+bench-incline-db 3x8-12 r120
+lateral-cable 4x12-15 r60
+fly-cable 3x12-15 r60
+pushdown-rope 3x10-12 r60
+overhead-cable 2x12-15 r60
+- Pull
+deadlift 3x5 r240
+lat-pulldown 4x8-12 r120
+row-cable 4x8-12 r120
+face-pull 3x12-15 r60
+curl-ez 3x8-12 r60
+curl-hammer 3x10-12 r60
+shrug-db 3x10-15 r60
+- Legs
+squat 4x6-8 r180
+leg-press 3x10-12 r120
+rdl 3x8-10 r150
+leg-extension 3x12-15 r90
+leg-curl-seated 3x10-15 r90
+calf-standing 4x10-15 r60
+
+= ppl-6 | 6-Day Push, Pull, Legs | Advanced | Build muscle | Gym | Every muscle twice a week—one heavy day and one higher-rep day.
+- Heavy Push
+bench 4x5-7 r180
+ohp 3x6-8 r180
+dips-chest 3x8-12 r120
+lateral-db 4x12-15 r60
+skullcrusher 3x8-12 r90
+- Heavy Pull
+pullup 4x5-8 r180
+row-barbell 4x6-8 r150
+row-chest-db 3x8-12 r120
+rear-fly-machine 4x12-15 r60
+curl-bb 3x8-10 r90
+- Heavy Legs
+squat 4x5-7 r240
+rdl 4x6-8 r180
+leg-press 3x10-12 r120
+leg-curl-lying 3x8-12 r90
+calf-standing 4x8-12 r60
+- Light Push
+bench-incline-db 4x8-12 r120
+ohp-machine 3x10-12 r120
+fly-cable 3x12-15 r60
+lateral-cable 4x15-20 r60
+overhead-cable 3x12-15 r60
+- Light Pull
+lat-pulldown-close 4x10-12 r120
+row-cable 4x10-12 r120
+pullover-cable 3x12-15 r60
+face-pull 4x15-20 r60
+curl-incline 3x10-12 r60
+curl-hammer 3x10-12 r60
+- Light Legs
+squat-hack 4x10-12 r150
+hip-thrust 4x8-12 r120
+leg-extension 4x12-15 r60
+leg-curl-seated 4x12-15 r60
+calf-seated 4x12-20 r60
+
+= strength-4 | 4-Day Strength | Advanced | Build strength | Gym | One main lift each day followed by accessory exercises that support it.
+- Squat
+squat 5x3-5 r240
+leg-press 3x8-10 r150
+leg-curl-lying 3x8-12 r90
+ab-wheel 3x8-12 r60
+- Bench Press
+bench 5x3-5 r240
+bench-incline-db 3x8-10 r120
+row-chest-db 4x8-10 r120
+pushdown 3x10-12 r60
+- Deadlift
+deadlift 4x3-5 r300
+squat-front 3x5-6 r180
+back-extension 3x10-12 r90
+leg-raise-hang 3x10-15 r60
+- Overhead Press
+ohp 5x3-5 r210
+bench-close 3x6-8 r150
+pullup 4x6-10 r150
+face-pull 3x15 r60
+
+= glutes | Glutes & Legs | Intermediate | Build muscle | Gym | Three days with extra glute work, plus an upper-body day to stay balanced.
+- Heavy Glutes
+hip-thrust 4x6-10 r180
+rdl 4x8-10 r150
+bulgarian 3x8-12 r120
+abduction-machine 3x15-20 r60
+kickback-cable 3x12-15 r60
+- Upper
+lat-pulldown 3x8-12 r120
+ohp-db 3x8-12 r120
+row-cable 3x10-12 r120
+chest-press 3x10-12 r120
+lateral-db 3x12-15 r60
+- Full Legs
+squat 4x8-10 r150
+hip-thrust-machine 3x10-15 r120
+leg-curl-seated 3x10-15 r90
+lunge-walk 3x10-12 r90
+adduction-machine 3x12-15 r60
+calf-standing 3x12-15 r60
+
+= arms | Arms & Shoulders | Intermediate | Build muscle | Gym | An extra day for arms and shoulders using short supersets.
+- Arms & Shoulders
+curl-ez 4x8-12 r75 s1
+skullcrusher 4x8-12 r75 s1
+curl-incline 3x10-12 r75 s2
+overhead-cable 3x10-12 r75 s2
+lateral-cable 4x12-15 r60
+rear-fly-db 3x12-15 r60
+curl-reverse 3x12-15 r60
+
+= db-full | Dumbbells Only: Full Body | Beginner | Build muscle | Dumbbells | Three days with a pair of dumbbells and a bench if you have one.
+- Day A
+goblet 4x10-12 r90
+bench-db 4x8-12 r120
+row-db 4x8-12 r90
+lateral-db 3x12-15 r60
+curl-db 3x10-12 r60
+- Day B
+rdl-db 4x8-12 r120
+ohp-db 4x8-12 r120
+row-chest-db 3x10-12 r90
+lunge-db 3x10-12 r90
+overhead-db 3x10-12 r60
+- Day C
+bulgarian 4x8-12 r120
+bench-incline-db 4x8-12 r120
+rear-fly-db 3x12-15 r60
+curl-hammer 3x10-12 r60 s1
+kickback 3x12-15 r60 s1
+calf-db 3x15-20 r60
+
+= db-ul | Dumbbells Only: Upper / Lower | Intermediate | Build muscle | Dumbbells | Four days at home with dumbbells.
+- Upper A
+bench-db 4x8-10 r120
+row-db 4x8-12 r90
+ohp-db 3x8-12 r120
+lateral-db 3x12-15 r60
+curl-db 3x10-12 r60 s1
+overhead-db 3x10-12 r60 s1
+- Lower A
+bulgarian 4x8-12 r120
+rdl-db 4x8-12 r120
+goblet 3x12-15 r90
+calf-db 4x15-20 r60
+- Upper B
+bench-incline-db 4x8-12 r120
+row-chest-db 4x10-12 r90
+arnold 3x8-12 r120
+rear-fly-db 3x12-15 r60
+curl-hammer 3x10-12 r60 s1
+skullcrusher-db 3x10-12 r60 s1
+- Lower B
+lunge-walk 4x10-12 r90
+rdl-one 3x10-12 r90
+step-up 3x10-12 r90
+plank 3x45s r60
+
+= home-new | At Home, No Equipment | Beginner | Stay fit | At home | Three days using just your bodyweight. All you need is a sturdy chair.
+- Day A
+squat-air 3x15-20 r60
+pushup-incline 3x8-12 r60
+glute-bridge 3x15-20 r60
+superman 3x12-15 r45
+plank 3x30s r45
+- Day B
+lunge-air 3x10-12 r60
+pushup-knees 3x8-12 r60
+dips-bench 3x8-12 r60
+bird-dog 3x10 r45
+plank-side 2x25s r45
+- Day C
+bulgarian-air 3x8-12 r60
+pushup 3x6-12 r75
+glute-bridge-one 3x10-12 r60
+dead-bug 3x10 r45
+mountain-climber 3x30s r45
+
+= calisthenics | Bodyweight: Calisthenics | Intermediate | Build strength | At home | You'll need a pull-up bar and parallel bars.
+- Push
+dips-triceps 4x6-12 r120
+pushup-decline 4x10-15 r90
+pike-pushup 3x6-10 r90
+pushup-diamond 3x8-15 r75
+hollow 3x30s r60
+- Pull
+pullup 5x4-8 r150
+chinup 3x6-10 r120
+row-inverted 4x8-15 r90
+leg-raise-hang 4x8-15 r60
+straight-arm-hang 3x30s r60
+- Legs
+squat-pistol 4x5-8 r120
+bulgarian-air 4x12-15 r90
+nordic 3x4-8 r120
+squat-jump 3x12-15 r75
+calf-air 4x15-25 r45
+
+= travel | Travel: Hotel Room | Beginner | Stay fit | Travel | Twenty minutes with no equipment and no noise.
+- Quick
+squat-air 3x20 r30
+pushup 3x8-15 r30
+lunge-air 3x12 r30
+glute-bridge 3x20 r30
+plank 3x40s r30
+
+= band | Bands Only | Beginner | Stay fit | Bands | Two days with a set of resistance bands.
+- Day A
+squat-band 4x12-15 r60
+row-band 4x12-15 r60
+pushup 3x8-15 r60
+curl-band 3x12-15 r45
+abduction-band 3x15-20 r45
+- Day B
+glute-bridge 4x15-20 r60
+pullup-band 4x5-10 r90
+band-pull-apart 4x15-20 r45
+clamshell 3x15-20 r45
+dead-bug 3x10 r45
+
+= trx | Suspension Trainer | Intermediate | Stay fit | Suspension | Full body with a TRX or similar trainer.
+- Full Body
+squat-trx 4x12-15 r60
+row-trx 4x10-15 r60
+triceps-trx 3x10-15 r60
+curl-trx 3x10-15 r60
+leg-curl-trx 3x10-15 r60
+plank 3x40s r45
+
+= kettlebell | Kettlebell Only | Intermediate | Stay fit | Kettlebell | Two days with a single kettlebell.
+- Day A
+swing 5x15 r60
+goblet-kb 4x10-12 r90
+row-kb 4x10-12 r75
+kb-halo 3x8 r60
+- Day B
+deadlift-kb 4x12 r90
+clean-press-kb 4x6-8 r90
+swing 5x20 r60
+turkish 3x2 r90
+
+= hiit | HIIT & Cardio | Intermediate | Stay fit | At home | Short, intense intervals with minimal rest. Warm up for five minutes first.
+- Circuit
+jumping-jack 4x40s r20
+burpee 4x10 r40
+mountain-climber 4x40s r20
+squat-jump 4x15 r40
+high-knees 4x40s r20
+plank 3x40s r30
+
+= run-5k | Couch to 5K | Beginner | Stay fit | Outdoors | Three runs a week. Increase distance once the previous one feels comfortable.
+- Short Run
+walk 1x1km r0
+run 1x2km r0
+stretch 3x30s r10
+- Intervals
+walk 1x1km r0
+sprint 6x0.2km r90
+walk 1x1km r0
+- Long Run
+run 1x4km r0
+stretch 3x30s r10
+
+= core | 15-Minute Abs | Beginner | Stay fit | At home | Tack onto the end of any workout or do on its own.
+- Abs
+dead-bug 3x10 r30
+crunch 3x15-20 r30
+plank-side 3x30s r30
+leg-raise-lying 3x10-15 r30
+plank 3x45s r30

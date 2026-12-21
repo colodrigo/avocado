@@ -1,0 +1,18 @@
+name: Norsk
+energy: energi kalorier
+fat: fett
+saturated: mettede mettet
+carbohydrate: karbohydrater karbohydrat karbohydrate
+sugar: sukkerarter sukker
+fiber: kostfiber fiber
+protein: protein proteiner
+salt: salt
+sodium: natrium
+other: enumettede enumettet flerumettede flerumettet umettede umettet polyoler stivelse vitamin vitaminer kalsium jern magnesium kalium fosfor sink jod trans kolesterol laktose
+serving: porsjon porsjoner enhet pakke glass skive beger
+percent: ri* dri
+ignore: fettsyrer fettsyre hvorav herav derav naeringsinnhold naeringsverdi innhold totalt produkt
+added: tilsatt tilsatte
+traces: spor
+prepared: tilberedt kokt
+negligible: ubetydelig

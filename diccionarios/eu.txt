@@ -1,0 +1,14 @@
+name: Euskara
+energy: energia energetikoa kaloriak
+fat: koipeak gantzak koipea gantza
+saturated: aseak ase
+carbohydrate: karbohidratoak karbohidratoen
+sugar: azukreak
+fiber: zuntza
+protein: proteinak proteina
+salt: gatza
+sodium: sodioa
+other: asegabeak monoasegabeak poliasegabeak polialkoholak almidoia bitamina bitaminak
+serving: anoa anoak unitatea ontzia
+percent: ei*
+ignore: azidoak horietatik balio nutrizio informazioa guztira

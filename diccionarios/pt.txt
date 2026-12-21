@@ -1,0 +1,19 @@
+# Portugal y Brasil. En Brasil la etiqueta lleva sodio en mg en vez de sal.
+name: Português (Brasil e Portugal)
+energy: energetico energia calorias
+fat: gorduras gordura gord lipidos lipideos
+saturated: saturadas saturados saturada
+carbohydrate: carboidratos carboidrato hidratos carbono
+sugar: acucares acucar
+fiber: fibras fibra
+protein: proteinas proteina
+salt: sal
+sodium: sodio
+other: monoinsaturadas monoinsaturados polinsaturadas polinsaturados poliinsaturadas poliinsaturados insaturadas insaturados trans poliois amido omega colesterol vitamina vitaminas calcio ferro magnesio potassio fosforo zinco iodo niacina lactose galactose
+serving: porcao porcoes unidade unidades embalagem copo fatia biscoito iogurte colher xicara
+percent: vd vd* ir* dr vdr
+ignore: acidos graxos gordos quais valor valores diarios nutricional nutricionais informacao declaracao conteudo totais total produto quantidade
+added: adicionados
+traces: tracos vestigios
+prepared: preparad cozinhad cozido reconstitu
+negligible: insignificant significativ

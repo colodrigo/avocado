@@ -1,0 +1,19 @@
+# Palabras de las etiquetas en español. Cómo se escribe: LEEME.md
+name: Español
+energy: energetico energia calorias calorico
+fat: grasas grasa lipidos
+saturated: saturadas saturados saturada saturado
+carbohydrate: hidratos carbohidratos carbono glucidos
+sugar: azucares azucar
+fiber: fibra fibras
+protein: proteinas proteina
+salt: sal
+sodium: sodio
+other: monoinsaturadas monoinsaturados poliinsaturadas poliinsaturados insaturadas insaturados trans polialcoholes polioles almidon omega colesterol vitamina vitaminas calcio hierro magnesio potasio fosforo zinc yodo niacina folico tiamina riboflavina biotina cafeina taurina lactosa creatina leucina bcaa
+serving: porcion porciones racion raciones unidad unidades envase vaso rebanada galleta barrita yogur lata bolsa cucharada
+percent: ir* vrn vrn* cdr dr
+ignore: acidos grasos cuales valor valores medio medios media nutricional nutricionales informacion declaracion contenido salsa salado salud sabor serie granos galletas total producto preparado
+added: anadidos afadidos
+traces: trazas tracas vestigios
+prepared: prepara cocinad reconstitu
+negligible: insignificant significativ despreciable
