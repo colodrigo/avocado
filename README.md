@@ -2,6 +2,10 @@
 
 **Entrenos, comida y medidas en una sola app para Android. Gratis, sin anuncios, sin cuenta y sin internet.**
 
+## [⬇️ Descargar Avocado para Android (APK)](https://github.com/colodrigo/avocado/releases/latest/download/Avocado.apk)
+
+Solo para **Android 8.0 o más nuevo**. **No funciona en iPhone.** Cómo instalarla: [Instalar](#instalar).
+
 *[English below](#english)*
 
 <p>
@@ -40,11 +44,11 @@ Permisos que pide y por qué:
 
 ## Instalar
 
-1. Descarga el archivo `Avocado-x.y.apk` de la página **Releases** de este repositorio.
+1. Desde el móvil, pulsa este enlace: **[Descargar Avocado.apk](https://github.com/colodrigo/avocado/releases/latest/download/Avocado.apk)**. También está en la página [Releases](https://github.com/colodrigo/avocado/releases), dentro de «Assets».
 2. Ábrelo en el móvil. Android te pedirá permiso para instalar apps de esa fuente: acéptalo solo para esta instalación.
 3. Las siguientes versiones se instalan encima y conservan tus datos.
 
-Hace falta **Android 8.0 o más nuevo, de 64 bits** (casi todos los móviles desde 2018).
+Hace falta **Android 8.0 o más nuevo, de 64 bits** (casi todos los móviles desde 2018). **No hay versión para iPhone.**
 
 Para comprobar que el APK es el original, su firma debe tener esta huella SHA-256:
 `5A:41:3F:B1:82:C4:3B:90:5E:1F:A3:BB:FB:7F:F4:48:D0:CA:9D:42:C8:32:D3:27:01:4A:3C:65:31:3E:F3:3B`
@@ -94,7 +98,7 @@ Las calorías, la grasa corporal y el resto de cifras son **estimaciones**. Las 
 
 **Privacy:** the app has **no internet permission**. No accounts, ads or analytics.
 
-**Install:** download `Avocado-x.y.apk` from **Releases** and open it on your phone. Needs **Android 8.0+, 64-bit**.
+**Install:** on your phone, tap **[Download Avocado.apk](https://github.com/colodrigo/avocado/releases/latest/download/Avocado.apk)** and open it. Needs **Android 8.0+, 64-bit**. **Not available for iPhone.**
 
 **Build:** JDK 17+ and the Android SDK, then `gradlew :app:assembleRelease`.
 
